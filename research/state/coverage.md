@@ -1,6 +1,6 @@
 # 选题轮换与问题回访
 
-历史候选只用于去重/轮换，未合并不是已接受知识。来源规范标识及分支完整SHA见[sources.md](sources.md)；[最新简报](../digests/2026-11-25.md)记录发现，审核、构建和 PR 的精确结果由[当日回执](runs/2026-11-25.md)记录。模拟反馈与沉默均不推导偏好。
+历史候选只用于去重/轮换，未合并不是已接受知识。来源规范标识及分支完整SHA见[sources.md](sources.md)；[最新简报](../digests/2026-11-30.md)记录发现，审核、构建和 PR 的精确结果由[当日回执](runs/2026-11-30.md)记录。模拟反馈与沉默均不推导偏好。
 
 ## 截至2026-10-16的历史覆盖
 
@@ -613,7 +613,7 @@ C最近三次为断裂力学、神经电生理和首次酶动力学，没有连�
 
 ## 2026-11-25 四位请求成本、反演配对、传播次序与波动光学
 
-继续唯一 research/batch-2026-11-11 与 Draft PR #33，basis仍bc0cd97e74fd8b5e110ade6d1377ce546ebd428d。原32项保留，新增B1/A2/A1/C1，累计36项待审，旧候选没有转为正式知识。12个canonical研究对象、5次指定部分深读；跨角色核验和同研究代码不重复计数。40/35/25未实测。TDC执行与真实GPU/模型任务未完成，研究partial；选择性索引范围和真实审核/构建/发布由[当日回执](runs/2026-11-25.md)分别记录。
+继续唯一 research/batch-2026-11-11 与 Draft PR #33，basis仍bc0cd97e74fd8b5e110ade6d1377ce546ebd428d。原32项保留，新增B1/A2/A1/C1，累计36项待审，旧候选没有转为正式知识。12个canonical研究对象、5次指定部分深读；跨角色核验和同研究代码不重复计数。40/35/25未实测。TDC执行与真实GPU/模型任务未完成，研究partial；选择性索引范围和真实审核/构建/发布由[当日回执](runs/2026-11-30.md)分别记录。
 
 | 问题 / 入口 | 今日进展、具体障碍或遗漏原因 | 下一次（上海） |
 | --- | --- | --- |
@@ -644,3 +644,20 @@ C最近三次为神经电生理、酶动力学和波动光学，没有连续主�
 | [量子相关与实验检验](../../content/maps/quantum-correlations-and-tests.md) | C 首次进入量子基础，两旧原文指定读；共同总体界和缺测反例为 AI 推导，事件就绪实例与p值条件分开。未逐试次与完整统计复现。 | 2026-12-18，优先原数据、停止规则和随机性界。 |
 
 C 最近三次为酶动力学、波动光学和首次量子基础，没有连续重复主题；近四次均保留新领域机会。11-30 存储/跨层/修复/能量/地球/形态、12-01 恢复/ADMM/计量与12-02 TDC/晶体/遥测等既定排期继续，不由新项覆盖。九个近期 PR 没有新增可信反馈，不从沉默调整长期权重。独立审核和同提交构建由主控实际执行后记录，不预填成功。
+
+## 2026-11-30 激活粒度、隐藏记忆、确定性预测与异步结果
+
+继续唯一research/batch-2026-11-11、开放Draft PR #33，basis bc0cd97e74fd8b5e110ade6d1377ce546ebd428d未变。旧40项决定逐行保留，新增B1/B2/C1/A1，累计44；30份历史晨报字节保留，加今日共31份。未并知识只作候选去重。10个canonical对象（A4/B5/C1），5次指定部分深读（A2同一对象、B2、C1），对应4个不同研究对象；40/35/25未精确计时。旧明确执行任务未完，整体partial；覆盖范围、研究与实际审核/发布状态分开，见[当日回执](runs/2026-11-30.md)。
+
+| 问题 / 入口 | 本日进展、具体障碍或遗漏理由 | 下次（上海） |
+| --- | --- | --- |
+| [GPU直存](../../content/notes/kv-cache-optimization.md#async-result-and-service-observation) | 首次深读固定作者异步实现、原测试与e2e脚本，新增A1。入队、I/O字节数、内容与路径命中分开；未GPU/SSD运行，也未审LMCache真实结果消费。 | 2026-12-07，仅实际调用点、原日志或匹配运行推进。 |
+| [迁移评价](../../content/questions/storage-migration-evaluation.md)、[来源](../../content/questions/storage-source-evidence.md)、[跨层](../../content/questions/web3-evaluation-evidence.md) | Rocksteady仅库内复评，Darwin arm64无已识别Linux x86运行对象，未编译而非编译失败。多源正文、冷热计费与完整跨层场景仅库内复评，无新增外查，不能称无公开成果。 | 2026-12-07，优先固定可运行对象/原日志、可归属正文和完整同语义场景。 |
+| [剪枝修复](../../content/notes/depth-pruning-and-repair.md)、[投机能量](../../content/notes/storage-latency-and-slo.md#accepted-tokens-and-energy) | 两文仍v1；官方入口和限定查询未取得作者代码/CSV、计量脚本/原日志，不称实现不存在，不重复性能表。 | 2026-12-07，仅修复折叠/匹配部署，或含能量时间戳与prefill边界的请求原件。 |
+| [逐请求能量归属](../../content/notes/storage-latency-and-slo.md#request-energy-attribution)、[工具收尾](../../content/notes/storage-latency-and-slo.md#batch-completion-and-environment) | 仅库内到期复评，热缓存归属、同样本工具原件未增；新激活流水不是这些执行任务的替代。 | 2026-12-07，沿热缓存共同成本与原同样本轨迹条件。 |
+| [预填与传输粒度](../../content/notes/prefill-layer-slicing-and-transport-granularity.md) | 11-27摘要线索首次指定正文深读，新增B1。同批达标计数与完整会话分验；每秒goodput计量时段不足，代码/JSON原日志只未来公开承诺。 | 2026-12-07，固定作者实现、prefix-hit与完整会话同工作量原件。 |
+| [群体意见与记忆](../../content/notes/repetition-memory-and-plurality-consensus.md) | 新预印本补遗漏，新增B2。AI四节点精确反例经主控独立枚举；完整定理、异步和一般图未验。 | 2026-12-07，先有限规模分组条件律模拟，拓扑推广须新证据。 |
+| [地球物理](../../content/maps/geophysics-and-inverse-evidence.md)、[形态发生](../../content/maps/morphogenesis-and-spatial-dynamics.md) | 主控仅库内复评两正式地图，缺独立磁年代/跨脊剖面和非线性图样/实际物质证据。本日未外查，预算优先首次混沌探索；没有用新C宣告旧问题解决。 | 2026-12-07，优先上述独立原始证据，连续无增量时只明确工件触发。 |
+| [非线性动力学与可预报性](../../content/maps/nonlinear-dynamics-and-predictability.md) | C首次进入该学科，Lorenz旧文后半指定读，AI同分支tent误差例经精确分数独立复核。未原ODE积分、全局证明或真实天气外推。 | 2026-12-21，固定ODE、时间窗/范数/初态误差，比高精度与不同步长。 |
+
+C最近三次为波动光学、量子基础和首次确定性混沌，主题未连续重复，近四次保留未覆盖领域的独立机会。12-01恢复/ADMM/计量，12-02TDC/晶体/遥测，12-03压缩冷映射/生态，12-04交通/CLOCK/路由/跨平台及其他既定原件排期继续，不被本日新项覆盖。十个近期research PR没有新增可信反馈；TDC两既有明确追问保持原范围，不从沉默调整长期权重。实际独立审核、构建和发表由主控记录，不预填成功。

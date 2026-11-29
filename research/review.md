@@ -44,9 +44,14 @@
 | 2026-11-27/A1 | 固定铁路误差条入口取折预测及中位参数预测包络，2024 观测索引另有静态日期断裂 | [折包络与覆盖](../content/notes/transport-delay-propagation-and-thresholds.md#fold-envelope-and-coverage)及固定代码/日期列。建议采纳指定路径解释，原图执行绑定、参数缓存和未来覆盖待核，未重估论文 0.80。 | 待审 |
 | 2026-11-27/B2 | AF3 固定 seed 跨平台 top1 差异超过已测重编译，排名翻转与质量下降分开 | [跨平台选择](../content/notes/numerical-conditioning-and-stability.md#af3-cross-platform-selection)及原表。建议采纳分项验收与作者有限测量，逐预测评分/阈值、具体误差运算和本库复算待核。 | 待审 |
 | 2026-11-27/C1 | 共同总体下的局域界、设置相关缺测反例与事件就绪的筛选条件 | [局域模型与试次](../content/notes/bell-local-models-and-event-ready-tests.md)、两份旧原文指定范围及新地图。建议采纳 AI 证明与教学反例，原逐试次、停止规则和完整统计复算待核。 | 待审 |
+| 2026-11-30/B1 | 预填宽度、层间让出和网络行组分开控制，输出速率、达标计数与完整会话可不同排名 | [激活流水与服务目标](../content/notes/prefill-layer-slicing-and-transport-granularity.md)及原文。建议采纳机制与同批限定计数、WAN会话对照；每秒goodput分母、原日志和真实负载仍待核。 | 待审 |
+| 2026-11-30/B2 | 首次重复的条件平方放大与同票数不同记忆反例 | [群体意见与隐藏记忆](../content/notes/repetition-memory-and-plurality-consensus.md)及原规则。建议采纳AI有限推导与定义，作者大定理仅条件化报告；异步、一般图与真实网络待验。 | 待审 |
+| 2026-11-30/C1 | 体积收缩与方向分离可并存，同分支tent例的精度与阈值可精确核算 | [确定性与预测期限](../content/notes/deterministic-chaos-and-prediction-horizons.md)、原刊指定范围及新地图。建议采纳AI条件例与证据分层，不视为原ODE全局证明或真实天气期限。 | 待审 |
+| 2026-11-30/A1 | 固定uGDS实现将入队与I/O结果分开，原测试和示例通过各有范围 | [异步结果与服务观测](../content/notes/kv-cache-optimization.md#async-result-and-service-observation)及固定源码。建议采纳静态契约和作者验收条件，实际LMCache结果消费、故障与SLO仍待核。 | 待审 |
 
 ## 每日简报源文件
 
+- [2026-11-30](digests/2026-11-30.md)
 - [2026-11-27](digests/2026-11-27.md)
 - [2026-11-25](digests/2026-11-25.md)
 
@@ -62,8 +67,8 @@
 
 ## 审核范围
 
-本批次原三十六项保留，本日增加四项，累计四十项。可按日期和发现编号接受、拒绝或暂缓部分解释。继续研究另行记录，不以提出追问作为采纳。TDC 的实际终止、重置与终端价值处理仍待可归属的实现入口。
+本批次原四十项逐行保留，本日增加四项，累计四十四项。可按日期和发现编号接受、拒绝或暂缓部分解释。继续研究另行记录，不以提出追问作为采纳。TDC 的实际终止、重置与终端价值处理仍待可归属的实现入口。
 
 ## 验证
 
-同提交独立审核、构建和发布的实际结果见 [11-27 回执](state/runs/2026-11-27.md)、[11-25 回执](state/runs/2026-11-25.md)、[11-24 回执](state/runs/2026-11-24.md)、[11-23 回执](state/runs/2026-11-23.md)、[11-20 回执](state/runs/2026-11-20.md)、[11-19 回执](state/runs/2026-11-19.md)、[11-18 回执](state/runs/2026-11-18.md)、[11-17 回执](state/runs/2026-11-17.md)、[11-16 回执](state/runs/2026-11-16.md)、[11-13 回执](state/runs/2026-11-13.md)与 [11-11 回执](state/runs/2026-11-11.md)。
+本日同提交独立审核、构建与发布结果由主控实际执行后写入[11-30 回执](state/runs/2026-11-30.md)；既往结果见 [11-27 回执](state/runs/2026-11-27.md)、[11-25 回执](state/runs/2026-11-25.md)、[11-24 回执](state/runs/2026-11-24.md)、[11-23 回执](state/runs/2026-11-23.md)、[11-20 回执](state/runs/2026-11-20.md)、[11-19 回执](state/runs/2026-11-19.md)、[11-18 回执](state/runs/2026-11-18.md)、[11-17 回执](state/runs/2026-11-17.md)、[11-16 回执](state/runs/2026-11-16.md)、[11-13 回执](state/runs/2026-11-13.md)与 [11-11 回执](state/runs/2026-11-11.md)。

@@ -84,3 +84,5 @@ $$
 - **前置与增量：**[生态恢复与预警](ecological-resilience-and-early-warning.md)区分局部恢复与有限扰动/吸引域。本页增加孤立或均匀扰动稳定与空间非均匀扰动稳定的区别，反例可发生在任意小差异，不只是有限扰动跨界；未验证生态系统中的同一机制。
 - **结构类比：**[交通传播与阈值](transport-delay-propagation-and-thresholds.md)也须合并传播算子与本地动力。交通采用外力、离散更新和非负截断，不能直接套用本页矩阵或声称数学等价。
 - **组织入口：**[形态发生与空间动力学](../maps/morphogenesis-and-spatial-dynamics.md)先建立生物问题，再沿模态分析与证据缺口阅读。
+
+**方法边界的相似性：**[确定性流与返回图](deterministic-chaos-and-prediction-horizons.md#contraction-and-directional-growth)同样把局部线性增长与最终非线性行为分开。它没有空间扩散的相同状态与耦合，不是 Turing 模型的数学等价或实际生物机制证据。

@@ -83,3 +83,5 @@ Corollary 2 的首末阶段障碍针对联合控制族 $\Theta=\{\ln\lambda,\ln\
 [存储与服务地图](../maps/storage-and-serving.md)先定义[时延与 SLO](storage-latency-and-slo.md)，再由本页区分静态增益和瞬态曲线。[概率地图](../maps/probability-and-networks.md)把平稳分布、联合与双时统计作为前置。
 
 与[缓存压力反馈](session-cache-pressure-and-metastability.md)只有待验证应用联系：服务率随状态和历史变化，不自动满足 Jackson、平稳或小扰动条件。本理论没有验证 RESCUE 自动触发，也不与非平衡功恒等式合并为同一物理命题。
+
+**聚合闭合的结构对照：**[首次重复共识的四节点例](repetition-memory-and-plurality-consensus.md#counts-do-not-close-the-state)在相同当前票数下，仅改变隐藏记忆就改变下一步分布。它与本页都要求检查观测是否足够描述动态，但记忆集合与队列的双时响应是不同对象，不能交换充分性定理。

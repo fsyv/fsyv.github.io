@@ -68,3 +68,7 @@ endorsement: ai-candidate
 [量子相关与实验检验](quantum-correlations-and-tests.md)是条件概率之后的独立分支：先固定共同隐变量分布，再比较不同设置的相关；设置相关的缺测会改变被检验总体。它提供选择机制的结构对照，不是网络拓扑、经典服务通信或学习共识的数学等价。
 
 [交通折间包络](../notes/transport-delay-propagation-and-thresholds.md#fold-envelope-and-coverage)接续日期配对：先核哪些参数和输入在变，再问区间是否具有未来观测覆盖率。该固定入口的静态日期缺口尚未绑定原论文图，不能据此重估外测关联。
+
+## Repetition-memory-and-consensus
+
+[首次重复、群体意见与隐藏记忆](../notes/repetition-memory-and-plurality-consensus.md)在拓扑生成之后另开动态分支。先理解每轮一个观察、重复就采纳并清空的规则，再看两轮平方放大的条件比例，最后用同票数不同记忆的四节点反例检查状态闭合。作者的初始多数收敛界只对同步完全图等条件；这不是任意网络或账本的安全保证。

@@ -210,6 +210,18 @@ $\Delta M=N M_{\mathrm{saved}}-M_{\mathrm{pred}}-M_{\mathrm{aux}},$
 
 接口契约必须与性能一起比较：uGDS解绑目标SSD的kernel NVMe driver，按raw block/aligned offset访问，放弃通常POSIX目录、锁和OS page-cache coherency。cuFile-style入口不证明对普通文件应用语义透明。作者goodput图注为logical KV tokens/s，未见SLO阈值/成功分母，因此不能直接代入[联合服务成功](storage-latency-and-slo.md#joint-success)的goodput。下一步应先核同语义路径、buffer生命周期与完成依赖，再测完整请求；当前不建议据此直接替换生产存储。
 
+## Async-result-and-service-observation
+
+**2026-11-30 AI 候选增量。** 前节从论文解释 callback 等待 I/O 后放行同流工作，尚不足以说明应用怎样知道 I/O 成功。[uGDS 固定作者实现](../sources/paper-ugds.md#async-implementation-and-bench)将这两件事分开：异步入口检查 handle、缓冲和参数指针后，把任务排入 CUDA host callback；实际字节数和偏移到 callback 执行时才读取。这样，上游 kernel 可以先改写 pinned 参数，下游 I/O 再使用更新值。
+
+入口返回的成功表示任务已成功入队，实际 I/O 的有符号返回值写入单独的完成字节数。callback 写完该结果、释放引用后正常返回。AI 按固定控制流构造静态例：合法 handle、注册缓冲和参数指针可通过入队检查，但若执行时字节数仍为零，内部 I/O 会返回负的 EINVAL；此 callback 没有把这个负结果转换成 CUDA stream 错误的分支。因而仅从入队成功或流推进，不能推出已读到所需数据。这个例子没有在设备上运行，也不证明任何实际线上故障。
+
+作者原测试给出正面的验收顺序：同流完成填充、写入、清空、读回后，先同步，再分别检查读写完成字节数为4096，最后逐字比较内容。late-binding 测试还先把字节数设零，再由前置 kernel 改为4096，以检查延后读取参数的意图。这些测试只读未执行；注册引用机制也不代表已经完整核验任意释放、超时或故障清理。
+
+服务脚本的成功条件又是另一层。作者示例先发 cold 请求，等待存储，再对同 prompt 发 warm 请求；完整脚本要求出现 uGDS raw-device 初始化日志，且外部查询和命中增量均为正。cold/warm 的 TTFT 比值只是观察量，没有作为加速通过门槛；客户端也没有保存和比较生成文本。因此示例通过能支持指定路径被使用，不等于论文性能复现、输出正确性或 SLO 已验收。当前未审 LMCache 真正消费完成结果的调用函数，不断言其吞错或返回旧 KV。
+
+这一增量把旧的完成顺序解释细化为入队、I/O 结果、内容和服务目标四个验收对象。后续需要核真实结果消费与传播、同请求输出、混合命中和尾部；这些缺口仍开放，参见[服务目标](storage-latency-and-slo.md)。原理解、新证据和候选修订均保留在本节，尚未经用户确认。
+
 ## Predictive-prefetch-and-staleness
 
 **2026-10-28 新增 AI 候选解释。** 预取还需知道下一次读哪些状态。[Liu、Xue 的 WorldPager v1 指定正文](../sources/paper-worldpager.md)在长时世界模型中，按匀速外推下一相机 pose，在当前 denoise 期间预取下一 chunk 的历史检索块。控制输入不表示未来动作已经给定；预测错或块未就绪时，系统可复用前一 chunk 的 stale retrieval set。因此其等待减少包含“允许检索内容晚一 chunk”的语义取舍，不能等同于精确原检索集合零等待。反量化仍在 compute stream，不能一并称为已隐藏。
@@ -373,3 +385,7 @@ $$
 2026-11-03：原先把驻留与加载成本主要按KV对象讨论；HiState新增循环检查点的恢复充分性及访问/保留量不对称。候选理解是分层不仅看字节总量，还看一次恢复需要其中多少及缺口能否重放；不同基线/子集指标分开，未获用户确认，未审代码或复现。
 
 2026-11-04：原WorldPager解释已区分等待、检索语义与长间隔质量；新读§V/§IV-F揭示归一LPIPS保留率可超100%而MUSIQ下降。候选理解进一步分开重访相似性、画质和归一分母，保留开发集/测试集与位宽条件；未获用户确认，未读代码或复现。
+
+## Activation-scheduling-boundary
+
+[预填层切片与网络行组](prefill-layer-slicing-and-transport-granularity.md)讨论流水阶段间激活的计算与传输。其有损表示、层间保存和分组插队分别改变字节、GPU连续占用与链路让出，不是历史KV压缩或淘汰。两条路径可能争用资源，但本次没有验证组合收益。

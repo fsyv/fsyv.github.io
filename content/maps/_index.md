@@ -40,6 +40,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [生化与酶动力学](biochemistry-and-enzyme-kinetics.md) | 饱和速率怎样由持续通量产生，相同曲线为何不唯一识别结合与解离？ |
 | [波动光学与成像](wave-optics-and-imaging.md) | 有限孔径怎样形成像，谷、旁瓣与光量怎样限定分辨判据？ |
 | [量子相关与实验检验](quantum-correlations-and-tests.md) | 局域模型怎样约束共同试次，缺测筛选与事件就绪怎样改变检验？ |
+| [非线性动力学与可预报性](nonlinear-dynamics-and-predictability.md) | 确定性和耗散为何仍可容纳初值分离，精度怎样约束条件预测期限？ |
 
 [知识实践地图](knowledge-practice.md)从“笔记应当多大”这一问题出发，说明笔记、资料与开放问题怎样协作。
 

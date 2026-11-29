@@ -90,3 +90,9 @@ endorsement: ai-candidate
 ## Joint-control-route
 
 在会话寿命与路由可访问性之后，读[联合路由、准入与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)：先用每字节和有效占用时间理解控制取舍，再读单副本保留消融与双副本整组比较。精确 LP 策略的渐近保证与实际 PARK 的启发控制分开，吞吐不替代会话成功与恢复。
+
+## Prefill-and-network-scheduling
+
+理解预填与解码的成本后，读[计算宽度、层间切换与网络行组](../notes/prefill-layer-slicing-and-transport-granularity.md)。这条执行分支按计算摊销、GPU让出时点和链路让出时点分别解释激活流水，再回到逐请求目标和完整会话；它没有改变历史KV的数学复用条件。
+
+直存分支再读[入队成功、完成结果与服务观测](../notes/kv-cache-optimization.md#async-result-and-service-observation)，理解同流顺序如何与I/O成功分开；示例命中路径通过不替代输出内容或用户SLO。

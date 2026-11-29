@@ -220,3 +220,9 @@ prefill 为输入建立状态，decode 则持续为已有请求生成后续 toke
 ## Migration-gap-and-release
 
 **2026-11-23 AI候选。** [活迁移的增量日志](kv-cache-optimization.md#live-migration-and-log-backlog)说明同一执行也有多个完成边界。handoff gap量最后一个源公开token到第一个目的新token之间的用户停顿；release量迁移通知到目的确认已取得可独立完成所需全部载荷，可能早于目的重建完成。源能退出、用户已经恢复输出和迁移期间输出率须分别报告。release只对应被迁移请求的源资源，不自动表示整机模型权重可以卸载。后台仍持续产生日志时，早开始传送也可能积累最终必须等待的队列；这是与[存储迁移完成](storage-placement-and-migration.md)的结构联系，状态语义和故障义务须分别核验。
+
+## Token-throughput-and-complete-session
+
+**2026-11-30 AI 候选解释。** [PipeAxes 的同批对照](prefill-layer-slicing-and-transport-granularity.md#sequential-ablation-and-request-targets)说明输出 token/s、同时通过全部 SLO 的请求数与完整会话时长可以有不同排名。双4090、Qwen3-8B的188请求中，native输出495.6 token/s且14项达标，PipeAxes输出472.3 token/s且135项达标。它们对应同一原工作负载，不是跨引擎普遍排名；每秒goodput的计量起止未在指定原文交代，本库不重建其分母。
+
+随后[同SWE轨迹的人为轮间隔对照](prefill-layer-slicing-and-transport-granularity.md#session-duration-and-quality)显示WAN完整会话p95仍可能由Fixed512更短，而其TPOT和全部SLO更差。评价前须明确用户等待的是整会话结束，还是生成阶段的交互目标，并另行核查有损激活表示的质量；这些量不能互相代替。

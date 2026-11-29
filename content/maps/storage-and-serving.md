@@ -57,6 +57,12 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [CLOCK 的平均容量近似](../notes/clock-ttl-approximation-and-capacity.md)接在放置与服务指标之后：固定等大小对象与外生请求，先求长期命中，再问共同计时是否保留真实槽位约束。其 Poisson 单槽反例解释平均容量匹配为何仍可偏离原策略，不提供 KV 或协同学习的服务保证。
 
+## Compute-and-transport-granularity
+
+在服务指标与会话完成之后，读[预填宽度、层间让出和传输行组](../notes/prefill-layer-slicing-and-transport-granularity.md)。先解释三个粒度分别占用哪种资源，再读同请求集的输出速率、全部SLO达标与完整会话时长，避免把激活压缩当KV压缩，或把一种排名替代另一种。
+
+[异步结果与服务观测](../notes/kv-cache-optimization.md#async-result-and-service-observation)接续直存执行路径：入队、I/O返回字节数、内容比较与服务脚本通过分别验收。作者固定测试和脚本只读，未验证实际集成结果传播与故障行为。
+
 ## Sources
 
 阅读范围是本次记录，不能由“经典”或发表场所替代。完整作者与版本见各来源页。
@@ -69,7 +75,7 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 | 迁移与动态管理 | [CRANE：副本迁移过程的调度](../sources/paper-crane.md)：过渡过程；[冷热对象的复制、读路由与迁移](../sources/paper-hot-cold-object-migration.md)：冷热、路由和成本；[边缘云 SaaS 的多目标副本放置与迁移](../sources/paper-edge-cloud-multiobjective-replication.md)：多目标与热点；[边缘节点的动态去中心化副本策略](../sources/paper-decentralized-edge-replication.md)：去中心化创建/删除 | CRANE §III–VI 指定部分；冷热对象模型、启发式与 §6.2 指定部分；其余摘要 |
 | 在线迁移协议 | [Squall](../sources/paper-squall.md)：路由复查、按需拉取、副本确认、恢复与节流的相互约束 | SIGMOD 2015 pp.301–309 §2.3–7.6 指定部分；同机架闭环负载，未审代码或复现，不能替代跨中心 SLO |
 | 早转归属的迁移 | [Rocksteady](../sources/paper-rocksteady.md)：按需读、新写日志与恢复依赖；字节率和请求完成可反向 | 2017指定§3–4/两页视觉；11-02新增作者历史提交指定函数，未运行/故障注入或证明完整恢复 |
-| GPU直存执行 | [uGDS](../sources/paper-ugds.md)：CPU用户态控制、SSD→GPU DMA与完成依赖 | v1指定正文；v1/v2 HTML可见文字及README限范围复核，无新增性能或同语义证据 |
+| GPU直存执行 | [uGDS](../sources/paper-ugds.md)：CPU用户态控制、SSD→GPU DMA与完成依赖 | v1指定正文；v1/v2 HTML及README旧范围保留，11-30增读固定async/API/I/O、原测试与e2e bench代码；未运行，无新增性能或同语义实测 |
 | 投机解码能量 | [Only Accepted Tokens Count](../sources/paper-speculative-decoding-energy.md)：被拒候选成本、最终输出分母与批量/时延取舍 | v1指定正文/Tables1–4；GPU板卡与静态批次，prefill能量边界待代码，非线上SLO |
 | 混合设备 | [Harmonia：混合存储中的放置与迁移协调](../sources/paper-harmonia.md)：设备上的放置/迁移协调 | v4 摘要，不能直接替代副本模型 |
 | KV 访问 | [KV 卸载中的互连瓶颈](../sources/paper-kv-offloading-bottlenecks.md)：CPU 卸载互连；[异步预取 KV：用计算覆盖访存等待](../sources/paper-asynchronous-kv-prefetching.md)：L2 预取；[Kelle：KV 缓存与 eDRAM 协同设计](../sources/paper-kelle.md)：eDRAM 维护 | 摘要，属不同硬件层次 |
