@@ -1,6 +1,6 @@
 # 选题轮换与问题回访
 
-历史候选只用于去重/轮换，未合并不是已接受知识。来源规范标识及分支完整SHA见[sources.md](sources.md)；[最新简报](../digests/2026-11-30.md)记录发现，审核、构建和 PR 的精确结果由[当日回执](runs/2026-11-30.md)记录。模拟反馈与沉默均不推导偏好。
+历史候选只用于去重/轮换，未合并不是已接受知识。来源规范标识及分支完整SHA见[sources.md](sources.md)；[最新简报](../digests/2026-12-01.md)记录发现，审核、构建和 PR 的精确结果由[当日回执](runs/2026-12-01.md)记录。模拟反馈与沉默均不推导偏好。
 
 ## 截至2026-10-16的历史覆盖
 
@@ -661,3 +661,19 @@ C 最近三次为酶动力学、波动光学和首次量子基础，没有连续
 | [非线性动力学与可预报性](../../content/maps/nonlinear-dynamics-and-predictability.md) | C首次进入该学科，Lorenz旧文后半指定读，AI同分支tent误差例经精确分数独立复核。未原ODE积分、全局证明或真实天气外推。 | 2026-12-21，固定ODE、时间窗/范数/初态误差，比高精度与不同步长。 |
 
 C最近三次为波动光学、量子基础和首次确定性混沌，主题未连续重复，近四次保留未覆盖领域的独立机会。12-01恢复/ADMM/计量，12-02TDC/晶体/遥测，12-03压缩冷映射/生态，12-04交通/CLOCK/路由/跨平台及其他既定原件排期继续，不被本日新项覆盖。十个近期research PR没有新增可信反馈；TDC两既有明确追问保持原范围，不从沉默调整长期权重。实际独立审核、构建和发表由主控记录，不预填成功。
+
+## 2026-12-01 全频下界、数值一致、联合长度与选择分解
+
+PR33已于11-30合并，本轮从核对过的origin/main c1c022a2a5426829f43e093c2efb9208a754ecbd开启唯一research/batch-2026-12-01。旧批44项保留固定清单，本批A1/B1/B2/C1共4项待审，不自动改变旧认可字段。11 canonical（A4/B4/C3）、6次指定deep（各通道2）；40/35/25未精确计时。真实研究与交付范围见[回执](runs/2026-12-01.md)，重要执行缺口保留，整体partial。
+
+| 问题 / 入口 | 本日进展、障碍或遗漏理由 | 下次（上海） |
+| --- | --- | --- |
+| [ADMM乘子步长](../../content/notes/two-block-admm-multiplier-step.md#independent-lower-certificate) | 新增A1，下界近端点两端的整数/有理全频正性首次独立通过，矩阵仿射覆盖区间并给保守右延续；初始化桥梁仅读原论证，core四段/Lean/完整解析仍未独立执行。 | 2026-12-08，优先明确core证书与独立初始化桥梁，或实质端点证据。 |
+| [会话恢复](../../content/notes/session-cache-pressure-and-metastability.md#cache-recovery-and-session-backlog)、[验证门槛](../../content/notes/kv-cache-mechanism.md#verification-gates) | HiState/Bursts仍v1，限定外链未取归属执行原件；Flide v0.2.1指定源码只补同轮完全前缀计划合并和结构测试，不是跨轮恢复，也未执行GPU。只来源增量，不凑第五发现。 | 2026-12-08，仅固定模型/GPU/输入/恢复边界原日志，或同设备概率输出原件。 |
+| [Callo](../../content/notes/kv-cache-optimization.md#invalidated-kv-and-verification)、[预测区间选种](../../content/notes/epidemic-forecast-interval-validation.md)、[现场故障](../../content/notes/storage-replica-reliability.md#annual-counts-and-repair-risk) | 到期仅库内复评，预算优先ADMM与固定Flide实现；未外查，不能称无公开成果。普通流量分位、选种时点重算、同群退役/修复短时原件仍缺。 | 2026-12-08，仅明确可归属运行/可评分样本与短时故障时序触发，连续无增量不重复一般解释。 |
+| [计量稳定度](../../content/maps/metrology-and-frequency-stability.md) | 主控库内读地图、Allan笔记/来源；没有匹配公开序列、采样间隙、参考钟与CI对象，本日未外查或计算新置信区间。新选择分解不替代此实验缺口。 | 2026-12-08，公开序列与参考贡献、采样/间隙及估计法齐备再推进。 |
+| [数值一致与准确](../../content/notes/certified-summation-and-layout-invariance.md#output-partitions-and-forward-guarantees) | B1新增输出分区消除/共同整数合并；宽松anchor消融证明受测逐位相同仍可失真。保证只forward，backward、完整optimizer和任意硬件未扩张。 | 2026-12-08，固定实现/overflow契约和同responses原日志。 |
+| [联合长度与服务预测](../../content/notes/joint-request-lengths-and-serving-prediction.md) | B2新增配对token步例与同GPU跨模型平均量；原闭环/324配置范围明确，非尾部或保守SLO，未原测量复现。 | 2026-12-08，固定revision、同trace配对消融及原测量。 |
+| [进化与选择](../../content/maps/evolution-and-selection.md) | C首次进入进化选择的贡献/传递问题，两旧原文指定读，AI抵消例精确分数独立核。恒等式不自带生成/因果；未实际谱系、有性分摊或群选择机制。 | 2026-12-22，公开谱系、繁殖终点、亲本与对应后代性状原件。 |
+
+C最近三次为量子基础、混沌与首次进化选择，主题不连续重复，近四次保留未覆盖领域的独立机会。原12-02 TDC/晶体/遥测，12-03压缩冷映射/生态，12-04交通/CLOCK/PARK/跨平台与12-07存储/修复/能量/地球/形态排期继续；新项不替代旧明确请求。十个近期研究PR没有新增可信评论，不从沉默推断兴趣或永久权重。上一批合并不意味着自动把所有旧元数据变成user-confirmed；本日新结论继续待审。

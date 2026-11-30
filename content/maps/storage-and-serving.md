@@ -110,6 +110,8 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 **可恢复表示的边界：**[选择性历史KV重建](../notes/kv-cache-optimization.md#selective-reconstruction)把恢复质量、共享predictor驻留和恢复时间加入字节成本；它是特定推理对象的条件解释，不替代协同缓存或存储迁移的端到端验证。
 
+[联合请求长度与服务预测](../notes/joint-request-lengths-and-serving-prediction.md)接在逐请求驻留与排队之后：相同输入、输出边际仍可能有不同配对，导致累计驻留和预测误差不同。微基准迁移仅限同GPU与指定单模型范围，平均量不构成保守SLO。
+
 ## Questions
 
 [来源证据补全](../questions/storage-source-evidence.md)决定哪些机制还不能进入解释；[迁移收益如何计入过渡代价](../questions/storage-migration-evaluation.md)决定怎样比较动态策略。当前范围支持基本分析路径，不支持把不同论文拼成统一最优算法。

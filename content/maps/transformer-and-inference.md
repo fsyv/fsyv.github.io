@@ -96,3 +96,9 @@ endorsement: ai-candidate
 理解预填与解码的成本后，读[计算宽度、层间切换与网络行组](../notes/prefill-layer-slicing-and-transport-granularity.md)。这条执行分支按计算摊销、GPU让出时点和链路让出时点分别解释激活流水，再回到逐请求目标和完整会话；它没有改变历史KV的数学复用条件。
 
 直存分支再读[入队成功、完成结果与服务观测](../notes/kv-cache-optimization.md#async-result-and-service-observation)，理解同流顺序如何与I/O成功分开；示例命中路径通过不替代输出内容或用户SLO。
+
+## Numerical-and-serving-models
+
+[输出分区与forward保证](../notes/certified-summation-and-layout-invariance.md#output-partitions-and-forward-guarantees)接在机器舍入之后，区分跨设备部分和的消除、共同整数合并与计算阶段。forward log-prob逐位一致不自动覆盖backward或整个优化器轨迹。
+
+[联合请求长度与服务预测](../notes/joint-request-lengths-and-serving-prediction.md)接在预填/解码与KV驻留之后：先看长输入是否配长输出，再理解批进度、缓存释放与下一批成本的反馈。同GPU跨模型的平均量预测，不替代完整会话恢复或尾部SLO。

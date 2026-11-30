@@ -46,6 +46,10 @@ endorsement: ai-candidate
 
 [酶动力学的准稳态识别](../notes/enzyme-quasi-steady-state-and-identifiability.md)补充另一种缺口：两组不同结合/解离速率可以给出相同约化饱和曲线。提高数值精度不能在该观测层面区分它们，需要瞬态等额外观测；这是可识别性的方法联系，与ADMM收敛或机器稳定性没有等价关系。
 
+[下界全频证书](../notes/two-block-admm-multiplier-step.md#independent-lower-certificate)接在上界见证之后：通过零频因子消除、Hermitian主子式与精确Bernstein区间树，分开全频代数条件和实际初始化轨道的解析桥梁。独立通过的局部证书没有替代其余步长段与完整定理复核。
+
+[输出分区与forward保证](../notes/certified-summation-and-layout-invariance.md#output-partitions-and-forward-guarantees)补充归约布局路线：能消除的部分求和先消除，必须合并的部分固定项与尺度，再把逐位一致和接近参照分别验收。
+
 ## Questions
 
 [基础模型与真实负载的差距](../questions/foundations-validation.md)包含固定切片的状态扰动与高精度参考检验，仍 open。LP 分支尚需选择仅右端改变的真实应用，并检查退化/近奇异基的计算误差；没有应用数据时不宣称证书已落地。
