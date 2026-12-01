@@ -12,7 +12,7 @@ read_status: partial
 
 ## Identity
 
-Ziming Wang、Jingmin Zhu、Yuheng He、Qingyu Yin、Xiuyu Li，*Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs*，2026，arXiv:2611.41181v1。[题录与历史](https://arxiv.org/abs/2611.41181v1)、[固定正文](https://arxiv.org/html/2611.41181v1)。首提 2026-11-30T13:37:08Z，12-01 公告；晚于上次成功监测的新首提。
+Ziming Wang、Jingmin Zhu、Yuheng He、Qingyu Yin、Xiuyu Li，*Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs*，2026，arXiv:2611.41181v1。[题录与历史](https://arxiv.org/abs/2611.41181v1)、[固定正文](https://arxiv.org/html/2611.41181v1)。首提 2026-11-30T13:37:08Z，12-01 公告；本轮首次发现。首提早于昨日监测，公告可见范围与首提时刻分别记录。
 
 2026-12-02 指定读 §§3、4.1–4.3（Theorems 1–2、Lemma 1、式 1–4）、5.1–5.5/Tables 1–3、6 与正文重执行边界；未读完整 Appendix A 证明、B 参数、源码或原日志，未复现。Statements 给出[作者仓库指针](https://github.com/ZenAlexa/pay-once-certify-every-round)，本轮只读指针，未访问源码或固定提交。
 
