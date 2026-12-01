@@ -2,6 +2,28 @@
 
 公开来源去重账本。DOI 小写、arXiv 按基础 ID 去重并记录版本；HTML/PDF/早稿别名不重复计数。未合并分支只提供去重证据，不是已接受知识。仅读题录/摘要、官方入口复查与正文深读分开计。
 
+## 2026-12-02
+
+本日11个canonical对象（A3/B4/C4），6次指定部分深读（各通道2），未超12/6。A为TLOE理论/功效程序一范围与晶体原方法/补充目录一范围，后者没有读反射数据或拟合。B两新文、C两讲演各一范围；同研究补充、代码、版本和跨角色复核不重复计数。C的两经济学初筛虽排除仍计对象。最终B1/A1/B2/C1四项；40/35/25为投入参考，未精确计时。复用research/batch-2026-12-01和Draft PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，不把旧未并候选视为接受。详见[晨报](../digests/2026-12-02.md)及[真实回执](runs/2026-12-02.md)。
+
+B窗口2026-11-25T07:30—12-02T07:30+08，补昨日监测后遗漏。07:38:57–07:38:59再核六类recent首屏最新12-01公告：DC50可见（12-01为35/35、11-30首15/41），PF31/31（12-01九、11-30五、11-26三、11-25四、11-24十），OC12-01首50/87，soc-ph47/47（12-01十二、11-30九、11-26七、11-25八、11-24十一），LG12-01首50/555，AI12-01首50/600。标题列表不是正文阅读，未穷尽分页、replacement、会议期刊或工具发行；两入选新文首提确实晚于昨日成功监测。
+
+| canonical / 版本 | 首发或版本日期 | 实际范围、价值与决定 |
+| --- | --- | --- |
+| arxiv:2512.09961v1；[TDC](../../content/sources/published-tdc-cache-2025.md) | 2025-12-10；仍v1 | 到期题录与限定作者实现入口查询，精确题名GitHub repository为0、网页未定位归属实现；不证明不存在。未新正文深读或执行终止/重置/terminal，零新发现。研究高/启发中/实现未验；12-09仅明确作者实现、可取正式全文或实质版本推进。 |
+| arxiv:2611.20780v1；[TLOE新增范围](../../content/sources/paper-tloe.md#hidden-score-and-power-projection) | 首提2026-11-16T09:27:45Z；固定作者提交仍e0ced5d91eaeb36af24c903f7fb9748aca1a7cd5，11-13T14:42:17Z | A1指定§6.2 Proposition5/Remark8、§7.1/7.4 Table9、§5.4Table5指定行，tf_power.py/tf_power_A.py及expected_output全范围与exact.py指定定义；旁读模拟入口以辨任务。隐藏score恒等式属原文，功效是模型正态投影，程序选最少m而非最短时长。未运行solver、真实遥测、新严格界或完整统计校准。研究高/启发高，条件式可核、成本可靠中；12-09实际独立阶跃与估计噪声原件。 |
+| doi:10.1107/s2052519213010014；[Parsons等2013](../../content/sources/parsons-flack-wagner-absolute-structure-2013.md) | 2013旧研究，本轮不是新版本 | 指定复读原方法与官方补充材料目录；EuropePMC同研究归档成功200、12671642B、SHA256 d61ec396ae45667caef7593377f5e05a31be50ea5151ad7827b941615fddb3b0，实际只列外层/嵌套ZIP目录；重取超时/慢流中止，未打开alanine成员内容、解析反射对/权重、计算x或精修。零新增知识发现，不把可下载或文件名当数据验证。研究高/启发高，目录范围可靠，原数据未验；12-09仅实际可读反射和权重对象推进。 |
+| arxiv:2611.41720v1；[Fast to Start, Slow to Finish](../../content/sources/paper-fast-to-start-slow-to-finish.md) | 11-30T17:42:25Z首提，12-01公告 | B1指定§§2.3/3.1–3.4/4.1–4.4/5.1–5.5/6.1–6.2、AppendixC Algorithm1/D Table3指定行。未PDF像素/源码/原logs/GPU；三场景输出token范围与仅一场景完成时长变慢分开，repair损伤相关非完整因果。编译在warmup期间、受测请求之外，冷摊销另测。研究高/启发高/可靠中；12-09固定实现与同问题质量/token/完成原日志。 |
+| arxiv:2611.41181v1；[BranchCert](../../content/sources/paper-branchcert.md) | 11-30T13:37:08Z首提，12-01公告 | B2指定§§3/4.1–4.3/Theorems1–2/Lemma1/式1–4、5.1–5.5/Tables1–3/6与重执行边界。未完整附录证明/参数/源码/原logs；仓库仅指针。固定表路径级错误与条件决定错误率/新任务泛化分开，paid share非墙钟。研究高/启发高/可靠中；12-09固定commit及评分身份/batch/readorder/重复执行契约。 |
+| arxiv:2611.41045v1；[AdaptShift题录](https://arxiv.org/abs/2611.41045v1) | 11-30T12:32:27Z首提，12-01公告 | Yunfan Cui等，仅题录/history/摘要，频率切换延迟、能耗与SLO机制未深读，不引用性能。研究高/启发中/摘要可靠低，择优暂缓。 |
+| arxiv:2611.40460v1；[Two Layer Opinion Dynamics题录](https://arxiv.org/abs/2611.40460v1) | 11-30T05:15:59Z首提，12-01公告 | Xiaoqun Wu、Guanfu Zhong、Yutong Christina Wang、Ruiwu Niu，Inferring Private Network Structure from Public Opinions in Two Layer Opinion Dynamics；仅题录/history/摘要。positive anchoring/noiseless条件未读原论证，不传播恢复规模或精度。研究中/启发高/摘要可靠低，暂缓。 |
+| [Tinbergen1969讲演](https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/lecture/) | 1969-12-12旧资料 | Sol为C仅搜索metadata和开篇模型三步骤/末尾shocks片段，未完整讲义或模型。已有经济分支，择优改新免疫领域；排除仍计canonical，不构成新发现。 |
+| doi:10.2307/1879431；[Akerlof1970题录](https://academic.oup.com/qje/article/84/3/488/1896241) | 1970-08，QJE84(3):488–500 | Sol为C仅搜索metadata与镜像题首页摘录，未正文；已有经济分支择优排除，仍计canonical，无新结论。 |
+| [Burnet1960讲演](../../content/sources/medawar-burnet-tolerance-1960.md) | 1960-12-12旧资料 | C1一deep，官方PDF1–9=印刷689–697指定文本，重点692/694–697，无像素；后4页仅初全文输出可见不列深读。历史删除/抑制备选不可改为现代机制已证。研究中/启发高/可靠中；12-23原分组、剂量、时间与抗原持续条件。 |
+| [Medawar1960讲演](../../content/sources/medawar-burnet-tolerance-1960.md) | 1960-12-12讲演；实际官方HTML来自1964文集版本 | C1另一deep，开头三段、Some properties三段、Tolerance and runt disease全段、Theories末段；其余输出可见未作分析证据。PDF路径404，恢复官方HTML；1961再刊仅题录、不冒充全文。牛第三方对照不混小鼠概述，central failure不译现代中枢耐受。研究中/启发高/可靠中；未1953/1956原报告或逐只数据。 |
+
+输运生成器仅库内复评，未外查，不能声称没有公开增量。晶体补充目录与TDC入口缺口均未变成已完成精修/实现审计；旧GPU/恢复与其他原件任务仍按原排期保留。重要任务未完，整体partial；各日真实失败、角色、审核和同SHA构建由回执区分，不回写历史为成功。所有旧日期区段保持原文。
+
 ## 2026-12-01
 
 本日11个canonical对象（A4/B4/C3），6次指定部分深读（A2/B2/C2），未超12/6。A为ADMM与Flide各一范围，C为Price1970与1972各一范围；跨角色重复复核、同研究论文/代码/发行和镜像不增加对象或深读计数。最终A1/B1/B2/C1四项；40/35/25为投入参考，未精确计时。PR33已合并，本日从origin/main c1c022a2a5426829f43e093c2efb9208a754ecbd建立research/batch-2026-12-01，旧批记录保留，本批四项待审；不自动改旧endorsement。详见[晨报](../digests/2026-12-01.md)与[实际回执](runs/2026-12-01.md)。

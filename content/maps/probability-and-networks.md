@@ -47,6 +47,8 @@ endorsement: ai-candidate
 
 [控制影响的传播次序](../notes/telemetry-response-and-control-sufficiency.md#propagation-order-and-independent-check)补充静态与双时统计的区别：两级稳定队列中，外部到达对下游占用的响应从二阶时间项开始，本地自协方差却从一阶开始。先固定控制直接改变的跳转，再选择遥测；参考模型复算不替代真实服务的动态验证。
 
+[隐藏 score 与动态检测成本](../notes/telemetry-response-and-control-sufficiency.md#hidden-score-and-testing-cost)继续解释边际校准之后的残差：静态缺口消失，隐藏初态仍可影响未来目标。先分清联合假设与边际动态检验，再看独立阶跃的功效投影，不把模型成本当真实遥测保证。
+
 ## Cache-renewal-and-capacity
 
 [共同 TTL 与硬容量](../notes/clock-ttl-approximation-and-capacity.md)接在对象请求模型之后：先理解计数扫描为何耦合，再用驻留周期和 Little 关系求平均占用，最后以单槽反例区分近似与真实固定容量。它不要求请求符合 Zipf，也不将外生更新过程当会话反馈。
@@ -54,6 +56,8 @@ endorsement: ai-candidate
 ## Validation-branch
 
 [反复评分与留出集复用](../notes/adaptive-validation-and-holdout-reuse.md)是独立统计分支：先读固定族诚实挑优反例，再用独立样本/有界分数推统一界，最后辨认自适应访问的新条件。它补评价选择规则，不由Zipf或网络幂律推出，也不假定真实缓存请求独立。
+
+[有限评分表与顺序判决](../notes/finite-score-tables-and-sequential-verdicts.md)接在固定族选择之后，另固定本轮评分表、随机读序与缓存身份，解释共享 parent 信息及冻结预测如何减少读取。有限表路径级错误界不替代新总体泛化，读格数也不等于执行时长。
 
 [滚动预测的区间验证](../notes/epidemic-forecast-interval-validation.md)接续评分与独立验证：先对同样起报周和预测跨度比较区间评分、实际覆盖与历史基线，再看全系列选种能用到何时的信息。这里的预测结果会跨起报窗重叠。
 

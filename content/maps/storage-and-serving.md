@@ -100,6 +100,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [控制影响的传播次序](../notes/telemetry-response-and-control-sufficiency.md#propagation-order-and-independent-check)补充静态与双时统计的区别：两级稳定队列中，外部到达对下游占用的响应从二阶时间项开始，本地自协方差却从一阶开始。先固定控制直接改变的跳转，再选择遥测；参考模型复算不替代真实服务的动态验证。
 
+[隐藏信息与动态检测成本](../notes/telemetry-response-and-control-sufficiency.md#hidden-score-and-testing-cost)补遥测分支：校准边际 score 后，检测可能只剩短暂的动态信号，有限阶跃验收与完整控制充分性分别判断；模型正态功效投影不等于生产测量成本。
+
 ## Connections
 
 放置与缓存都在有限资源下选择数据，但语义不同：可重新取得的缓存可以淘汰，承担持久性的副本还需满足恢复与一致性条件。[协同缓存的学习目标](../notes/cooperative-caching-and-learning.md)帮助理解命中与路由的耦合；其中的价值分解条件不能直接推广到副本迁移。
@@ -111,6 +113,8 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 **可恢复表示的边界：**[选择性历史KV重建](../notes/kv-cache-optimization.md#selective-reconstruction)把恢复质量、共享predictor驻留和恢复时间加入字节成本；它是特定推理对象的条件解释，不替代协同缓存或存储迁移的端到端验证。
 
 [联合请求长度与服务预测](../notes/joint-request-lengths-and-serving-prediction.md)接在逐请求驻留与排队之后：相同输入、输出边际仍可能有不同配对，导致累计驻留和预测误差不同。微基准迁移仅限同GPU与指定单模型范围，平均量不构成保守SLO。
+
+[近似 KV 改变生成工作量](../notes/approximate-kv-and-generated-work.md)接在服务配置和联合成功之后：先核近似状态是否改变推理长度，再比较首 token 与完整请求；冷编译摊销与热服务计时分别验收，读数不能混成一个速度比。
 
 ## Questions
 

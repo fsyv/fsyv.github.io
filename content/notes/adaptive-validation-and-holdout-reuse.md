@@ -52,6 +52,10 @@ Dwork 等会议论文 §3 提出 Thresholdout：分别保留训练集和留出�
 
 2026-11-06 补充任务边界（AI 候选）：[rPoA 论文的具体评分实验](reputation-and-consensus.md#score-and-data-timing)是随机数据的哈希零值计数，验证者复算同一个确定规则；机器学习准确率只在其应用说明中出现。它没有因此成为本页“留出集挑模型”的实证对象。本页理论仍回答有限样本对总体表现的推断问题，不能把它直接当作该哈希评分实验泄漏或过拟合的证据。
 
+## Finite-table-is-another-object
+
+2026-12-02 AI 候选补充：[固定评分表与顺序判决](finite-score-tables-and-sequential-verdicts.md)控制的是一张本轮不随读序改变的有限表上错误 Accept/None Better 的路径事件。共享 parent 分数与事前冻结预测可以减少读取，但不把有限表最优或达标推成新任务总体有效。它不推翻本页的挑优反例，而是增加一个必须先固定的保证对象。
+
 ## Links
 
 - [概率地图](../maps/probability-and-networks.md)将本页作为评价数据与选择规则的独立分支；需要基本概率、均值和独立性，不以前缀缓存为前置。
