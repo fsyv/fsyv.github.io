@@ -26,7 +26,7 @@ $$
 T_{\rm complete}=T_{\rm first}+\sum_{j=2}^{G}d_j.
 $$
 
-$T_{\rm first}$ 从请求到达到首 token，包括实际排队和预填等待；$G$ 是该次生成的总 token 数，含推理与答案；$d_j$ 是第 $j-1$ 到第 $j$ 个 token 的时间。这个 AI 记账式不假设各步等时。近似配置与完整 prefill 的 $G$ 可以不同，所以只比较 $T_{\rm first}$ 或固定输出长度下的每步速度会漏掉一项。
+$T_{\rm first}$ 从请求到达到首 token，包括实际排队和预填等待； $G$ 是该次生成的总 token 数，含推理与答案； $d_j$ 是第 $j-1$ 到第 $j$ 个 token 的时间。这个 AI 记账式不假设各步等时。近似配置与完整 prefill 的 $G$ 可以不同，所以只比较 $T_{\rm first}$ 或固定输出长度下的每步速度会漏掉一项。
 
 ## Serving-comparison
 
