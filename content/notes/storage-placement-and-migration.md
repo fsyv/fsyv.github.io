@@ -119,3 +119,7 @@ Rocksteady §4.1–4.2提供迁移字节率与请求服务反向变化的直接�
 2026-10-26：旧解释已分开复制、归属与服务，Rocksteady新证据将早转归属后的新写日志与恢复依赖展开，并给出关闭按需拉取后字节率提高、请求完成受阻的对照。候选新理解是优化迁移吞吐前须固定请求可服务性和恢复完成条件；多日志恢复当时仍ongoing，未核实现、未获用户确认，来源见[Rocksteady](../sources/paper-rocksteady.md)。
 
 2026-11-02：原解释仍停留在论文设计和未审代码。新证据是作者2017历史提交中的迁移状态、CRUD重试、版本/tombstone及停表/提交函数；据此把“迁移完成”细化为可定位事件，保留safeVersion全交错与故障路径缺口。候选新理解不是系统缺陷判定；未运行代码、未获用户确认，证据见[固定实现记录](../sources/paper-rocksteady.md#implementation-followup)。
+
+## Shared-ancestry-and-contention
+
+[沙箱祖先共享](lineage-sharing-and-sandbox-placement.md)提供另一类放置对象：共享依赖按身份去重，但子分支工具会争用槽位与存储。按祖先—目的地只传一次与持久数据复制有结构相似，应用适配器的工具边界恢复却不包含本页副本版本和故障协议，不能互相替代。

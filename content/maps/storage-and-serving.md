@@ -116,6 +116,12 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 [近似 KV 改变生成工作量](../notes/approximate-kv-and-generated-work.md)接在服务配置和联合成功之后：先核近似状态是否改变推理长度，再比较首 token 与完整请求；冷编译摊销与热服务计时分别验收，读数不能混成一个速度比。
 
+## Object-layout-and-shared-state
+
+[热度碎片与净回收](../notes/hotness-fragmentation-and-net-reclaim.md)接在压缩记录重排之后：先区分相似块共享匹配历史与热对象共占回收页，再将全冷页比例、压缩池驻留和完整回收窗口计入净收益。相同冷字节比例不代表相同可回收容量，原静态布局预先给定且未计在线识别/搬移成本，不是在线搬移结论。
+
+[共享祖先与沙箱放置](../notes/lineage-sharing-and-sandbox-placement.md)接在放置/迁移之后：先核恢复是否保留物理共享，再按身份去重驻留和祖先传输，最后加入工具争用与任务完成。应用边界检查点不替代持久副本恢复，较少字节也不单独证明尾延迟改善。
+
 ## Questions
 
 [来源证据补全](../questions/storage-source-evidence.md)决定哪些机制还不能进入解释；[迁移收益如何计入过渡代价](../questions/storage-migration-evaluation.md)决定怎样比较动态策略。当前范围支持基本分析路径，不支持把不同论文拼成统一最优算法。

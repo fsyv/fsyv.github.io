@@ -2,6 +2,28 @@
 
 公开来源去重账本。DOI 小写、arXiv 按基础 ID 去重并记录版本；HTML/PDF/早稿别名不重复计数。未合并分支只提供去重证据，不是已接受知识。仅读题录/摘要、官方入口复查与正文深读分开计。
 
+## 2026-12-03
+
+本日11 canonical（A3/B4/C4）、6次指定部分深读（各通道2），不是6篇全文；同研究论文/blog/数据目录与跨角色复核不重复计数。最终B1/A1/C1/B2四项，40/35/25为投入参考，未精确计时。沿唯一research/batch-2026-12-01和Draft PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd。旧八项和历史日期区段保留，未并候选不是接受知识。真实失败和后续独立审核/构建/发布见[回执](runs/2026-12-03.md)，核心论证见[晨报](../digests/2026-12-03.md)。
+
+B窗口2026-11-26T07:30—12-03T07:30+08及昨日遗漏。07:34:53.857–54.136+08再核六类recent首屏，最新12-02：DC50/151（12-02全28及12-01首22/35）、PF26/26、OC50/309（12-02全49及12-01首1/87）、soc-ph45/45、LG50/1774、AI50/1913。初单引号class解析为0，修正后真读title，不把解析失败当无文献。不穷尽分页、replacement、期刊会议或发行。下列四B对象均12-02公告、本轮首次发现，但12-01首提早于昨日监测，不称昨日监测后首发。
+
+| canonical / 版本 | 发表或版本日期 | 实际范围、价值与决定 |
+| --- | --- | --- |
+| arxiv:2611.22847v1；[压缩重排](../../content/sources/paper-similarity-aware-storage-reordering.md) | 11-17T14:28:30Z首提，本轮仍v1 | A仅题录/外链和精确题名工件检索，未得可归属冷映射/恢复/混合更新原件，不证明实现不存在。零新发现/深读；12-10仅明确作者工件触发。 |
+| arxiv:2611.22280v1；[XM-Sparse](https://arxiv.org/abs/2611.22280v1)及[团队旧blog](https://www.lmsys.org/blog/2026-11-04-xm-sparse/) | 11-17T06:32:15Z首提，仍v1；blog页显示11-05 | A一deep：§5.1测试床/负载/指标及同研究blog的PilotVM/容量段。重复映射物理内存模拟大容量、固定miss/专家循环仍不是真实容量；未源码/GPU。研究高/启发中/整体可靠中，零新发现；12-10真实物理容量与固定工件推进。 |
+| doi:10.1126/science.1219805；[Dai等2012](../../content/sources/ecological-resilience-foundations.md#dai-2012) | Science2012-06-01旧资料，镜像2024非发表 | A1另一deep：原刊1175–1177主文全段/Fig1–3图注，无视觉，未SOM/S5/原数据。Dryad元数据目录可读，ZIP/README403，Science补充cookieAbsent；未拟合恢复/相关。研究高/启发高，主文可靠中高、外推未验；12-10可读原件及固定采样处理再复算。 |
+| arxiv:2612.02176v1；[Hotness Fragmentation](../../content/sources/paper-hotness-fragmentation.md) | 12-01T16:35:10Z首提、12-02公告 | B1一deep：HTML §§2–8指定机制/方法/结果，未PDF像素/代码/CSV/复现。页粒度、zswap净容量及两计时窗口分开；同轮r输入不称事前预测。研究高/启发高/可靠中；12-10动态热集含识别/搬移成本与原CSV。 |
+| arxiv:2612.01191v1；[ForkTide](../../content/sources/paper-forktide.md) | 12-01T07:40:08Z首提、12-02公告 | B2另一deep：§2/3–7.3/8.1–8.6/10、式1–2/Alg1/Tables3–8指定段，未完整附录/源码/原logs。共享祖先与争用分开，72MiB非全RSS，P95差CI跨零、单轮bootstrap非重复运行。研究高/启发高/可靠中；12-10固定实现、异常边界及重复云原件。 |
+| arxiv:2612.01305v1；[Sharp DRS题录](https://arxiv.org/abs/2612.01305v1) | 12-01T09:00:06Z首提、12-02公告 | Kang Liu、Jianchen Hu，Sharp Last-Iterate Objective Bounds for Douglas--Rachford Splitting；仅题录/摘要/history，未核精确界和证明。研究高/启发高/摘要可靠低，择优暂缓。 |
+| arxiv:2612.01823v1；[Dual-Band Attention题录](https://arxiv.org/abs/2612.01823v1) | 12-01T13:51:32Z首提、12-02公告 | Zheng Liu、Kaixin Huang、Jiaxi Li、Meng Hao、Weizhe Zhang、Hui He；仅题录/摘要/history，未核实际配置与性能。研究高/启发中/摘要可靠低，择优暂缓，非负反馈。 |
+| [Kahneman2002讲演](https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/) | 2002旧资料 | Sol为C仅搜索元数据/片段，已有心理学/经济相邻分支，择优新领域，未深读或产生新结论；仍计对象。 |
+| [Ostrom2009讲演](https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/) | 2009旧资料 | Sol为C仅元数据/片段，公共池已有解释，择优暂缓，未深读；不因排除漏计。 |
+| [Rosbash2017讲演](../../content/sources/rosbash-young-circadian-lectures-2017.md#rosbash) | 讲演2017-12-07；年鉴出版年未核 | C1一deep：PDF1–6/13–19/21–22/25–26指定文字，印刷365–370/377–383/385–386/389–390（390仅开头），无视觉/原轨迹。3株仅per低/不振荡，不扩为per+tim。研究中/启发高/可靠中；12-24原筛选配对及LD/DD/温度、局部干预条件。 |
+| [Young2017官方slides](../../content/sources/rosbash-young-circadian-lectures-2017.md#young) | 2017讲演；PDF Creation2017-12-08/Mod2018-02-19仅文件时间 | C另一deep：24页中1/4–6/17/20–21文字，其余标题浏览，无图视觉/原数据。择优不作C主证据，不延伸医学因果；同Rosbash合页但两canonical不混计。 |
+
+TDC明确实现审计沿12-09原件触发，压缩冷映射/崩溃与实际容量仍缺；生态已有原研究报告但原数据复算未完成，不以新项抹去旧缺口。研究整体partial，今天三通道完成范围与后续审核/构建/交付分开记录。历史日期区段保持原文。
+
 ## 2026-12-02
 
 本日11个canonical对象（A3/B4/C4），6次指定部分深读（各通道2），未超12/6。A为TLOE理论/功效程序一范围与晶体原方法/补充目录一范围，后者没有读反射数据或拟合。B两新文、C两讲演各一范围；同研究补充、代码、版本和跨角色复核不重复计数。C的两经济学初筛虽排除仍计对象。最终B1/A1/B2/C1四项；40/35/25为投入参考，未精确计时。复用research/batch-2026-12-01和Draft PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，不把旧未并候选视为接受。详见[晨报](../digests/2026-12-02.md)及[真实回执](runs/2026-12-02.md)。
