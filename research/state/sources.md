@@ -2,6 +2,29 @@
 
 公开来源去重账本。DOI 小写、arXiv 按基础 ID 去重并记录版本；HTML/PDF/早稿别名不重复计数。未合并分支只提供去重证据，不是已接受知识。仅读题录/摘要、官方入口复查与正文深读分开计。
 
+## 2026-12-04
+
+本日12 canonical（A4/B4/C4）、6次指定部分深读：A同一AF3研究的论文/版本段与固定工件两范围，B两研究各一范围（CPU文含同研究artifact），C两讲演各一范围；不是六篇全文，也不重复计算跨角色复核。C两天文初筛虽排除仍计对象。最终A1/B1/C1/B2四项，沿唯一research/batch-2026-12-01/PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd。40/35/25为投入参考，未精确计时；旧十二项未升级接受。研究partial保留旧执行及原样本缺口，今天完成范围与实际审核/构建/发布分别见[回执](runs/2026-12-04.md)；[晨报](../digests/2026-12-04.md)直接给机制与比较。
+
+B窗口2026-11-27T07:30—12-04T07:30+08并补昨日遗漏。07:33:27+08重核六recent首屏：DC50/136、PF26/26、OC50/296、soc-ph41/41、LG50/1788、AI50/1856，最新12-03公告；只筛可见标题，非分页/replacement/会议期刊穷尽。初两次href正则漏空格而空列表，修复后真读标题，不作零文献。四B对象本轮首见12-03公告，但首提均早于昨日终点，不称昨日监测后首发。
+
+| canonical / 版本 | 发表或版本日期 | 实际范围、价值与决定 |
+| --- | --- | --- |
+| arxiv:2611.34462v2；[AF3](../../content/sources/paper-alphafold3-reproducibility.md#rounding-and-tie-set-artifacts) | v1 11-25T14:35:24Z；v2 11-29T22:12:23Z | A1两deep：v2 III-B/C、IV-E、V-B/C与v1对应段；固定zenodo-v1 peeled提交564883afcb00e87b5c6441657829f8fe23efed91下rounded_score/ranking_rules指定函数、三规则CSV及TII、表生成/评分指定段。圆整/tie内容v1已有，非新实验。原R1/R2、samples/manifest403，未统计/GPU复现；AI Decimal两候选例实际执行。研究高/启发高，代码局部可靠高、作者测量中；12-11可读原样本与固定评分条件触发。 |
+| arxiv:2611.24549v1；[CLOCK](../../content/sources/paper-clock-ttl-approximations.md) | 本轮题录仍v1 | A只元数据/工件可得性，项目页只有论文链接，限定题名未定位PH/trace原件，不证明不存在。零deep/发现；12-11明确原件或实质版本再推进。 |
+| arxiv:2611.34584v1；[PARK](../../content/sources/paper-park.md) | 本轮题录仍v1 | A只题录/外链/限定代码查询，未定位作者实现或同trace任务/会话原件，既有sglang基线不替代实现。零deep/发现；12-11仅明确原件触发。 |
+| doi:10.1073/pnas.2532180123；[交通](../../content/sources/paper-climate-transport-collapse.md) | 作者tip仍8104d02cd15560dd1eccdd572018ca5c6d28757d，08-28T09:50:08Z | A完整tree1493项、nontruncated的指定路径筛未取参数cache/ERA5/图日志；今日未重新核arXiv版本或执行拟合。零deep/发现；12-11明确原参数/气候/日志再推进。 |
+| arxiv:2612.04294v1；[Cadence](../../content/sources/paper-cadence.md) | 12-02T18:31:39Z首提、12-03公告 | B1一deep：HTML2.2–3.4/4.1–4.4/6/Alg1式1–4/Table1与B2–B3/C/D9指定，主控/Reviewer另核D13。warm AR与drafter-off、queue非空decode计时、cap不bind与overshoot边界分别解释。未完整A3/源码/原logs/GPU/PDF视觉。研究高/启发高/可靠中；12-11固定实现、原步骤log/profile与prefill全请求。 |
+| arxiv:2612.02487v1；[Write, Return, Reserve](../../content/sources/paper-write-return-reserve.md) | abs history/citation_date/HTML均11-27T10:42:06Z；12-03公告，ID跨月原因未核 | B2另一deep：原文3–5.3/6.1–6.6/6.9–6.11/8/D与Table2–3；官方artifact22,382,501B、6505成员，实际README/kvmem/admit/patch指定读，非只目录。固定stock、布局/全proxy/margin及归还早一步条件保留；未执行/复算510runs。研究高/启发高/可靠中；12-11原logs/释放断连/同batch与更新stock。 |
+| arxiv:2612.03651v1；[AutoCache](https://arxiv.org/abs/2612.03651v1) | Chi-Chih Chang等，12-02T11:32:12Z首提、12-03公告 | B仅题录/摘要，Agentic Search for LLM Prefix Cache Compression的架构相关压缩线索择优暂缓；未核算法/性能/实现，不引用性能。研究高/启发高/摘要可靠低。 |
+| arxiv:2612.02874v1；[MLP Cache](https://arxiv.org/abs/2612.02874v1) | Huzheng Yang等，12-01T22:53:59Z首提、12-03公告 | B仅题录/摘要，A Post-Hoc Memory-Compute Trade-off for Transformer Inference；局部缓存线索暂缓，未核算法/性能/实现，不引用性能。研究高/启发高/摘要可靠低。 |
+| [Mayor2019讲演](https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf) | 2019旧讲演 | Sol为C只题录/搜索片段与HTTP200可取性，未正文；天文已有覆盖，择优新领域，不构成深读或发现，排除仍计对象。 |
+| [Queloz2019讲演](https://www.nobelprize.org/uploads/2019/10/queloz-lecture.pdf) | 2019旧讲演 | Sol为C只官方入口题录/可取性，未正文；天文已有覆盖后排除，未将系外行星当已读新领域，仍计对象。 |
+| [Goodenough2019讲演](../../content/sources/goodenough-whittingham-battery-lectures-2019.md) | 2019-12-08讲演；年鉴出版年未核 | C1一deep：PDF1–5/印165–169文字、PDF4/印168 Fig1视觉；其余每页前450字定位非全文。半电池/全电池与热力学窗口/SEI动力学分开，不套水系阈值。研究中/启发高，限定历史机制可靠高；12-25同电芯组成与固定运行记录。 |
+| [Whittingham2019讲演](../../content/sources/goodenough-whittingham-battery-lectures-2019.md) | 2019-12-08讲演；PDF2022-01仅生成时间 | C1另一deep：PDF1/6–12（印184/189–195）文字，PDF8Fig7/PDF11Table2脚注视觉，PDF17仅refs33–34题录；其余前450字符定位。晶格膨胀非体积测量，理论活性组分/实际18650比非效率；refs34未读。研究中/启发高，表口径可靠高、现代外推未验；12-25原放电/循环及质量清单。 |
+
+原样本、TDC明确实现及真实执行未由新项替代；没有新增用户采纳或长期权重调整。上述选择性范围与运行完成状态分开，历史日期区段保留。
+
 ## 2026-12-03
 
 本日11 canonical（A3/B4/C4）、6次指定部分深读（各通道2），不是6篇全文；同研究论文/blog/数据目录与跨角色复核不重复计数。最终B1/A1/C1/B2四项，40/35/25为投入参考，未精确计时。沿唯一research/batch-2026-12-01和Draft PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd。旧八项和历史日期区段保留，未并候选不是接受知识。真实失败和后续独立审核/构建/发布见[回执](runs/2026-12-03.md)，核心论证见[晨报](../digests/2026-12-03.md)。

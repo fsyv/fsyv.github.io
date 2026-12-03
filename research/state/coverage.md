@@ -709,3 +709,21 @@ C最近三次为确定性混沌、进化选择和首次免疫学，连续主题�
 | [昼夜节律学](../../content/maps/chronobiology-and-circadian-clocks.md) | C首次进入独立领域，发现者回顾的行为/RNA与局部干预分层；未原轨迹、Clock/Cycle个体配对或全部条件。 | 2026-12-24，原筛选行为—组织RNA配对、LD/DD/温度及reporter/过表达原件。 |
 
 C最近三次为进化选择、免疫耐受和昼夜节律，不连续重复；近四次含新领域，保留独立探索机会。12-04交通/CLOCK/PARK/AF3与评分/读者/原标注/跨权重原件，12-07存储/跨层/修复/能量/地球/形态，12-08ADMM/恢复/计量等，12-09TDC/晶体/TLOE/输运/B新项以及其余既定回访继续，不因新发现覆盖。11研究PR三类评论没有新增可信反馈，不从沉默或合并旧批次推断永久兴趣变化。
+
+
+## 2026-12-04 近并列集合、公共步骤、电芯边界与物理准入
+
+继续唯一research/batch-2026-12-01、开放Draft PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd。原十二项逐行保留，新增A1/B1/C1/B2，累计十六项待审；未并候选不作正式接受。12canonical（A4/B4/C4）、6指定部分deep，A两范围属于同一研究；40/35/25未精确计时。TDC明确实现、原样本与真实执行仍缺，研究partial；今天研究整合、独立审核/同SHA构建和发布各自据实见[回执](runs/2026-12-04.md)。
+
+| 问题 / 入口 | 本日进展、具体障碍或遗漏理由 | 下次（上海） |
+| --- | --- | --- |
+| [AF3与输出规则](../../content/notes/numerical-conditioning-and-stability.md#near-ties-and-output-contracts) | A1新增固定代码/三规则表审计与Decimal例，圆整及集合改变输出/分母；v1已有此分析，不称v2新实验。原R1/R2和samples/manifest403，未统计或GPU复现。 | 2026-12-11，可取逐sample原件、冻结身份与评分条件后复算。 |
+| [交通验证](../../content/notes/transport-delay-propagation-and-thresholds.md#fold-envelope-and-coverage) | 作者tip未变，完整树1493项指定筛未取参数cache/ERA5/图日志。未重估包络/0.80；零新发现，不由代码目录充当运行。 | 2026-12-11，仅明确原参数、气候与原图日志。 |
+| [CLOCK](../../content/notes/clock-ttl-approximation-and-capacity.md)与[PARK](../../content/notes/kv-cache-optimization.md#joint-routing-and-retention) | 题录均仍v1，限定入口未定位PH/trace或归属作者路由工件；查询未取不证明不存在。未重述旧表或新增深读。 | 2026-12-11，仅明确工件/同trace原件或实质版本。 |
+| [评分保证](../../content/questions/evidence-to-guarantees.md)、[读者拆分](../../content/questions/evaluate-note-splitting.md)、[协同缓存净成本](../../content/questions/web3-caching-evaluation.md) | 到期库内复评，A预算优先AF3可得工件，无新增外查；真实评分合同、目标读者配对、扣通信/更新/训练的同trace净成本仍缺。不能称无公开成果。 | 2026-12-11，以明确可归属对象再推进。 |
+| [原标注](../../content/notes/claim-scope-and-evidence-synthesis.md#semantic-repair-and-logical-strength)、[跨权重恢复](../../content/notes/kv-cache-mechanism.md#cross-checkpoint-reuse) | 到期只库内复评，缺原标注快照、固定服务恢复与跨权重运行；AF3不替代这些对象。 | 2026-12-11，原快照/配置/原运行触发。 |
+| [公共投机步骤](../../content/notes/speculation-externality-and-request-budgets.md) | B1新论文给请求承担的共同延迟、参考预算与深度选择；主cap不bind/floor日志同，profile条件存在违例，非完整requestSLO。未源码/原log/GPU。 | 2026-12-11，固定实现、步骤log/profile及含prefill完整计时。 |
+| [CPU KV准入](../../content/notes/cpu-kv-commit-return-and-admission.md) | B2实际读artifact指定实现，按写提交/归还/未来预约分开；调好stock下首token与stream取舍，布局/全proxy/margin保留。未执行/复算510runs。 | 2026-12-11，原数据、释放断连时序、同batch正确性及更新stock。 |
+| [电化学与储能](../../content/maps/electrochemistry-and-energy-storage.md) | C首次进入该领域，旧两讲演指定读并视觉核关键图/表脚注。全电池相容与能量分母分开，19.3%/25%非往返效率；无原组成/放电/循环轨迹。 | 2026-12-25，同电芯清单及固定倍率、温度、截止电压原记录。 |
+
+C最近三次为免疫耐受、昼夜节律与首次电化学，不连续重复，近四次含新领域，独立机会保留。Sol两天文初筛因已有覆盖择优排除，但仍计canonical；不按兴趣降低C。12-07存储/跨层/修复/能量/地球/形态，12-08ADMM/恢复/计量，12-09TDC/晶体/TLOE/输运，12-10压缩冷映射/生态/B原件与其余既定回访继续，不由本日新项覆盖。11近期PR三类33端点仅旧PR29两条fsyv明确追问，原文/时间未变并跨日去重；沉默不形成拒绝或永久权重。

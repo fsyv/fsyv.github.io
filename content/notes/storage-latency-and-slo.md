@@ -228,3 +228,9 @@ prefill 为输入建立状态，decode 则持续为已有请求生成后续 toke
 **2026-11-30 AI 候选解释。** [PipeAxes 的同批对照](prefill-layer-slicing-and-transport-granularity.md#sequential-ablation-and-request-targets)说明输出 token/s、同时通过全部 SLO 的请求数与完整会话时长可以有不同排名。双4090、Qwen3-8B的188请求中，native输出495.6 token/s且14项达标，PipeAxes输出472.3 token/s且135项达标。它们对应同一原工作负载，不是跨引擎普遍排名；每秒goodput的计量起止未在指定原文交代，本库不重建其分母。
 
 随后[同SWE轨迹的人为轮间隔对照](prefill-layer-slicing-and-transport-granularity.md#session-duration-and-quality)显示WAN完整会话p95仍可能由Fixed512更短，而其TPOT和全部SLO更差。评价前须明确用户等待的是整会话结束，还是生成阶段的交互目标，并另行核查有损激活表示的质量；这些量不能互相代替。
+
+## Shared-speculative-step
+
+[投机步骤的公共延迟与逐请求预算](speculation-externality-and-request-budgets.md)接在最终产出token/能量解释之后：共同验证成本与各请求接受数不同，吞吐增加仍可能让一部分请求变慢。先核cap相对于哪个AR-step，再分开条件界与完整请求SLO；没有把延迟账本当能量归属。
+
+[CPU KV物理页与准入](cpu-kv-commit-return-and-admission.md)补充排队和流式输出的取舍：更早开始可在CPU饱和时伴随更慢的每token输出，内存峰值改善需和完整请求收益分别测量。

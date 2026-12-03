@@ -59,3 +59,5 @@ endorsement: ai-candidate
 ## Cross-platform-selection
 
 [AF3 的同种子跨平台测量](../notes/numerical-conditioning-and-stability.md#af3-cross-platform-selection)接在两键算子之后：先固定模型、输入与每 seed 的候选集合，再以同平台重编译作对照，分开连续坐标差、top1 身份变化和阈值成功。它提供作者实测而非本库复现，不能由可重复性推出质量或一般稳定性。
+
+接着读[近并列与输出约定](../notes/numerical-conditioning-and-stability.md#near-ties-and-output-contracts)：固定模型之后还须固定返回单一候选还是集合。圆整或扩大候选集可以改变表面一致性，统计分母也随指标改变，不能用后处理一致替代数值误差或成功质量检验。

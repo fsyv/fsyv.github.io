@@ -122,6 +122,12 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 [共享祖先与沙箱放置](../notes/lineage-sharing-and-sandbox-placement.md)接在放置/迁移之后：先核恢复是否保留物理共享，再按身份去重驻留和祖先传输，最后加入工具争用与任务完成。应用边界检查点不替代持久副本恢复，较少字节也不单独证明尾延迟改善。
 
+## Shared-compute-and-physical-kv
+
+[公共投机步骤与请求预算](../notes/speculation-externality-and-request-budgets.md)接在投机产出和逐请求时延之后：先解释所有请求共同等待而接受数不同，再核cap参照、计时窗口及消融，平均吞吐不替代每请求收益。
+
+[CPU KV物理提交与准入](../notes/cpu-kv-commit-return-and-admission.md)接在分页、驻留和排队之后：分清首次写入、整页归还、未来KV预约，再比较调好的slot加排队基线。物理容量增加仍须单独核CPU饱和与跨轮复用。
+
 ## Questions
 
 [来源证据补全](../questions/storage-source-evidence.md)决定哪些机制还不能进入解释；[迁移收益如何计入过渡代价](../questions/storage-migration-evaluation.md)决定怎样比较动态策略。当前范围支持基本分析路径，不支持把不同论文拼成统一最优算法。

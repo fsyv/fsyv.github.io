@@ -389,3 +389,7 @@ $$
 ## Activation-scheduling-boundary
 
 [预填层切片与网络行组](prefill-layer-slicing-and-transport-granularity.md)讨论流水阶段间激活的计算与传输。其有损表示、层间保存和分组插队分别改变字节、GPU连续占用与链路让出，不是历史KV压缩或淘汰。两条路径可能争用资源，但本次没有验证组合收益。
+
+## Cpu-physical-commit-and-admission
+
+[CPU KV按写提交、归还与准入](cpu-kv-commit-return-and-admission.md)补充分页路径的物理条件：逻辑槽位共享不代表匿名页尚未触碰，延后提交和归还也不替代对活动请求未来增长的预约。更多请求进入会改变CPU竞争与批组成，需要另外核流式时延和输出。
