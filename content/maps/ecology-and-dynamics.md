@@ -11,7 +11,7 @@ endorsement: ai-candidate
 
 ## Overview
 
-生态学首先要解释系统自身：种群数量波动时，系统关系如何持续；什么扰动会改变长期状态；跃迁前能观察到什么？本图以局部恢复、吸引域和扰动过程为三条分析线，进入临界减速与预警条件。当前只有两篇旧资料的部分读取及教学推导，是 AI 候选路径，不是生态学的完整综述。
+生态学首先要解释系统自身：种群数量波动时，系统关系如何持续；什么扰动会改变长期状态；跃迁前能观察到什么？本图以局部恢复、吸引域和扰动过程为三条分析线，进入临界减速与预警条件。当前包含两篇理论资料的部分读取、受控酵母实验主文和教学推导，是 AI 候选路径，不是生态学的完整综述。
 
 ## Questions
 
@@ -28,7 +28,8 @@ endorsement: ai-candidate
 1. 从[生态恢复与预警](../notes/ecological-resilience-and-early-warning.md)的 Question/Terms-and-mechanisms 开始，理解生态学自身的持续性问题及术语差异。
 2. 继续该笔记 Local-and-finite-disturbance：用有明确扰动方向和单位的教学反例区分局部恢复与吸引域边界，再加入扰动过程。
 3. 再读 Critical-slowing-down/Boundaries-and-open-questions：先列局部指数恢复、噪声和采样假设，再解释自相关/方差及误报漏报。不要把任意突变都当作同一种分岔。
-4. 对照[合并来源记录](../sources/ecological-resilience-foundations.md)，按 Holling 的定义/吸引域分支与 Scheffer 等的预警分支回查证据位置。来源记录明确未读部分，不能由“经典”推断全部结论已核验。
+4. 再读[受控酵母与采样设计](../notes/ecological-resilience-and-early-warning.md#controlled-yeast-and-sampling)：把固定点定位、持续盐冲击及平行种群相关分开，理解相关时标为何不是预警提前量。原数据/补充未读，不把原报告当本库复现。
+5. 对照[合并来源记录](../sources/ecological-resilience-foundations.md)，按 Holling 的定义/吸引域、Scheffer 等的预警和 Dai 等的受控实验分支回查证据位置。来源记录明确未读部分，不能由“经典”推断全部结论已核验。
 
 ## Branches
 
@@ -48,6 +49,6 @@ endorsement: ai-candidate
 
 [形态发生与空间动力学](morphogenesis-and-spatial-dynamics.md)增加一个稳定性维度：孤立或均匀扰动稳定，不代表非均匀空间模态稳定。其[两细胞反例](../notes/diffusion-driven-pattern-instability.md)复用局部线性化方法，但并非本图生态系统的已验证机制，亦不把空间失稳等同于有限扰动越过吸引域。
 
-噪声强度、采样与控制参数同时变化时，哪些观测或扰动实验能区分恢复变慢与驱动变化？问题保留在[完整解释](../notes/ecological-resilience-and-early-warning.md)；尚无真实数据、误报率或提前量证据，不能标记已解决。潜在存储映射也只作待检验方向，不另建同义问题。
+噪声强度、采样与控制参数同时变化时，哪些观测或扰动实验能区分恢复变慢与驱动变化？问题保留在[完整解释](../notes/ecological-resilience-and-early-warning.md)；已有受控实验主文，尚无本库原数据复算、误报率或提前量验证，不能标记已解决。潜在存储映射也只作待检验方向，不另建同义问题。
 
 [返回地图入口](_index.md)。

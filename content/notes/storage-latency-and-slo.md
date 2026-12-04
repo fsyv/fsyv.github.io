@@ -48,6 +48,8 @@ $$
 
 **机制前置：**[精确与近似 KV 复用](kv-cache-mechanism.md#approximate-reuse)解释为什么拼接分块状态可能改变答案；服务评价必须覆盖该变化。论文结果仅在其任务、负载、硬件与基线实现内成立，本文没有复现实验。
 
+[近似 KV 与生成工作量](approximate-kv-and-generated-work.md)进一步检验完整请求时长：同栈的某些推理配置虽然缩短 TTFT，却因生成更多 token 而更晚完成，另一些场景仍获益。该实测桥梁要求把质量、输出工作量和完成时间共同记录，不是所有近似复用的统一排名。
+
 ## Boundaries
 
 比较两种策略前，应固定请求构成、模型、并发与成功请求口径，并明确是否包含迁移、排队、冷启动和重试。百分位数还需说明采样窗口；不同目标之间的取舍应保留，不能只选择最好看的指标。
@@ -226,3 +228,9 @@ prefill 为输入建立状态，decode 则持续为已有请求生成后续 toke
 **2026-11-30 AI 候选解释。** [PipeAxes 的同批对照](prefill-layer-slicing-and-transport-granularity.md#sequential-ablation-and-request-targets)说明输出 token/s、同时通过全部 SLO 的请求数与完整会话时长可以有不同排名。双4090、Qwen3-8B的188请求中，native输出495.6 token/s且14项达标，PipeAxes输出472.3 token/s且135项达标。它们对应同一原工作负载，不是跨引擎普遍排名；每秒goodput的计量起止未在指定原文交代，本库不重建其分母。
 
 随后[同SWE轨迹的人为轮间隔对照](prefill-layer-slicing-and-transport-granularity.md#session-duration-and-quality)显示WAN完整会话p95仍可能由Fixed512更短，而其TPOT和全部SLO更差。评价前须明确用户等待的是整会话结束，还是生成阶段的交互目标，并另行核查有损激活表示的质量；这些量不能互相代替。
+
+## Shared-speculative-step
+
+[投机步骤的公共延迟与逐请求预算](speculation-externality-and-request-budgets.md)接在最终产出token/能量解释之后：共同验证成本与各请求接受数不同，吞吐增加仍可能让一部分请求变慢。先核cap相对于哪个AR-step，再分开条件界与完整请求SLO；没有把延迟账本当能量归属。
+
+[CPU KV物理页与准入](cpu-kv-commit-return-and-admission.md)补充排队和流式输出的取舍：更早开始可在CPU饱和时伴随更慢的每token输出，内存峰值改善需和完整请求收益分别测量。

@@ -29,3 +29,10 @@ Simon Parsons、Howard D. Flack、Trixie Wagner，*Use of intensity quotients an
 [既有衍射笔记的反演扩展](../notes/bragg-diffraction-and-structural-inference.md#anomalous-scattering-and-inversion-pairs)保留原先实因子镜像例，并用 AI 复振幅算例解释假设改变后为何可能出现反向强度差。这是对理想模型的候选推广，未把一维例子当真实原子参数、三维手性或结构唯一性证明。
 
 研究价值高，给到期的镜像歧义问题增加原始方法和同数据比较；启发价值高，说明平均化可能抹掉识别所需的不对称。可靠性中：指定原文可定位，但没有配对原数据、系统误差复算或独立精修。本文不解决一般相位问题或所有结构唯一性。
+
+
+## Supplement-index-followup
+
+2026-12-02 到期增读原方法和官方补充目录。IUCr 的三 ZIP 直接获取返回 403，PMC 附件遇挑战；EuropePMC 全文 XML 可读，同研究[补充包接口](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3661305/supplementaryFiles)一次成功返回 application/zip、12671642 字节，SHA256 为 d61ec396ae45667caef7593377f5e05a31be50ea5151ad7827b941615fddb3b0。实际只列外层及嵌套目录：sup2 有 L_Alanine_B.cif；sup3 有 L_Alanine_B.fcf；sup4 有 cif2ta.out、xtopas.dat、weighted.hkl、cif2ta.inp、TA.cif。文件名与归档可取得不证明其具体内容已验证。
+
+成功包没有保存；随后重取超时或慢流中止，未打开上述成员正文、解析反射对或权重、计算反演比例、执行 TOPAS 或独立精修。故本轮只补可追溯工件入口与读取界限，不列新精修发现，既有数值仍是原论文报告。2026-12-09 仅在实际可读成员与波长/配对/权重条件齐备后推进。

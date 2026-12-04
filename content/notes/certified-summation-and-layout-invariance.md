@@ -10,7 +10,7 @@ endorsement: ai-candidate
 math: true
 ---
 
-**判断归属：AI 候选。** 条件化机制与实验来自 [CertiSum v1 指定阅读](../sources/paper-certisum.md)，本页解释未获用户确认，未独立审查内核或运行 GPU。
+**判断归属：AI 候选。** 原有条件化机制与实验来自 [CertiSum v1 指定阅读](../sources/paper-certisum.md)；12-01新增 [Unimatch v1](../sources/paper-unimatch.md) 的输出分区、forward保证与准确度反例。本页解释未获用户确认，未独立审查内核或运行GPU。
 
 ## Fixed-terms-and-exact-sums
 
@@ -35,6 +35,20 @@ math: true
 另一组在 MI350X 上用全局 $4\times4096$ ，每 40 步恢复并依次切换 1 GPU、DP4、CP2、TP4、DP2。CertiSum 与不间断的单 GPU 参考保持 200 步相同；非精确 MXFP4 twin 从第 41 步开始分歧。同点单 GPU 恢复对照帮助排除仅由 checkpoint 引起差异。这一组才直接补上执行布局变化的证据。
 
 精确性有代价。在 FineWeb-Edu、三种 8B–14B 模型和较大输入 $4\times4096$ 或 $1\times16384$ 下，CertiSum 相对非精确 MXFP4 twin 的时延高 11.8%–60.5%。较小输入的六个 TP 设置中，其时延为普通 BF16 的 1.05–1.36 倍。通信、时钟和部分 graph replay 等实现差异也在比较内，不能把这些数值解释为纯证书开销。相对 BF16 的某些较大输入加速亦不建立相同训练轨迹下的因果消融。
+
+## Output-partitions-and-forward-guarantees
+
+2026-12-01新增AI候选：[Unimatch](../sources/paper-unimatch.md)提供另一条实现路线。问题仍是并行布局改变时哪些运算必须相同，但它先问能否消除那次部分求和，再处理无法消除的归约。这不同于先要求所有原生归约都满足同一证书，也不替代前述CertiSum的特定MXFP4训练轨迹证据。
+
+考虑一个两层投影。原生Col+Row布局在第二投影按求和维度分割，因此各GPU算一段部分和、先舍入，再通过all-reduce合并；分割方式改变会改变舍入位置。改成Col+Col后，第二投影按完整输出列分给GPU，每个输出列都在同一GPU使用完整求和维，最后gather完整输出。这样消除了该输出的跨GPU部分求和，却增加输入gather和布局转换。作者用tile分布与epilogue重叠通信处理这笔成本，逻辑变化本身不保证免费。
+
+上下文并行、splitKV与专家并行仍需合并。Unimatch在第一次受布局影响的合并之前，把共同项转成共同尺度的整数。注意力把key按绝对位置固定在128-key网格，anchor、level和scale规则也固定。正式local-anchor取query所在块中最大可见score。归约树可以变化的前提仍是相同的单项算子、块网格与尺度，以及整数范围满足实现约束；不能仅由整数加法可结合就推出任意实现逐位相同。
+
+原文§7.4在64张H20、Qwen3-30B-A3B与含GDN的Qwen3.6-35B-A3B上，对同一批responses作端到端重放。相对原生vLLM rollout/Megatron trainer，四组短长step-time比为1.036、1.000、1.023、0.985。时间接近原生时，资源代价仍可能显著：TP通信量为2.00–2.30倍，一组长step的trainer峰值显存为1.21–1.34倍，CP单算子峰值最高4.34倍。这些是不同测量范围，不能把单算子峰值当完整训练峰值，也不能仅用step均时判断部署容量。
+
+更关键的增量是逐位一致与准确度可以分离。§7.6把Qwen3-30B-A3B的attention anchor改成一个norm-based Cauchy–Schwarz上界；该上界过宽，数值在共同固定尺度上大量被舍掉。这个消融仍通过受测模型的每项bitwise test，却有62.55%的attention行被舍入成零。它是故意更换anchor的消融，不是正式local-anchor方案的归零率。这个消融直接把“布局间相同”和“接近数值参照”分开，一个不能替代另一个。
+
+保证范围也要随计算阶段区分。作者保证forward token log-prob；attention backward仍用FA3，梯度会随CP布局变化，不能扩成整个optimizer轨迹恒同。硬件限于同指令输出相同bits的GPU，定点布局依模型context和value范围设置，新非结合算子需要对应kernel。研究价值在补具体布局变换，启发价值在用真实消融分开一致与准确；整体作者实验仍未经本库GPU复现。
 
 ## Links
 
