@@ -128,6 +128,12 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 [CPU KV物理提交与准入](../notes/cpu-kv-commit-return-and-admission.md)接在分页、驻留和排队之后：分清首次写入、整页归还、未来KV预约，再比较调好的slot加排队基线。物理容量增加仍须单独核CPU饱和与跨轮复用。
 
+## Evaluation-and-decision
+
+在[逐请求服务目标](../notes/storage-latency-and-slo.md)之后，读[基准保真与部署选择](../notes/benchmark-fidelity-and-deployment-choice.md)：先保留真实调用依赖，再看并列集合允许哪些配置和损失；分数误差与实际选择错误分别评价。
+
+[固定直存调用链的结果检查](../notes/kv-cache-optimization.md#application-result-validation)接在完成顺序之后，区分参数保活、完成通知和 I/O 结果验收。[取消与远端回收](../notes/storage-latency-and-slo.md#cancellation-and-reclamation)接在工具批次收尾之后，把本地终止与目标消失分项记账；两者只共享“局部确认须对应具体义务”的结构，不互相替代系统证据。
+
 ## Questions
 
 [来源证据补全](../questions/storage-source-evidence.md)决定哪些机制还不能进入解释；[迁移收益如何计入过渡代价](../questions/storage-migration-evaluation.md)决定怎样比较动态策略。当前范围支持基本分析路径，不支持把不同论文拼成统一最优算法。

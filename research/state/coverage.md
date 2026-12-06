@@ -727,3 +727,22 @@ C最近三次为进化选择、免疫耐受和昼夜节律，不连续重复；�
 | [电化学与储能](../../content/maps/electrochemistry-and-energy-storage.md) | C首次进入该领域，旧两讲演指定读并视觉核关键图/表脚注。全电池相容与能量分母分开，19.3%/25%非往返效率；无原组成/放电/循环轨迹。 | 2026-12-25，同电芯清单及固定倍率、温度、截止电压原记录。 |
 
 C最近三次为免疫耐受、昼夜节律与首次电化学，不连续重复，近四次含新领域，独立机会保留。Sol两天文初筛因已有覆盖择优排除，但仍计canonical；不按兴趣降低C。12-07存储/跨层/修复/能量/地球/形态，12-08ADMM/恢复/计量，12-09TDC/晶体/TLOE/输运，12-10压缩冷映射/生态/B原件与其余既定回访继续，不由本日新项覆盖。11近期PR三类33端点仅旧PR29两条fsyv明确追问，原文/时间未变并跨日去重；沉默不形成拒绝或永久权重。
+
+
+## 2026-12-07 结果验收、并列选择、嗅觉组合与远端回收
+
+复用唯一research/batch-2026-12-01与OPEN Draft PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd未变。旧16项决定逐行保留，新增A1/B1/C1/B2，共20待审；未合并候选不当正式接受。12canonical（A6/B4/C2）、6指定部分deep（各2），不是6篇全文，40/35/25未实测。旧明确TDC实现/设备验证与原件任务仍缺，研究partial；实际审核、构建与交付另记[回执](runs/2026-12-07.md)。
+
+| 问题 / 入口 | 本日进展、障碍或未选原因 | 下次（上海） |
+| --- | --- | --- |
+| [GPU直存](../../content/notes/kv-cache-optimization.md#application-result-validation) | A1首次追到固定LMCache合并/实际旧服务链。参数保活与事件完成未接完成字节验收；当前重构只局部对照，设备故障/同请求输出未运行。 | 2026-12-14，仅固定设备/版本的deferred-error、字节与输出原件。 |
+| [迁移](../../content/questions/storage-migration-evaluation.md)、[来源](../../content/questions/storage-source-evidence.md)、[跨层](../../content/questions/web3-evaluation-evidence.md) | 仅库内到期复评。Rocksteady无已识别Linux x86运行对象，未编译而非编译失败；多源全文/冷热计费新入口及完整同语义跨层服务场景未增，本轮未外查。 | 2026-12-14，仅两读/新写/回放side-log、可归属原文或完整场景原件。 |
+| [剪枝修复](../../content/notes/depth-pruning-and-repair.md)、[投机能量](../../content/notes/storage-latency-and-slo.md#accepted-tokens-and-energy)、[能量归属](../../content/notes/storage-latency-and-slo.md#request-energy-attribution) | 三题录仍v1、限定工件查询未取归属实现/CSV/计量日志。fold与部署、prefill边界、热缓存固定背景原件未执行；不把未取得写成不存在。 | 2026-12-14，仅上述归属实现/原记录推进。 |
+| [工具收尾](../../content/notes/storage-latency-and-slo.md#batch-completion-and-environment)、[预填传输](../../content/notes/prefill-layer-slicing-and-transport-granularity.md) | 旧同样本工具轨迹仍仅库内复评；PipeAxes只限定查询摘要片段，未新正文/版本或prefix-hit/完整会话原件。B2补取消边界，不替代原工具调度任务。 | 2026-12-14，固定同样本/完整会话同工作量原件。 |
+| [群体记忆](../../content/notes/repetition-memory-and-plurality-consensus.md) | 库内读规则与既有四节点例，未新增有限规模模拟，不重复旧反例凑发现。 | 2026-12-14，明确有限规模和按记忆年龄组的条件律模拟。 |
+| [地球物理](../../content/maps/geophysics-and-inverse-evidence.md)、[形态发生](../../content/maps/morphogenesis-and-spatial-dynamics.md) | 主控仅库内复评两地图；独立磁年代/跨脊剖面、非线性稳定图样/实际物质仍缺。今天未外查，不称无公开成果。 | 2026-12-14，仅上述独立原件触发，不重复一般机制。 |
+| [基准与部署选择](../../content/notes/benchmark-fidelity-and-deployment-choice.md) | B1新读旧窗口遗漏，分数失真、集合并列和真实选择损失分开；H1失败保留，原receipt/逐task数据/分析代码与GPU未复核。 | 2026-12-14，明确原冻结材料/逐task数据与实际tie政策。 |
+| [取消与回收](../../content/notes/storage-latency-and-slo.md#cancellation-and-reclamation) | B2读固定SDK/实验指定范围与default600 CSV，18主试验和另3样本分开。未原events复算/Docker，manual右删失、容量时长不当能量。 | 2026-12-14，原events、其他cancel窗口或修复对照。 |
+| [感觉神经科学](../../content/maps/sensory-neuroscience-and-coding.md) | C首次进入嗅觉编码，两旧讲演指定读/关键图视觉核；多对多与浓度招募、受体参与定靶分层，未原逐细胞数据/行为读出或现代普遍性。 | 2026-12-28，原浓度/阈值/重复及独立行为证据。 |
+
+C最近三次为昼夜节律、电化学、首次嗅觉神经编码，不连续重复，近四次保留未覆盖领域独立机会。12-08 ADMM/恢复/计量，12-09 TDC/晶体/TLOE/输运/B原件，12-10压缩冷映射/生态/B原件，12-11 AF3/交通/CLOCK/PARK与其他既定原件，12-22进化、12-23免疫、12-24昼夜、12-25电化学安排保留。新项不替代旧明确追问，无新反馈不等于负反馈或长期主题权重变化。

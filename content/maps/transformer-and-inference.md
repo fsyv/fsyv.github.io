@@ -106,3 +106,5 @@ endorsement: ai-candidate
 [近似状态与生成工作量](../notes/approximate-kv-and-generated-work.md)接在上下文兼容与质量义务之后：先看独编块遗漏前文，再分开固定轨迹损伤诊断、自由生成长度和完整请求完成。首 token 节省与新增 decode 工作可以方向相反。
 
 [投机公共步骤](../notes/speculation-externality-and-request-budgets.md)和[CPU KV物理生命周期](../notes/cpu-kv-commit-return-and-admission.md)提供服务层的两项补充：分别固定共同计算的成本承担与未来驻留的准入。两者都可能改变批组成，须另检每请求时延与输出一致性。
+
+[基准保真与部署选择](../notes/benchmark-fidelity-and-deployment-choice.md)接在服务目标和配置之后：保留调用依赖，再分开基准分数、并列候选与真实任务选择损失。模型或调度改变引起的输出分岔仍需另验。直存分支另以[固定应用的结果验收](../notes/kv-cache-optimization.md#application-result-validation)补上参数存活与完成字节校验的区别，不由事件完成宣布数据有效。

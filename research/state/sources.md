@@ -795,3 +795,27 @@ B 窗口为 2026-10-09T07:30:00+08:00—2026-10-16T07:30:00+08:00，核查至07:
 | doi:10.1038/nature08227；[Scheffer等PDF](https://pdodds.w3.uvm.edu/files/papers/others/2009/scheffer2009a.pdf) | P15；10-15 / 10-15 | 2009-09-03；53–55 Theory/Boxes1–3/Fig1–2图注、57–58 Outlook；56/补充/引用未深核；Box2为transcritical |
 
 历史日期表中的10-xx首/最近读取均为2026年；P15的Native和Obsidian错误已显式纠正，其他未读部分没有升级为已核。
+
+
+## 2026-12-07 固定结果消费、部署选择、嗅觉组合与取消回收
+
+正式活动 research/batch-2026-12-01，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，PR34待审。旧候选只用于去重与继续研究，不视为已接受。实际12canonical筛查对象（A6/B4/C2）、6指定部分deep（各2），不等于6篇全文或独立实验；40/35/25为投入参考，未精确采集。全部旧日期块保留。
+
+| canonical / 固定版本 | 实际阅读与身份 | 增量、选择或排除原因 |
+| --- | --- | --- |
+| arxiv:2610.30868 v2；uGDS 05bada9174eed5055cf886fac385ff191cf86f6a | 12-07回访；官方题录仍v2，首提10-22T07:45:58Z/v2 10-23T01:57:07Z。README News/示例环境及callback1–58指定深读范围一；未重新深读论文。 | A1沿作者入口追上游实际集成；未绑定性能二进制，不重荐旧速度图。 |
+| LMCache PR4420 / ac2f9cf3e19aa9282df61a5e0769227ae41cf225；当前局部980aeedae9aa8cd95c15b7ec981a19c3ace43ad8 | 合并2026-08-18T01:54:10Z；固定提交/结果/上层/测试指定范围与归档符号筛查深读二，精确见[来源](../../content/sources/paper-ugds.md#lmcache-result-consumption)。当前committer12-06T13:36:41Z，仅新backend与context局部，未新staging全链。 | A1：保活/完成与完成字节验收分离。原码可靠高、设备后果未验，整体中；研究高/启发中。未运行外部代码/GPU/故障，不以旧size0例当应用输入。 |
+| arxiv:2610.30552 v1；Repair | 12-07仅官方题录与精确题名/code限定查询；未深读。 | 未定位归属fold实现/CSV，未匹配部署；查询未取不证明不存在，零新发现。 |
+| arxiv:2610.40287 v1；AcceptedTokens | 12-07仅官方题录与限定工件查询，仍v1；未深读。 | 仍缺能量时间戳/prefill边界与原日志，不用第三方解读填补。 |
+| arxiv:2611.13802 v1；StepSplit | 12-07仅题录及限定code查询，仍v1；未深读。 | 未取得热缓存跨窗口原件，不重复归属公式当新实证。 |
+| PipeAxes / 既有来源 | 12-07仅精确名称/github查询所见摘要片段，未打开正文或独立核版本。 | 保守计入筛查；未归属实现或prefix-hit/完整会话JSON，搜索未取不作不存在判断。 |
+| arxiv:2612.04608 v1；Pathak | 首提12-02T20:38:31Z、12-04公告；12-07首次指定深读HTML §§III–IV/VI–VIII/X、TablesI–VII，未图像视觉/原receipt/逐task数据/分析脚本/GPU。 | B1入选：依赖删除与并列选择损失分开；H1失败/参照floor/离线重评分保留。研究高/启发高/可靠中，完整见[来源](../../content/sources/paper-serving-benchmark-choice.md)。 |
+| arxiv:2612.04803 v1；Liu/ Lu | 首提12-03T01:34:56Z、12-04公告；12-07指定读contract/probe/资源账本/limits、固定artifact20c55536fe1dd369d4935e6fd91f0e0e5a8ed163指定范围、SDK e654726234172564860a76b82d2b26909bbf4aa8 sandbox.py759–870、官方default600 CSV3行。 | B2入选：已接受未交ID的清理责任。未原events/完整ZIP重算或Docker；研究高/启发高/整体可靠中。完整见[来源](../../content/sources/paper-cancellation-reclamation.md)。 |
+| arxiv:2612.05921 v1；XPool；Donghua Jiang/Yuqing Yang/Yangjia Hu/Wei Liu/Kai Liu/Jianchen Zhu | 首提12-03T15:31:39Z、12-04公告；12-07仅[题录/摘要/history](https://arxiv.org/abs/2612.05921v1)。 | 择优暂缓，不援性能；研究高/启发高/仅摘要可靠低，不建永久解释。 |
+| arxiv:2612.05058 v1；Esteban Vargas-Bernal/Naoki Masuda | *Improving early warning in network dynamics by adding designed dynamical noise*，首提12-03T06:02:29Z、12-04公告；12-07仅[题录/摘要/history](https://arxiv.org/abs/2612.05058v1)。 | 暂缓；协方差/线性化/扰动安全和模拟未核，不以题名更新生态结论。研究中/启发高/仅摘要可靠低。 |
+| Linda B. Buck；Unraveling the Sense of Smell；2004-12-08 Nobel lecture | C初筛1，指定deep1：印269–277（PDF3–11），印274 Fig7/8实际视觉；[官方PDF](https://www.nobelprize.org/uploads/2018/06/buck-lecture.pdf)。2005期刊DOI10.1002/anie.200501120仅别名题录，未期刊正文。 | C1合并两讲演为一解释；同细胞响应/RT-PCR、14细胞谱与浓度招募，未原实验全文或知觉容量。 |
+| Richard Axel；Scents and Sensibility: A Molecular Logic of Olfactory Perception；2004-12-08 Nobel lecture | C初筛2，指定deep2：印236–242（PDF3–9），印239 Fig3视觉、238 Fig2正文/图注；[官方PDF](https://www.nobelprize.org/uploads/2018/06/axel-lecture.pdf)。 | C1嗅觉首次独立探索，受体身份汇聚/替换邻近靶球，不把受体写成独自定靶；研究中/启发高/限定历史机制可靠高。两原件不等原实验复现，见[阅读范围](../../content/sources/buck-axel-olfaction-lectures-2004.md)。 |
+
+B选择性窗口2026-11-30T07:30+08—12-07T07:30+08，并补上次12-04终点遗漏。实际约07:40:30+08读六recent首屏标题DC50/PF28/OC50/soc-ph43/LG50/AI50，最新12-04公告；非分页/replacement/会议期刊穷尽。四B候选均早于12-04监测终点首提，属于补遗漏，不冒称上次后新首发。C两讲演为旧资料新读，历史受体数量/组合估计不当当前普查或实际感知容量。
+
+当前PR34与近期11研究PR三类33端点无新增可信反馈；只有PR29两条原有fsyv追问、原文/时间未变，已跨日去重。继续研究不等接受，不从沉默改长期权重。工具失败、真实审核/同SHA构建及发布阶段由[12-07回执](runs/2026-12-07.md)记录，不预填成功。
