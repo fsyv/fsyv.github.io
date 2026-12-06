@@ -22,7 +22,7 @@ Prashant Kumar Pathak，*When Does a Cheaper LLM Serving Benchmark Pick the Wron
 
 确认主块使用 RTX A6000 48GB；Qwen2.5-7B-Instruct/Mistral-7B-Instruct-v0.3，vLLM0.11.2/SGLang0.5.23；八配置为并发 8/32×批 token 2048/8192×prefix cache 关闭/开启。FP16、temperature0、seed7，每调用128token，主三调用链每秒4任务，每cohort60题、两重复，fresh server/candidate block。跨引擎对应旋钮近似，不是完全相同机制。
 
-Table V 的 Qwen/vLLM、45.4 秒窗口：flatten 全八候选进 99.2%–100% 并列集，replay 仅四个并发 32 候选；测试最好51.7%、最差27.9%，此点live参照损失0，最差成员超额23.8个百分点。随机并列全网格峰10.8个百分点，不等于每次必损23.8。Table IV 的低并发/cache关闭对照，live/flatten/replay首内容12.20/20.61/12.17秒，任务46.1/24.1/46.0秒，支持等待重叠解释；首内容不是纯queue。
+Table V 的 Qwen/vLLM、45.4 秒窗口：flatten 全八候选进 99.2%–100% 并列集，replay 仅四个并发 32 候选；测试最好51.7%、最差27.9%，此点live参照损失0，最差成员超额23.8个百分点。随机并列全网格峰10.8个百分点，不等于每次必损23.8。Table IV 的低并发/cache关闭对照，live/flatten/replay首内容均值12.20/20.61/12.17秒，任务中位数46.1/24.1/46.0秒（跨cohort与重复取均值），支持等待重叠解释；首内容不是纯queue。
 
 §VII 的 H1 平均超过5个百分点未通过：vLLM均值4.2/单侧下界2.4，SGLang6.0/下界1.7；Mistral无正超额。replay主块未见正超额、上界至多3.7，但live参照不为零，另1任务/秒条件中其与replay都可损失6.7。不同期限最大值不直接相减。后验计时与正确性解释不冒充预先确认机制。
 
