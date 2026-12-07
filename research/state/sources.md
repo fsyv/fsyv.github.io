@@ -819,3 +819,24 @@ B 窗口为 2026-10-09T07:30:00+08:00—2026-10-16T07:30:00+08:00，核查至07:
 B选择性窗口2026-11-30T07:30+08—12-07T07:30+08，并补上次12-04终点遗漏。实际约07:40:30+08读六recent首屏标题DC50/PF28/OC50/soc-ph43/LG50/AI50，最新12-04公告；非分页/replacement/会议期刊穷尽。四B候选均早于12-04监测终点首提，属于补遗漏，不冒称上次后新首发。C两讲演为旧资料新读，历史受体数量/组合估计不当当前普查或实际感知容量。
 
 当前PR34与近期11研究PR三类33端点无新增可信反馈；只有PR29两条原有fsyv追问、原文/时间未变，已跨日去重。继续研究不等接受，不从沉默改长期权重。工具失败、真实审核/同SHA构建及发布阶段由[12-07回执](runs/2026-12-07.md)记录，不预填成功。
+
+
+## 2026-12-08 有符号能量、回放合同、光合瞬态与精确聚合
+
+继续唯一research/batch-2026-12-01，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，PR34待审。实际9canonical（A4/B4/C1）、6指定范围deep（各通道2），不是6篇全文；独立复核及同研究工件不重复计数。40/35/25投入参考未精确计时，旧日期块全文保留。
+
+| canonical / 固定版本 | 实际读取身份与范围 | 增量、选择或排除 |
+| --- | --- | --- |
+| arxiv:2611.09169 v1；ADMM；固定归档dbc85ba3e257a389e95106c2b3c50431ce1ef9d1 | 首提11-06T08:51:05Z，题录仍v1、main仍b47d6b67a0a9ec4d4d9079d8e5f8ae6a73aff11b。deep1原§3.2–3.3/Lemma3.2/式3.2–3.11/Table1、Appendix A式A.1–A.8；deep2固定core README14–32/verify.py12–170/JSON字段。 | A1：只把28,745B positive.json作数据，SHA2563434149f168696c94029fc83da7b3158513c3f013c134dba6e1ec490444dfaaa；独立Fraction重建16矩阵224枢轴>1e-7、流平衡/非负权/二维核。core仅[1.5,1.885]，非从0覆盖；作者代码仅读不执行，完整解析/Lean未形式化。研究高/启发高/限定代数可靠高，见[来源](../../content/sources/paper-admm-multiplier-step.md#core-certificate-check)。 |
+| arxiv:2610.41508 v1；HiState | 12-08题录仍v1，首提10-30T09:59:44Z；限定题名/作者/github工件查询，未新增deep。 | 未取归属模型/GPU/输入/恢复边界原日志，不称不存在；研究高/启发中/实际恢复证据不足。 |
+| arxiv:2611.13412 v1；Bursts | 12-08题录仍v1，首提11-10T00:46:51Z；限定归属工件查询，未deep。 | 未固定恢复原件，不重复命中曲线当恢复验证；研究高/启发高/本轮证据不足。 |
+| arxiv:2610.42148 v1；Flide v0.2.3 release | 论文仍v1；[release](https://github.com/OmniJev/Flide/releases/tag/v0.2.3)发布12-06T16:14:40Z，固定a38f48ecda2d8cfd567ce41f592daebc969611f1。仅读release/compare提交与文件名元数据，未新版kernel。 | 新实现版本元数据，不是新论文。release自述GDN末位舍入改变/更接近float32未独立验；不继承v0.2.1验证或称新恢复正确。研究高/启发高，元数据可核、数值主张仅作者自述。 |
+| arxiv:2612.07778 v1；Jia等；伴随68333c32786af374c0ab5d43bc4558df20f9fb86 | 首提12-04T16:41:29Z、12-07公告；指定deep读HTML §§1–6/Tables1–5及固定README/manifest/reproduce.py/check_table5.py四文件全文，未PDF/图视觉。 | B1：身份/串行等变/准入/分母/逐请求分层。独立Decimal仅核16印刷百分数；原strict build/12日志对/258矩阵/engine joins未提供，未执行作者code/引擎。研究高/启发高/限定理论高、测量中，见[来源](../../content/sources/paper-kv-trace-replay.md)。 |
+| arxiv:2612.07609 v1；Wogrin/Santosuosso | 首提12-04T15:01:57Z、12-07公告；指定deep读HTML §§I–V模型/KKT/Thm1双向证明/Cor1/案例设置与图注，未PDF视觉/原数据/代码。 | B2：特定LP内保最优值的双价存在性条件；AI四时段100/1/1例由主控精确有理原始/对偶证书核，非solver/作者复现。研究高/启发高/限定证明中高、测量中，见[来源](../../content/sources/paper-storage-exact-time-aggregation.md)。 |
+| arxiv:2612.07902 v1；CENT$；Hakbeom Jang等七人 | 首提12-04T18:09:30Z、12-07公告；仅abs/history。 | 择优暂缓，不援吞吐或staging结果验收结论；研究高/启发高/仅摘要低。 |
+| arxiv:2612.05058 v1；Vargas-Bernal/Masuda | 首提12-03T06:02:29Z、12-04公告；本轮仅题录/摘要/history，未新增deep。 | 仍未核协方差、线性化、扰动安全与原模拟，不以题名更新生态解释；研究中/启发高/仅摘要低。 |
+| calvin:carbon-photosynthesis:1961-12-11；Nobel官方讲演 | 旧资料新读，C唯一canonical；deep1印620–626、deep2印633–637，视觉核634Fig14/15及637Fig17，未全文/原实验。 | C1首次光合代谢。标记程度/活性池/通量分开，关灯与1%→0.003%CO2/6°C反向瞬态；六碳中间物未独立分离历史边界保留。研究中/启发高/历史解释高、原定量复核中，见[来源](../../content/sources/calvin-carbon-photosynthesis-1961.md)。 |
+
+B选择性窗口2026-12-01T07:30+08—12-08T07:30+08并补昨日遗漏；六recent首屏DC50/PF27/OC50/soc-ph41/LG50/AI50最新12-07公告，非分页/replacement/期刊会议穷尽。四B候选首提均早于昨日终点，不冒称昨日后新首发；A的Flide为新实现release、ADMM为旧文新验证，C为旧讲演新读。
+
+当前及近期11研究PR三类33端点无新增可信反馈，PR29两旧fsyv评论原文/updated不变并跨日去重。沉默不构成采纳或负反馈，不改长期主题权重。访问失败、原件缺口与实际独立审核/同SHA构建/发布只据[12-08回执](runs/2026-12-08.md)记录，不预填成功。

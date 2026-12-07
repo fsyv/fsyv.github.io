@@ -746,3 +746,22 @@ C最近三次为免疫耐受、昼夜节律与首次电化学，不连续重复�
 | [感觉神经科学](../../content/maps/sensory-neuroscience-and-coding.md) | C首次进入嗅觉编码，两旧讲演指定读/关键图视觉核；多对多与浓度招募、受体参与定靶分层，未原逐细胞数据/行为读出或现代普遍性。 | 2026-12-28，原浓度/阈值/重复及独立行为证据。 |
 
 C最近三次为昼夜节律、电化学、首次嗅觉神经编码，不连续重复，近四次保留未覆盖领域独立机会。12-08 ADMM/恢复/计量，12-09 TDC/晶体/TLOE/输运/B原件，12-10压缩冷映射/生态/B原件，12-11 AF3/交通/CLOCK/PARK与其他既定原件，12-22进化、12-23免疫、12-24昼夜、12-25电化学安排保留。新项不替代旧明确追问，无新反馈不等于负反馈或长期主题权重变化。
+
+
+## 2026-12-08 状态下界、回放合同、光合干预与双价值聚合
+
+沿唯一research/batch-2026-12-01与OPEN Draft PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd未变。旧20项决定逐行保留，新增A1/B1/C1/B2，共24待审；未并候选不视为正式接受。实际9canonical（A4/B4/C1）、6指定范围deep（各2），40/35/25未精确计时。旧明确TDC实现、真实设备和原数据执行缺口仍在，研究partial；选择性检索范围与交付阶段分开见[回执](runs/2026-12-08.md)。
+
+| 问题 / 入口 | 本日进展、障碍或未选原因 | 下次（上海） |
+| --- | --- | --- |
+| [ADMM有限记忆](../../content/notes/two-block-admm-multiplier-step.md#independent-core-certificate) | A1独立重建下降/状态下界及224个有理LDL枢轴；核清core只覆盖[1.5,1.885]，不是从0覆盖。小于1.5先行定理未读，完整解析/Lean未形式化。 | 2026-12-15，仅完整解析桥梁、先行定理核验或端点新证据。 |
+| [恢复与积压](../../content/notes/session-cache-pressure-and-metastability.md#cache-recovery-and-session-backlog)、[验证门槛](../../content/notes/kv-cache-mechanism.md#verification-gates) | HiState/Bursts仍v1，限定查询未取归属恢复原日志；Flide有12-06 v0.2.3 release，仅读元数据未新版kernel，不继承v0.2.1验证。 | 2026-12-15，固定模型/GPU/输入/恢复边界原件或v0.2.3同请求概率/内核验证。 |
+| [Callo](../../content/notes/kv-cache-optimization.md#invalidated-kv-and-verification)、[选种区间](../../content/notes/epidemic-forecast-interval-validation.md)、[现场故障](../../content/notes/storage-replica-reliability.md#annual-counts-and-repair-risk) | 主控到期库内复评，A预算优先core可得数据，未新增外查。普通流量分位/门槛、选种时点重算、同群退役/短时修复原件仍缺；不称外部无成果。 | 2026-12-15，仅相应可归属运行、可评分样本或短时故障时序。 |
+| [计量稳定度](../../content/maps/metrology-and-frequency-stability.md) | 主控库内读地图/Allan解释及来源，无匹配公开序列及参考钟/采样间隙/CI对象；未新增外查、仪器或置信区间计算。 | 2026-12-15，公开序列、参考贡献和采样/间隙/估计法齐备后推进。 |
+| [数值一致](../../content/notes/certified-summation-and-layout-invariance.md#output-partitions-and-forward-guarantees)、[联合长度](../../content/notes/joint-request-lengths-and-serving-prediction.md) | 库内复评，无新原kernel/同responses或固定revision/配对trace外查；B1的身份与调度不替代数值/完整服务原测量。 | 2026-12-15，仅明确实现/配对trace/原测量。 |
+| [KV trace回放](../../content/notes/kv-trace-identity-and-replay-schedule.md) | B1新增身份合同、准入反例、两命中分母及留出逐请求差。原build/12日志对/258矩阵/joins未提供，16百分数算术不当回放复现。 | 2026-12-15，原件或具体引擎最小事件集合及收集成本。 |
+| [储能时间聚合](../../content/notes/storage-time-aggregation-and-dual-values.md) | B2新读双对偶存在性条件，AI时序例100/1/1精确原始/对偶核。只保模型内最优值，非任意解可展开或先验算法，原24配置未复现。 | 2026-12-15，公开时序/原解/对偶或明确扩展模型。 |
+| CENT$与designed noise | 前者仅摘要/版本择优暂缓，后者仍v1仅摘要复查；未将吞吐、staging验收或生态干预机制当已核。 | 2026-12-15，有正文预算或明确原件再读。 |
+| [生化与光合碳代谢](../../content/maps/biochemistry-and-enzyme-kinetics.md) | C首次植物光合代谢，单源两范围/关键图核；活性池与互补干预建立历史机制链，未原计数/重复/完整原子账本。 | 2026-12-29，以可归属原方法、逐时计数、标记程度及重复记录触发。 |
+
+C最近三次为电化学、嗅觉神经编码和首次植物光合代谢，不连续重复，近四次保留未覆盖领域机会；共享生化地图不代表本次选题已被旧单酶问题覆盖。12-09 TDC/晶体/TLOE/输运、12-10压缩冷映射/生态、12-11 AF3/交通/CLOCK/PARK、12-14存储/地球/形态等既定原件回访继续，12-22进化/23免疫/24昼夜/25电化学/28嗅觉安排保留。没有新增真实反馈，不从沉默或一次意见永久改变方向权重。

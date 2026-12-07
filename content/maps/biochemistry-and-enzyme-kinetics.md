@@ -11,7 +11,7 @@ endorsement: ai-candidate
 
 ## Overview
 
-本主题先问酶反应自身的问题：底物增加为何出现速率饱和，宏观速率能识别哪些结合、解离和催化过程？当前范围是单底物反应链、质量守恒、准稳态约化及其识别边界。组织与现代推导为AI候选，尚无真实酶数据或一般网络结论。
+本主题先问酶反应自身的问题：底物增加为何出现速率饱和，宏观速率能识别哪些结合、解离和催化过程？当前从单底物反应链、质量守恒及准稳态识别，扩展到光合代谢池、同位素标记和互补干预。组织与现代推导为AI候选；历史实验依据指定原文，不称本库仪器复现或一般网络定理。
 
 ## Prerequisites
 
@@ -24,14 +24,20 @@ endorsement: ai-candidate
 3. 用[相同曲线与不同通量](../notes/enzyme-quasi-steady-state-and-identifiability.md#same-curve-different-fluxes)区分半饱和常数与解离常数，再借冻结底物瞬态设计可区分的观测。
 4. 回到[Briggs与Haldane两页原文](../sources/briggs-haldane-enzyme-kinetics-1925.md)，核现代整理与历史近似的范围，不把教学参数当实验。
 
+5. 再进入[光合碳循环的示踪与扰动](../notes/photosynthetic-carbon-pools-and-perturbations.md)：先由短时标记识别早期产物，再区分标记程度与活性池，最后比较关灯与降低二氧化碳的相反瞬态。单酶准稳态是流量平衡的前置，不是整个光合网络的模型；实际阅读边界见[Calvin讲演来源](../sources/calvin-carbon-photosynthesis-1961.md)。
+
 ## Connections
 
 [晶体学与结构推断](crystallography-and-structural-inference.md)提供可识别性的方法联系：观测摘要相同不等于内部构成相同。衍射强度与酶通量遵循不同模型，没有建立数学等价。[优化与数值分析](optimization-and-numerics.md)补充固定问题的计算误差轴；提高计算精度不能替代识别所需的额外观测。
 
 [电生理候选路径](electrophysiology-and-dynamic-models.md)区分经验动力学预测与分子机制。可比较两者用不同条件检验模型的思路，但门控变量不是本反应链的结合物，不能直接搬用速率常数。
 
+[分析化学的同位素估量](analytical-chemistry-and-measurement.md)补充观测对象：已知配比估送达量与时间标记识别代谢过程使用不同观测方程，不能因都用示踪就互相验证。
+
 ## Questions
 
 起始混合和测量的时间分辨率何时足以区分结合物解离与催化？底物耗尽、产物逆反应、酶失活或高酶量如何改变约化误差？同一饱和曲线之外还需要哪些可识别观测？2026-12-15优先取得可归属的起始瞬态原始数据及采样/混合条件；当前没有相应仪器实验，也没有一般有效性定理。
+
+光合分支还需原标记饱和、逐时计数、采样和重复记录，以检验瞬态能否唯一约束网络连接或速率；2026-12-29按可归属原实验回访。六碳中间体的历史鉴定缺口不由循环层面的相符瞬态代替。
 
 [返回地图](_index.md) · [返回知识库入口](../_index.md)。

@@ -186,3 +186,8 @@ Table 34 在相同的 270 个问题上改变较早块是否也来自 full：只�
 ## Input-representation-and-arithmetic
 
 [固定注意力反例](numerical-conditioning-and-stability.md#fixed-attention-and-input-rounding)补充数值前提：在两键算子里，移位可避免指数溢出，却无法还原写入 binary64 前已经丢失的键差。应分别比较原意图状态、实际保存状态及该状态的高精度输出，再讨论算术求值。这是固定数学算子的支持性联系，尚未评价本页真实模型的量化格式、缓存恢复或整段生成。
+
+
+## Trace-identity-and-replay
+
+[KV trace的身份合同](kv-trace-identity-and-replay-schedule.md)以本页的前文依赖为前置：完整路径相等才指向相同前缀对象。它进一步分开身份无损、固定顺序串行等变与并发准入，不用trace压缩相合代替恢复数值正确性或真实引擎逐请求相合。

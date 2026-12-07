@@ -42,4 +42,16 @@ Benqi Liu、Qiming Dai、Zaiwen Wen，*The multiplier step size in classical two
 
 ## Support-and-limits
 
-支持[双块 ADMM 的反馈边界](../notes/two-block-admm-multiplier-step.md)。统一保证需要问题与迭代的明确条件，不能当成任一近似实现的推荐值。研究价值高在推进一般凸问题的证明区间；启发价值高在把周期轨道作为可检验反例。定理和构造的定位可核；11-24上界投影见证及12-01近端点下界全频代数条件已分别独立验算，core与完整解析证明仍未独立复核。
+2026-12-08的core增量另见下节；此前各日期的未执行范围保留其当时含义，不将后续复核倒填到历史记录。
+
+支持[双块 ADMM 的反馈边界](../notes/two-block-admm-multiplier-step.md)。统一保证需要问题与迭代的明确条件，不能当成任一近似实现的推荐值。研究价值高在推进一般凸问题的证明区间；启发价值高在把周期轨道作为可检验反例。11-24上界投影见证、12-01近端点全频条件和12-08 core矩阵条件已分别独立验算，完整解析证明仍未全部独立形式化。
+
+## Core-certificate-check
+
+2026-12-08回访，arXiv仍v1，作者main仍 `b47d6b67a0a9ec4d4d9079d8e5f8ae6a73aff11b`。实际指定读原HTML§3.2–3.3，含Lemma3.2完整推理、式(3.2)–(3.11)、Table1，以及Appendix A式(A.1)–(A.8)。另读固定归档[core/README.txt](https://github.com/bqliu815/ADMM-Multiplier-Step-Size/blob/dbc85ba3e257a389e95106c2b3c50431ce1ef9d1/core/README.txt)第14–32行、[verify.py](https://github.com/bqliu815/ADMM-Multiplier-Step-Size/blob/dbc85ba3e257a389e95106c2b3c50431ce1ef9d1/core/verify.py)第12–170行及JSON字段；作者程序只作证据，没有执行、导入或exec。
+
+独立Fraction运算仅将[core/positive.json](https://raw.githubusercontent.com/bqliu815/ADMM-Multiplier-Step-Size/dbc85ba3e257a389e95106c2b3c50431ce1ef9d1/core/positive.json)作为数据，28,745字节，SHA256 `3434149f168696c94029fc83da7b3158513c3f013c134dba6e1ec490444dfaaa`。按原文(3.4)/(3.6)/(3.7)重建供给、能量和状态下界矩阵，核非负权、有符号函数值流平衡、对称性及二维常数历史核。通过首主块正定和核恒等式还原完整下降矩阵的半正定，不把有核矩阵称为正定。
+
+四段区间为 `[3/2,17/10]`、`[17/10,187/100]`、`[187/100,47/25]`、`[47/25,377/200]`，记忆长2/6/8/8。状态阶6/14/18/18，完整下降阶8/16/20/20；每端点检查下降首状态阶主块和状态下界矩阵，八端点16矩阵共224个精确LDL枢轴，全部大于 $10^{-7}$ 。最小约 $9.98987659208113\times10^{-7}$ ，第四段右端；这是枢轴而非最小特征值或收敛率。原量和接受判断都用有理运算，未使用显示小数作证。
+
+端点线性插值覆盖各段，core范围是 $[1.5,1.885]$ ；小于1.5依原文引用的先行定理，本轮未补读。旧稿把core与较小步长保证合并表述的范围已在[候选修订](../notes/two-block-admm-multiplier-step.md#independent-core-certificate)明确收窄。没有运行普通ADMM、Lean、完整折扣初始化形式化或全部周期构造，不称整篇定理复现。研究高、启发高、限定代数可靠高；完整理论独立复核仍中。12-15按完整解析桥梁、先行定理或端点新证据回访。

@@ -140,4 +140,8 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 [基础模型与负载差距](../questions/foundations-validation.md)继续核验预测误差、容量及归一轨迹下的结论能否迁移到原尺度部署；候选解释没有关闭这些实验缺口。
 
+## Trace-identity-and-execution
+
+[KV trace身份与回放调度](../notes/kv-trace-identity-and-replay-schedule.md)接在对象可复用与服务目标之后：先保完整前缀身份，再核重命名下的状态转移，最后确定并发准入、锁定期及失败残留。服务块与提供块的命中分母不同，聚合接近也须检查逐请求结果；不能以压缩无损直接证明回放代表真实引擎。12-15优先精确build、原矩阵和引擎joins，或具体引擎所需事件集合。
+
 [返回主题地图](../maps/_index.md)。
