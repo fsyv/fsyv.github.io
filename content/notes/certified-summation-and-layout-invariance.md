@@ -50,6 +50,26 @@ math: true
 
 保证范围也要随计算阶段区分。作者保证forward token log-prob；attention backward仍用FA3，梯度会随CP布局变化，不能扩成整个optimizer轨迹恒同。硬件限于同指令输出相同bits的GPU，定点布局依模型context和value范围设置，新非结合算子需要对应kernel。研究价值在补具体布局变换，启发价值在用真实消融分开一致与准确；整体作者实验仍未经本库GPU复现。
 
+## Logical-plan-and-cross-vendor-forward
+
+**2026-12-09 AI 候选增量。** [Wang 等的 SamePath v1](../sources/paper-samepath.md)把问题推进到未修改 BF16 checkpoint 的前向推理：批组成、缓存、分块、张量并行和投机执行变化时，怎样保留同一次逻辑生成？它增加数值计划和随机选择的约定，不替代 CertiSum 的训练轨迹或 Unimatch 的布局证据。
+
+其比较对象先按 tier 固定。对同一 tier 内的 checkpoint、prompt、采样参数和 seed，目标是生成 token ID 与每项 FP32 log-prob 的全部 32 位相同。Family 使用原生 BF16 路径，覆盖受测 Hopper/Blackwell；Cross 更换线性层乘积与定序计算，跨受测 NVIDIA 代际；XV 再用软件特殊函数和固定点归约处理 NVIDIA/AMD 的差异。三个 tier 有不同算术计划，不承诺彼此 bits 相同。“checkpoint 未修改”也不表示执行算法复制了原生 BF16。
+
+数值计划为每个逻辑输出规定算子、求和次序和舍入点，索引依绝对 token 位置，而非当前 batch 或设备切片。注意力按绝对 512-key 块、内部 64-key tile 及从左到右的合并顺序执行；GDN 采用绝对 64-token 块，末块补零并只在块边界保存状态。张量并行的求和维度固定为四个逻辑 cell，各 cell 先按同一规则舍入，再以固定 FP32 括号合并。受支持 TP 为 1/2/4；改变为更多设备需要新的网格与计划，不能只改部署参数。
+
+Cross/XV 的 bal8 说明确定性与数值目标如何分开。每个 128 宽点积块中，激活行与权重列各取二幂尺度，截断后拆成三个有符号 base-256 的 int8 数位。九个数位乘积中省去最低位乘最低位，余八组在范围内用精确整数积和合并，再统一转 FP32、缩放并按块顺序累加。很小输入的截断和省略项都会改变结果，所以这是明确定义的 BF16 乘积近似；整数内核的逐位一致并没有消除近似误差。
+
+定序算子仍不足以让同 seed 的投机生成与普通生成相同。普通 rejection sampling 保持目标分布，却可能随草稿概率和随机数消费顺序改变具体样本。SamePath 把目标 token 写成 $D(\ell,s,t)$ ： $\ell$ 为该位置 logits， $s$ 为请求 seed， $t$ 为绝对生成位置。每个候选 token 的 Gumbel 扰动由 seed、位置和候选索引散列得到；随机性不依赖它在 batch 中的行号或之前消费了多少随机数。报告的 log-prob 则由统一的、top-k/top-p 过滤之前的 log-softmax 计算。
+
+草稿只影响一次验证能向前推进几步。目标逐行计算自己的 $D$ ，若草稿与目标相同就继续，首次不同便提交目标 token、丢弃后续草稿行；KV/GDN 状态只推进实际接受长度，全匹配后再提交 bonus token。AI 说明例：某位置的 $D$ 选 A，草稿为 A 时接受并继续，草稿为 B 时也提交 A；两条路径的该位置输出相同，耗时可以不同。这依赖相同已承诺前缀在不同执行方式下产生同一 logits 行，称为 row invariance；检验随机数索引不能代替这个前提。
+
+作者在 SGLang 0.5.21 分支、四个 BF16 Qwen checkpoint、八种 GPU 的不同覆盖子集上报告 Family 416/416、Cross 1128/1128、XV 12337/12337 次 response comparison 成功，总计 13881 次。它包含重复与不同覆盖池，并非八 GPU×四模型×全部功能的完整笛卡尔验证；长 prompt 的 chunked prefill 未作端到端测试。每个 kernel、module 与端到端输出还须与相应 tier 的 reference archive 比较，有限 checkgate 不构成任意新硬件、编译器或输入的证明。
+
+确定性有可测成本，也须单独检查保真。在并发 64、每请求 512 个新 token、相对同 GPU 默认 SGLang 且双方不启用投机的 output token/s 比较中，XV 在 B200 上的 Qwen3-8B 为默认的 36%，Qwen3.5-4B 为 55%。同 H100、64 条各 1024 token 的固定序列 teacher-forced 比较中，相对 HuggingFace FP32 参考，Qwen3.5-4B 的 XV 平均绝对 log-prob 误差比 default 高 2.8%（95% 区间 +1.1% 至 +4.6%）。前者说明执行成本，后者直接说明逐位重放与接近参照不是同一目标；未检出某任务分数差也不自动证明质量等价。
+
+研究价值高，补上数值、随机性和投机提交的共同逻辑身份；启发价值高，允许物理计划变化的前提是先固定什么不可变化。整体实测可靠性中：论文指定范围可核，当前固定仓库只有说明和图片，完整核与 checkgate 尚未发布，未独立读原 archive、日志或运行 GPU。后续应先取得数值计划、reference archive 与实际实现，再核新编译器及跨设备保证。
+
 ## Links
 
 [数值误差与稳定性](numerical-conditioning-and-stability.md)先定义问题误差；本页保证指定机器计算对象一致，不保证它接近未量化目标或训练质量更高。[优化与数值地图](../maps/optimization-and-numerics.md)把它放在条件数、机器误差之后。

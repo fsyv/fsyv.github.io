@@ -840,3 +840,24 @@ B选择性窗口2026-11-30T07:30+08—12-07T07:30+08，并补上次12-04终点�
 B选择性窗口2026-12-01T07:30+08—12-08T07:30+08并补昨日遗漏；六recent首屏DC50/PF27/OC50/soc-ph41/LG50/AI50最新12-07公告，非分页/replacement/期刊会议穷尽。四B候选首提均早于昨日终点，不冒称昨日后新首发；A的Flide为新实现release、ADMM为旧文新验证，C为旧讲演新读。
 
 当前及近期11研究PR三类33端点无新增可信反馈，PR29两旧fsyv评论原文/updated不变并跨日去重。沉默不构成采纳或负反馈，不改长期主题权重。访问失败、原件缺口与实际独立审核/同SHA构建/发布只据[12-08回执](runs/2026-12-08.md)记录，不预填成功。
+
+
+## 2026-12-09 反射配对、逻辑计划与膜融合机器
+
+继续唯一 research/batch-2026-12-01 与 Draft PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd。实际 9 canonical（A2/B4/C3）、6 次指定范围 deep（各通道 2）；同一论文补充包、README 与重复核验不另计研究。C 两项只元数据筛选也计预算，未以入选数冒充投入。40/35/25 未精确计时；旧日期块完整保留。
+
+| canonical / 固定版本 | 实际身份、读取范围 | 增量、选择或排除 |
+| --- | --- | --- |
+| doi:10.1107/s2052519213010014；Parsons/Flack/Wagner 2013 | 旧研究新数据增读。deep1原§3.4/4.2–4.3/4.6/Tables2–3；deep2官方补充sup2元数据、sup3FCF、sup4输入输出/xtopas指定局部；非全文/作者程序执行。 | A1：284商、13圆整原子条件拟合，研究员/主控分别重建，x≈.008105、按.660缩放条件u≈.033943，接近作者.00861/.03400。平均通道.5不表示物理半反演；未重走异常筛除/联合协方差。研究高/启发高/限定算术可靠高、物理一般性中，见[来源](../../content/sources/parsons-flack-wagner-absolute-structure-2013.md#paired-data-followup)。 |
+| TDC旧题录 / v1 | 12-09 abs/history仍v1，首提2025-12-10T02:52:41Z；一次限定网页/代码查询，未deep。 | 未定位可归属作者实现，不证明不存在；终止/重置/terminal bootstrap执行审计未完成。旧明确追问继续，研究高/启发中/执行证据不足。 |
+| arxiv:2612.11575 v1；SamePath；Yifei Wang等八人 | 首提12-07T17:53:07Z=12-08 01:53+08，12-08公告，早于上次终点，属补公告/遗漏。指定deep读HTML§§3–7/式1–4/Tables3–5；图仅读文字图注。固定f1f9143cef87c12ddc9bfb18794df90e685c90d6 README全文与完整树，committer12-08T22:41:42Z=本日06:41+08。 | B1：数值计划、按位置选择与投机提交；bal8明确近似、不同tier不共享bits。13881为不同覆盖池含重复比较，非完整笛卡尔；当前仅说明/许可证/图片、代码待发，未源码/archive/GPU复现。研究高/启发高/整体可靠中，见[来源](../../content/sources/paper-samepath.md)。 |
+| arxiv:2612.11196 v1；SALT；Jie Dai/Meng Hao/Weizhe Zhang/Jiaxi Li/Hongwei Yang/Hui He/Desheng Wang | 首提12-07T14:34:07Z、12-08公告。deep读[HTML](https://arxiv.org/html/2612.11196v1)§§3–5/7、Thm3.1/Prop3.2/Alg1–2/Tables2–4与限制，未图视觉/原log/GPU。固定446328744ed569abe510812ddb2cdcb076b88d6d完整树仅README，全文读。 | 本日择优SamePath而暂缓，仍计deep；不是否定领域。新会话准入拒绝与已准入轮次分开，无cache/iid寿命/无retry主模型；近似预算非真实overflow硬界。原trace上goodput可比tuned window低16%/35%，不能单列优势。研究高/启发高/可靠中；实现与原trace缺口保留。 |
+| arxiv:2612.11707 v1；StayPut；Xun Zhou/Zhufan Gu/Hui Feng | 首提12-07T18:58:57Z、12-08公告，仅[题录/摘要/history](https://arxiv.org/abs/2612.11707v1)。 | 择优暂缓，CPU-GPUactivationoffload分析event模型不当GPU实测；未正文/代码/实验，不援性能。研究高/启发高/摘要证据低。 |
+| arxiv:2612.11692 v1；Retrobench；Amin Rezaei/Pouya Parsa | 首提12-07T18:54:45Z、12-08公告，仅[题录/摘要/history](https://arxiv.org/abs/2612.11692v1)。 | 择优暂缓，不以library速度替代workload/写保证，未正文或实验，不建永久解释。研究高/启发高/摘要证据低。 |
+| ostrom:polycentric-governance:2009-12-08；[官方讲演索引](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf) | Sol只读元数据/检索片段；与已有2010修订讲演同研究关系，不另深读。 | 已覆盖，C初筛排除，仍计canonical；不重复既有公共池解释，不声称本轮重读原讲演。 |
+| kahneman:bounded-rationality:2002-12-08；[官方讲演索引](https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf) | Sol只读元数据/检索片段，未正文deep。 | 让位此前未覆盖的细胞生物问题，不形成对心理学领域的负反馈或永久权重。 |
+| rothman:membrane-fusion:2013-12-07；Nobel官方讲演 | 旧资料新读，C实际深入一个来源两范围：印209–215/225–231；视觉214Fig12、230Fig24、231Fig25/26，非39页全文/原实验。 | C1首次细胞膜融合，运输互补、最小重构与NSF回收分层，275总体/9阳性分母分开；讲演未给lipid/content mixing或泄漏方法，不补写判据。研究中/启发高/可靠中，见[来源](../../content/sources/rothman-membrane-fusion-2013.md)。 |
+
+B选择性窗口2026-12-02T07:30+08—12-09T07:30+08并补上轮遗漏；实际读DC50/PF28/OC50/LG50四recent首屏标题，含跨列重复，最新12-08公告；非分页/replacement/会议期刊穷尽。四项首提均在上轮终点之前，是本轮补12-08公告和遗漏，不冒称上轮终点后新首提。SamePath仓库committer也早于本日07:30，启动后的实际读取与版本时间分别记录。
+
+反馈helper和11近期PR合并时间线无新增可信评论；PR29两条旧fsyv追问原文/updated不变，跨日去重。未选、缺实现、失败与真实审核/同SHA构建/发布由[12-09回执](runs/2026-12-09.md)据实记录；候选不当正式已接受知识，不从沉默推断偏好。

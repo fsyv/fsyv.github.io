@@ -765,3 +765,20 @@ C最近三次为昼夜节律、电化学、首次嗅觉神经编码，不连续�
 | [生化与光合碳代谢](../../content/maps/biochemistry-and-enzyme-kinetics.md) | C首次植物光合代谢，单源两范围/关键图核；活性池与互补干预建立历史机制链，未原计数/重复/完整原子账本。 | 2026-12-29，以可归属原方法、逐时计数、标记程度及重复记录触发。 |
 
 C最近三次为电化学、嗅觉神经编码和首次植物光合代谢，不连续重复，近四次保留未覆盖领域机会；共享生化地图不代表本次选题已被旧单酶问题覆盖。12-09 TDC/晶体/TLOE/输运、12-10压缩冷映射/生态、12-11 AF3/交通/CLOCK/PARK、12-14存储/地球/形态等既定原件回访继续，12-22进化/23免疫/24昼夜/25电化学/28嗅觉安排保留。没有新增真实反馈，不从沉默或一次意见永久改变方向权重。
+
+
+## 2026-12-09 实际配对、按位置生成与膜融合回收
+
+沿唯一 research/batch-2026-12-01、Draft PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd。旧24决定逐行保留，新增A1/B1/C1共27待审；未并候选不升级认可。实际9canonical（A2/B4/C3）、6指定范围deep，不是6篇全文；40/35/25未精确计时。TDC明确作者实现、真实设备与原实验验证仍缺，研究partial；真实阶段见[当日回执](runs/2026-12-09.md)。
+
+| 问题 / 入口 | 本日推进、具体障碍或未选原因 | 下次（上海） |
+| --- | --- | --- |
+| [TDC明确实现](../../content/questions/greedy-value-improvement.md) | 到期题录仍v1，限定查询未定位作者代码入口，不证明不存在。未实际审终止/重置/terminal bootstrap，不重复已知推导凑发现。 | 2026-12-16，仅可归属作者实现、可取正式全文或实质版本。 |
+| [晶体反演](../../content/notes/bragg-diffraction-and-structural-inference.md#paired-data-and-weighted-fit) | A1首次实际打开数值成员，分平均/商、284约束与权重尺度；研究员/主控近似条件fit一致。sup2与sup4不同处理阶段，未重建原FCF至最终商的筛除链/完整协方差或联合精修。 | 2026-12-16，绑定同阶段反射—商—筛除—联合协方差后推进，不倒选阈值。 |
+| [TLOE](../../content/notes/telemetry-response-and-control-sufficiency.md#hidden-score-and-testing-cost)、[输运采样](../../content/notes/transport-budget-and-conditional-entropy.md#multidimensional-sampling-and-budget) | 到期主控只库内复读，预算优先可得晶体原件，未新增外查。分别仍缺真实独立阶跃/估计score噪声，以及一般生成器或附加硬约束对象；不称外部无成果。 | 2026-12-16，仅相应原数据、明确生成器或硬约束业务对象。 |
+| [近似KV生成工作](../../content/notes/approximate-kv-and-generated-work.md)、[有限评分表](../../content/notes/finite-score-tables-and-sequential-verdicts.md) | 到期只库内复评，未新外查。仍缺固定实现/原logs及评分身份、batch/order重执行契约；SamePath不替代这些原测量。 | 2026-12-16，以归属原件及固定执行对象推进。 |
+| [跨厂商前向](../../content/notes/certified-summation-and-layout-invariance.md#logical-plan-and-cross-vendor-forward) | B1补数值计划/随机索引/投机提交，明确bal8近似、tier及覆盖子集。当前作者树仅README/图/许可证，未源码/archive/GPU独验。 | 2026-12-16，实际kernel/checkgate/plan manifest/reference archive或明确新GPU/compiler。 |
+| SALT / StayPut / Retrobench | SALT已指定deep，有会话准入与寿命预算增量但择优暂缓，原实现/trace未取；另两项仅摘要，不当实测，不否定领域。 | 2026-12-16，SALT原实现/日志/终止信号部署，另两项正文预算或明确工件。 |
+| [细胞生物与膜运输](../../content/maps/cell-biology-and-membrane-transport.md) | C首次独立领域，旧讲演两范围与关键图核，整体运输/最小融合/ATP回收分开。未原lipid/content mixing、泄漏、275矩阵或NSF时序干预。 | 2026-12-30，仅原Weber1998方法或NSF时序原件，不以讲演图补缺。 |
+
+C最近三次为嗅觉神经编码、植物光合代谢和首次细胞膜融合，没有连续主题重复，近四次含此前未覆盖领域，独立机会保留。Ostrom已覆盖、Kahneman题录让位新领域，两项筛选均计预算，不推断长期兴趣。12-10压缩冷映射/生态、12-11AF3/交通/CLOCK/PARK、12-14存储/地球/形态、12-15ADMM/恢复/计量及其他排期继续；12-22进化/23免疫/24昼夜/25电化学/28嗅觉/29光合回访保留。无新增真实反馈，不改变永久主题权重。
