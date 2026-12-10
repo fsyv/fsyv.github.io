@@ -62,3 +62,7 @@ $$
 ## Links-and-open
 
 [存储地图](../maps/storage-and-serving.md)把本页接在持久压缩重排之后，比较“可压缩多少”与“可移出多少”两层粒度。[基础验证问题](../questions/foundations-validation.md)继续要求动态热集、识别/搬移成本、完整窗口耗时及净容量同口径对照。本项不补齐旧重排原型的冷映射与崩溃恢复证据。2026-12-10 以明确作者代码/CSV 或包含在线搬移的原始测量回访。
+
+## Layer-block-analogy
+
+[UnifiedKV 的逐层回收](kv-cache-optimization.md#cross-phase-pooling-and-layer-reclaim)给出另一种粒度绑定：跨层共用物理块号时，一层保留便可能阻止其他层迁出空间转为可用块。它与本页热对象把冷字节留在同页有结构相似，都要求区分迁走字节与真正可回收单位。两者的对象、分配器和访问路径不同，不能将本页的全冷页概率或压缩比直接搬到 GPU KV；也不能由 UnifiedKV 的动态策略补成本页尚缺的 Linux 在线识别/搬移实验。新增联系为 2026-12-11 AI 候选。

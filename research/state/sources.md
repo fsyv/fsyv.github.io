@@ -883,3 +883,26 @@ B选择性窗口2026-12-02T07:30+08—12-09T07:30+08并补上轮遗漏；实际�
 B选择性窗口2026-12-03 09:32至12-10 09:32上海，并补上轮12-09 07:30后遗漏。实际recent首屏DC50/PF29/OC50/LG50标题，含重复，最新12-09公告；非分页/replacement/会议期刊穷尽。五B首提均早于上轮终点，今天补公告/遗漏，不冒称终点后新首提。主文、版本元数据、固定发布表与未读原轨迹分别记录。
 
 反馈helper及11近期PR三类端点无新增可信评论，旧PR29两fsyv追问原文/updated不变，不重复执行；沉默不表示负反馈或采纳。旧digest、来源/轮换历史和27旧review行完整保留。未选和库内复评不等于外部无成果，实际发布与研究状态分开。
+
+## 2026-12-11
+
+本日12 canonical（A4/B5/C2/主控SmoothScore1）、6次指定范围deep（各通道2），不是6篇全文。A同一研究的派生评分与冻结绑定为两范围，C两范围均为Green2010同一论文；同研究工件和跨角色复核不重复计数。最终A1/B1/C1/B2四项，沿唯一research/batch-2026-12-01/PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd未变。40/35/25未精确分通道计时，旧30项未获自动认可。旧TDC作者实现、设备和原实验缺口仍开放，研究partial；本日实际阶段由[回执](runs/2026-12-11.md)分开记录。
+
+B选择性窗口2026-12-04T07:30—12-11T07:30+08，补上轮遗漏。recent DC50/PF33/OC50/LG50首屏标题（含cross-list重复），最新12-10公告；非分页/replacement/会议期刊穷尽。下列五B对象都首提于12-08/09，早于上轮监测终点，本次补遗漏，不称上轮后首发。
+
+| canonical / 版本 | 发表或版本日期 | 实际读取范围、决定与限制 |
+| --- | --- | --- |
+| arxiv:2611.34462v2；[AF3旧工件新取](../../content/sources/paper-alphafold3-reproducibility.md#paired-scores-and-freeze-binding) | 仍v2；R1/R2 v1发布11-25/updated11-26；作者主分支另至12-08 e30be3aae59a91ce403de07533990058d6c146d3，计算固定旧工件 | A1两deep：R2派生sample/排名代码与清单，R1 freeze/run绑定。14960行中4500主线重分组，每平台对300预测；11/300→2/139、10/300→3/138，9/7旧翻转在多候选排除组。研究员/主控独立复算，model哈希与900run连接均零冲突。未原mmCIF、RMSD/PoseBusters重算、bootstrap或AF3执行。研究高/启发高，限定计数可核、整体可靠中。12-18原坐标、集合级目标/留出target推进。 |
+| doi:10.1073/pnas.2532180123；[交通](../../content/sources/paper-climate-transport-collapse.md) | 作者HEAD仍8104d02cd15560dd1eccdd572018ca5c6d28757d | A复核完整树1493项的指定路径，未取原参数/ERA5/图日志，未拟合/执行。零deep/新发现；12-18仅明确原件触发，不将代码目录当运行。 |
+| arxiv:2611.24549v1；[CLOCK](../../content/sources/paper-clock-ttl-approximations.md) | 本日题录仍v1 | A仅题录与限定题名工件检索，未定位PH/trace新原件，不证明不存在。零deep/新发现；12-18明确工件或实质版本再推进。 |
+| arxiv:2611.34584v1；[PARK](../../content/sources/paper-park.md) | 本日题录仍v1 | A仅题录与限定工件检索，未定位作者路由实现/同trace新原件，不以现有baseline充当实现。零deep/新发现；12-18明确原件或实质版本触发。 |
+| arxiv:2612.15270v1；[SCW/Holt](../../content/sources/paper-self-checking-workloads.md) | 12-09T16:37:49Z首提，12-10公告 | B1一deep：HTML1–3.3/4.1/4.2及5局部、固定aef24f7树README与指定Lean文件。原子/分写例来自作者；kvraft待证设计与RaftWitness已连接顶层声明并存，未完成全部对象映射/编译，不由单文件推出全库无证。研究/启发高、整体可靠中；12-18精确目标/假设/可编译链。 |
+| arxiv:2612.15197v1；[UnifiedKV](../../content/sources/paper-unifiedkv.md) | 12-09T15:54:29Z首提，12-10公告 | B2一deep：HTML2.2–4.4.2/5/6.1–6.5、式1–3/Fig4–16文字图注。逐层40%只释7.6%跨层块；GLM149K热12→40%、miss6→1.2%、最大并发23.6→13.6；栈/闭环/SLO范围保留，未代码/log/GPU。研究/启发高、可靠中，12-18同栈原件。 |
+| arxiv:2612.14076v1；[固定检索质量ANN](https://arxiv.org/abs/2612.14076v1) | 12-08T23:10:27Z首提 | Sladojevic、Arsenović，Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries。B仅题录/摘要/history，未正文/代码/性能核验；择优暂缓，研究/启发中，摘要可靠低；12-18正文预算或明确原件。 |
+| arxiv:2612.15340v1；[BDRS](https://arxiv.org/abs/2612.15340v1) | 12-09T17:26:58Z首提 | Harrison Lemley，When does BDRS converge? Counterexamples and convergence theorems for matrix scaling and optimal transport。B仅题录/摘要/history，未证明/反例重算，不引精确保证；择优暂缓，研究/启发高、摘要可靠低，12-18原证明对象或正文预算。 |
+| arxiv:2612.15161v1；[统一内存专家tier](https://arxiv.org/abs/2612.15161v1) | 12-09T15:33:25Z首提 | Nishiuchi、Ohta，Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation。B仅题录/摘要/history，未正文/配置/代码/GPU，不引题名容量作独验；择优暂缓，研究高/启发中、摘要可靠低，12-18可归属工件或正文预算。 |
+| [Pääbo2022官方slides](https://www.nobelprize.org/uploads/2022/11/paabo-lecture-slides.pdf) | 2022旧讲演 | Sol只官方题录/搜索初筛，选择此前未覆盖的古DNA；Astra实际取slides/lecture失败（urllib403），未正文/视觉，零deep。仍计canonical，不能把搜索页片段当已读讲演。 |
+| doi:10.1126/science.1188021；[Green等2010](../../content/sources/green-neandertal-genome-2010.md) | Science2010-05-07旧论文 | C1两deep：Harvard PDF印710–712、718–722的指定测量/D/祖源/替代历史段及图表注。13页795095B；无可见截图，不记视觉。718正文Sanger合并值引S51（未读）与719Table4个体/38校正分开，D非祖源比例、古祖先结构仍可解释偏斜。未SOM/reads/全部扫描或现代综述。研究中/启发高、可靠中；2027-01-01明确SOM/古样本/片段长，早取可提前。 |
+| arxiv:2610.35793v1及[原标注入口](https://github.com/tiasa2/SmoothScore/tree/c77a61e75577ca095187cad9f0ac8dd1cf72c103) | HEAD仍10-26 c77a61e75577ca095187cad9f0ac8dd1cf72c103 | 主控仅HEAD/树复核，仍只有README；没有73条原标注/评分程序，零deep/新发现。不由单入口推全网不存在；12-18只原件或明确修订触发。 |
+
+各条未选项不是拒绝领域，未获用户明确采纳不升级endorsement。原mmCIF、全部形式证明链、原GPU日志与旧明确追问的实现缺口均未由新项替代；历史阅读/失败原文保留。

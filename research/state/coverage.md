@@ -798,3 +798,24 @@ C最近三次为嗅觉神经编码、植物光合代谢和首次细胞膜融合�
 | [拍卖与计算](../../content/notes/descending-clock-auctions-and-feasibility.md) | C首次进入该分支，旧讲演两范围/关键页视觉核；单站阈值、超时可行历史及成本分层。未原机制定理/求解器/超时日志，不宣传最优或量化优势。 | 2026-12-31，以原定理/真实频道和超时工件检验，另核多站所有权。 |
 
 C最近三次为植物光合代谢、细胞膜融合及首次拍卖计算，不连续重复，近四次含此前未覆盖分支，独立探索机会保留；Duflo初筛让位仍计来源。12-11AF3/交通/CLOCK/PARK及评分/读者/原标注/跨权重等、12-14存储/地球/形态、12-15ADMM/恢复/计量、12-16TDC/晶体/TLOE/输运/PIC/BranchCert/SamePath/SALT等既定原件排期继续；12-22进化/23免疫/24昼夜/25电化学/28嗅觉/29光合/30细胞融合均保留。新项不覆盖旧明确追问，不从沉默改长期权重或认可状态。
+
+## 2026-12-11 条件分母、执行覆盖、古谱系与逐层回收
+
+沿唯一research/batch-2026-12-01/OPEN Draft PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd经prepare核验未变。旧30决定逐行保留，新增A1/B1/C1/B2后34项待审；未并候选不当已接受知识。12canonical（A4/B5/C2/主控1）/6指定范围deep，各通道2，非6篇全文；40/35/25未精确计时。旧TDC/真实设备/原实验缺口继续，研究partial；本日实际阶段见[回执](runs/2026-12-11.md)。
+
+| 问题 / 入口 | 本日推进、障碍或遗漏原因 | 下一次（上海） |
+| --- | --- | --- |
+| [AF3条件分母](../../content/notes/numerical-conditioning-and-stability.md#paired-artifact-and-conditional-success) | A1取得R2派生表/R1冻结与900run；研究员/主控分别核全表身份和主线计数。11/300变2/139、另9旧翻转进入161多候选排除组；不是原错误修复。未原mmCIF/重评分/模型或bootstrap。 | 2026-12-18，原坐标、集合级决策/成功规则与留出target。 |
+| [交通](../../content/notes/transport-delay-propagation-and-thresholds.md#fold-envelope-and-coverage) | 作者HEAD与1493树未变，指定入口未取原参数/ERA5/图日志；未执行/重估包络，不重复旧表。 | 2026-12-18，仅明确原件触发。 |
+| [CLOCK](../../content/notes/clock-ttl-approximation-and-capacity.md) / [PARK](../../content/notes/kv-cache-optimization.md#joint-routing-and-retention) | 题录仍v1，限定检索未定位归属新工件，零新deep/发现；查询未得不证明不存在。 | 2026-12-18，PH/trace/路由原件或实质版本。 |
+| [评分保证](../../content/questions/evidence-to-guarantees.md)、[读者拆分](../../content/questions/evaluate-note-splitting.md)、[协同净成本](../../content/questions/web3-caching-evaluation.md)、[跨权重恢复](../../content/notes/kv-cache-mechanism.md#cross-checkpoint-reuse) | 主控到期仅库内复评，未新外查或实验。真实评分合同、目标读者配对、扣完整成本同trace及固定服务恢复原件仍缺；B1不替代这些对象。 | 2026-12-18，仅明确可归属规格/样本/配置/完整场景推进。 |
+| [原标注](../../content/notes/claim-scope-and-evidence-synthesis.md#semantic-repair-and-logical-strength) | 主控真实核SmoothScore HEAD仍c77a61e，仅README，未取73原标注/程序，不据此裁定alpha矛盾。 | 2026-12-18，原标注/程序或明确修订。 |
+| [公共投机步骤](../../content/notes/speculation-externality-and-request-budgets.md)、[CPU KV准入](../../content/notes/cpu-kv-commit-return-and-admission.md) | 今日只库内到期复评，新B预算选SCW/UnifiedKV，未外查原步骤/profile/释放断连日志；不称外部无进展。 | 2026-12-18，固定原日志/同batch正确性与更新stock。 |
+| [SCW执行覆盖](../../content/notes/scw-execution-coverage-and-safety.md) | B1新增执行域、分写中间态和安全/活性/TCB分层。已读固定设计与另一路径顶层声明，未核论文全对象映射或编Lean；不宣称独立证明整个etcd。 | 2026-12-18，精确工作负载→最终定理→假设/可编译目标。 |
+| [跨阶段KV池化](../../content/notes/kv-cache-optimization.md#cross-phase-pooling-and-layer-reclaim) | B2新增逐层回收和热缓存容量/访问取舍；同NVLink/指定闭环SLO与并行基线分开，未代码/原logs/GPU。 | 2026-12-18，同栈原件、完整负载及逐请求结果。 |
+| ANN / BDRS / 专家tier | 仅摘要择优暂缓，未性能/证明/配置核验，不将摘要数字当独验，也不否定领域。 | 2026-12-18，正文预算或明确工件。 |
+| [古DNA与谱系](../../content/maps/molecular-genetics-and-experimental-inference.md#ancient-lineage-branch) | C首次进入该分支。讲演不可取，转Green2010两指定范围；母系/核DNA、D/祖源及2010替代结构分开，Sanger合并值归718正文，S51未读，Table4个体校正另列。未SOM/reads/可见图像或现代综述。 | 2027-01-01，明确SOM/后续古样本/片段长证据；可取对象提前则提前推进。 |
+
+C最近三次为细胞膜融合、拍卖计算和首次古DNA，不连续重复，近四次含新领域，机会保留。12-14存储/跨层/修复/能量/地球/形态、12-15ADMM/恢复/计量、12-16TDC/晶体/TLOE/输运/PIC/BranchCert/SamePath/SALT、12-17压缩冷映射/生态/净回收/共享/TraceAssist等既定回访继续；12-22进化/23免疫/24昼夜/25电化学/28嗅觉/29光合/30细胞膜/31拍卖原件排期保留。11近期研究PR三类33端点只有PR29两旧fsyv评论，原文/updated未变；不从沉默改变认可或长期权重。
+
+发布预览发现12-10唯一q/λ/r公式移入往期details后裸露分隔符，按主控已验证格式仅改该块为独立单行公式；公式含义、历史正文与原运行状态保持。此为已知GitHub渲染问题的最小修复，非重新研究旧发现。
