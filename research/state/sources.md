@@ -861,3 +861,25 @@ B选择性窗口2026-12-01T07:30+08—12-08T07:30+08并补昨日遗漏；六rece
 B选择性窗口2026-12-02T07:30+08—12-09T07:30+08并补上轮遗漏；实际读DC50/PF28/OC50/LG50四recent首屏标题，含跨列重复，最新12-08公告；非分页/replacement/会议期刊穷尽。四项首提均在上轮终点之前，是本轮补12-08公告和遗漏，不冒称上轮终点后新首提。SamePath仓库committer也早于本日07:30，启动后的实际读取与版本时间分别记录。
 
 反馈helper和11近期PR合并时间线无新增可信评论；PR29两条旧fsyv追问原文/updated不变，跨日去重。未选、缺实现、失败与真实审核/同SHA构建/发布由[12-09回执](runs/2026-12-09.md)据实记录；候选不当正式已接受知识，不从沉默推断偏好。
+
+
+## 2026-12-10
+
+本日实际10 canonical（A3/B5/C2）、6次指定范围deep（各通道2），不是6篇全文；同一研究的主文/SI或发布表不重复计canonical。40/35/25为投入参考，未精确计时。唯一research/batch-2026-12-01、PR34；basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，旧27候选未升级认可，本日新增A1/B1/C1。研究partial保留旧原件/真实执行缺口，发布容量及实际审核/构建另见[当日回执](runs/2026-12-10.md)。
+
+| canonical / 版本 | 发表或版本日期、实际读取范围 | 决定、增量与限制 |
+| --- | --- | --- |
+| arxiv:2611.22847v1；[压缩重排](../../content/sources/paper-similarity-aware-storage-reordering.md) | 11-17T14:28:30Z首提，本轮题录仍v1；仅题录/外链与精确题名工件检索，未新deep。 | 未定位归属冷映射/崩溃/混合更新原件，不证明不存在；不重复热映射IOPS凑发现。12-17明确原件触发。 |
+| doi:10.1126/science.1219805；Dai2012与同研究Dryad10.5061/dryad.p2481134 | 本日元数据仍version1、publication2012-06-01/lastmod2020-06-24；README_indicator25340、data_indicator25339、README25341实际均403，未读成员或S5。 | 未新增deep/数据复算，不将目录/旧主文当已取数据；旧阅读与失败保留，12-17可读原件再推进。 |
+| doi:10.1073/pnas.1418415112；[Dai2015](../../content/sources/ecological-resilience-foundations.md#dai-2015) | online2015-07-27、issue08-11。deep1为PMC Results/Fig1–5图注、Discussion/Methods；deep2为MIT合本SI印2–6/9/10–13/18，视觉核PDF12/16/25，非32页全文。 | A1双驱动方法/比较与联合模型分开；TableS3日映射由研究员/主控独立限定数值核，20点绝对余量降/恢复升、比例余量反升。原数据、随机模拟未复现；方法/计算可靠高、作者测量中高，研究高/启发高。失败入口及最终内容API见来源，12-17匹配原件/扰动口径。 |
+| arxiv:2612.12143v1；[TraceAssist](../../content/sources/paper-traceassist.md) | 首提12-07T22:08:07Z、12-09公告；deep1实读HTML3.1–3.7/4.2–4.5/5.1–5.6/6.1–6.3及Tables2–8，图仅文字图注。另读固定e8f7cd9c6c0f3e68ec4f11d7aa69efb59f5832ac README/DATASET_CARD/items/results/content_audit及代码库README。 | B1按258item真值/3612结果复算分类0冲突，首run误报24/356对113/356，完整解释另23/60对12/60。开发集、阈值选取和工具/提示差异保留，成稿只prompt约束；未原trace/模型/工业复现。研究高/启发高/整体可靠中，12-17留出与一致性原件。 |
+| arxiv:2612.13607v1；TraCT；Yoon/Kang/Min/Kim/Noh/Kim | 首提12-08T18:01:46Z、12-09公告；deep2实读[HTML](https://arxiv.org/html/2612.13607v1)3–5.5的锁/非一致CXL、CICL、相对offset、DMA完成后valid和负载/对照；图仅文字图注。 | 有机制增量但本日择优TraceAssist暂缓；锁不自动保证非一致内存可见性，匹配容量不表示路由等效。未代码/原log/GPU；2物理模拟逻辑2–16非16台实测。研究高/启发高/测量可靠中；12-17明确实现或正文复评。 |
+| arxiv:2612.12481v1；Kerur/Malkhi/Wieder，Fast Paxos meets Erasure-Codes and Elastic Quorums | 首提12-08T05:05:05Z、12-09公告；仅[abs/history](https://arxiv.org/abs/2612.12481v1)。 | 择优暂缓，未核证明/机制/原件，不引用性能。研究高/启发高/摘要可靠低。 |
+| arxiv:2612.12467v1；McLaughlin/Holton/Choi，Very Low-Precision Preconditioners for Least Squares on GPUs | 首提12-08T04:46:50Z、12-09公告；仅[abs/history](https://arxiv.org/abs/2612.12467v1)。 | 择优暂缓，未核证明/算法/原件，不引用性能。研究高/启发高/摘要可靠低。 |
+| arxiv:2612.12894v1；Pinki/Dubey/Reddy/Paul/Naik，Optimizing Compression of OS Images | 首提12-08T10:35:35Z、12-09公告；仅[abs/history](https://arxiv.org/abs/2612.12894v1)。 | 择优暂缓，未核算法/性能/工件，不由标题替代冷映射验证。研究高/启发中/摘要可靠低。 |
+| milgrom:auction-research:2020-12-07；[Nobel讲演](../../content/sources/milgrom-auction-design-2020.md) | 旧讲演新读；deep1印367末–368，deep2印369–371，视觉369–370；另359曝光段定位，非全文。 | C1首次拍卖计算分支：阈值行动、超时可行历史前提与采购成本分开，不引用未读原算法的量化优势。研究中/启发高/限定机制可靠高；12-31原定理/求解器/超时工件。 |
+| duflo:field-experiments-and-policy:2019；Duflo讲演 | Sol仅[官方视频题录/描述](https://www.youtube.com/watch?v=KFRnY-5K5OU)（2019-12-08、Field experiments and the practice of policy）及[MIT题录](https://economics.mit.edu/people/faculty/esther-duflo/lectures)检索片段；未播放视频、打开PDF或正文deep。 | 因果/自然实验已有覆盖，让位未覆盖的拍卖计算；仍计C canonical，不推断长期兴趣或否定领域。 |
+
+B选择性窗口2026-12-03 09:32至12-10 09:32上海，并补上轮12-09 07:30后遗漏。实际recent首屏DC50/PF29/OC50/LG50标题，含重复，最新12-09公告；非分页/replacement/会议期刊穷尽。五B首提均早于上轮终点，今天补公告/遗漏，不冒称终点后新首提。主文、版本元数据、固定发布表与未读原轨迹分别记录。
+
+反馈helper及11近期PR三类端点无新增可信评论，旧PR29两fsyv追问原文/updated不变，不重复执行；沉默不表示负反馈或采纳。旧digest、来源/轮换历史和27旧review行完整保留。未选和库内复评不等于外部无成果，实际发布与研究状态分开。

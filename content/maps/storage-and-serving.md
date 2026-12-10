@@ -35,6 +35,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [模式诊断到端到端验证](../notes/storage-latency-and-slo.md#patterns-and-end-to-end)继续评价分支：先区分日志模式与根因，再核建议的语义和等价工作下配对总耗时；分类F1、建议减少或局部写步加速都不能跨过这些证据义务。
 
+[轨迹证据与故障判决](../notes/trace-evidence-and-diagnostic-verdicts.md)在这一链条前再拆测量与判决：整条轨迹测到真实等待后，先核量级及所问阈值，再核完整解释。开发基准上的误报比较与工业根因、处置收益分别验证。
+
 [固定实现与完成口径](../notes/storage-placement-and-migration.md#implementation-and-completion)把 Rocksteady 设计推进到历史代码的状态、重试与停表事件，区分后台重放结束、side log 提交和恢复证据。再看[同目标读值顺序](../notes/storage-placement-and-migration.md#client-visible-version-order)，把本地索引更新变为可以测试的客户端值与版本断言，并另行核查恢复摘要。
 
 [最终产出 token 与能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)在同批量对照中分开板卡能量与平均时延。[逐请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)接续最终产出计量，解释如何对共同执行步骤、共享前缀和改变调度的反事实分账。

@@ -33,6 +33,10 @@ endorsement: ai-candidate
 
 [Myerson 讲义来源](../sources/myerson-mechanism-design-2007.md)记录实际章节与公式视觉核验；没有将不可访问的委员会背景报告当证据。
 
+### Auctions-and-computation
+
+[下降时钟拍卖](../notes/descending-clock-auctions-and-feasibility.md)独立进入采购与计算分支。先理解台站私人保留价值和不可撤回退出，再看全网频道安置为何是另一问题，最后核计算超时冻结报价的可行历史前提。它不以前面的双边交易数值例为必要前置，也不把简单阈值行动或可行结果升级成最低支付。
+
 ### Statistical-decision
 
 [观测与决策价值](../notes/blackwell-comparison-of-experiments.md)进入统计决策分支。先固定同一状态和损失，理解随机后处理如何模拟粗观测，再用两比特例区分互信息与对全部任务的支配。它与激励或偏好聚合相邻，问题中的行动者和目标不同。
@@ -48,6 +52,8 @@ endorsement: ai-candidate
 - **不同保证：**[偏好聚合](../notes/social-choice-and-preference-aggregation.md#boundaries-and-links)限制社会排序可用信息，[私人报告](../notes/private-information-and-trade.md#equilibrium-boundary)限制有利偏离；[共识](../notes/web3-consensus-assumptions.md)限制故障下的冲突决定。三个对象不同，不直接搬用不可能性或安全结论。
 
 ## Open
+
+拍卖分支下一步核原机制定理、真实频道求解器与超时记录，再检验多台站同一所有人时的策略条件；当前只读讲演指定部分，不把单站阈值解释当完整实务保证。
 
 公开报告后均衡如何变化？若允许外部补贴或改变参与时点，哪个约束先放宽？这些先在经济模型内提出，再考虑应用。[评价证据与保证](../questions/evidence-to-guarantees.md)保留声誉模型迁移所缺的效用、信息时序和偏离分析；尚未解决。
 

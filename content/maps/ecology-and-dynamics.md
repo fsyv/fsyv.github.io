@@ -11,7 +11,7 @@ endorsement: ai-candidate
 
 ## Overview
 
-生态学首先要解释系统自身：种群数量波动时，系统关系如何持续；什么扰动会改变长期状态；跃迁前能观察到什么？本图以局部恢复、吸引域和扰动过程为三条分析线，进入临界减速与预警条件。当前包含两篇理论资料的部分读取、受控酵母实验主文和教学推导，是 AI 候选路径，不是生态学的完整综述。
+生态学首先要解释系统自身：种群数量波动时，系统关系如何持续；什么扰动会改变长期状态；跃迁前能观察到什么？本图以局部恢复、吸引域和扰动过程为三条分析线，进入临界减速与预警条件。当前包含两篇理论资料的部分读取、受控酵母实验主文/2015后续方法、限定模型计算和教学推导，是 AI 候选路径，不是生态学的完整综述。
 
 ## Questions
 
@@ -29,7 +29,8 @@ endorsement: ai-candidate
 2. 继续该笔记 Local-and-finite-disturbance：用有明确扰动方向和单位的教学反例区分局部恢复与吸引域边界，再加入扰动过程。
 3. 再读 Critical-slowing-down/Boundaries-and-open-questions：先列局部指数恢复、噪声和采样假设，再解释自相关/方差及误报漏报。不要把任意突变都当作同一种分岔。
 4. 再读[受控酵母与采样设计](../notes/ecological-resilience-and-early-warning.md#controlled-yeast-and-sampling)：把固定点定位、持续盐冲击及平行种群相关分开，理解相关时标为何不是预警提前量。原数据/补充未读，不把原报告当本库复现。
-5. 对照[合并来源记录](../sources/ecological-resilience-foundations.md)，按 Holling 的定义/吸引域、Scheffer 等的预警和 Dai 等的受控实验分支回查证据位置。来源记录明确未读部分，不能由“经典”推断全部结论已核验。
+5. 再读[驱动路径与扰动单位](../notes/ecological-resilience-and-early-warning.md#driver-paths-and-disturbance-units)：将两组固定驱动实验与联合模型分开，比较绝对/比例密度损失，理解恢复更快为何不自动排序同一有限容限。
+6. 对照[合并来源记录](../sources/ecological-resilience-foundations.md)，按 Holling 的定义/吸引域、Scheffer 等的预警和 Dai 等的受控实验分支回查证据位置。来源记录明确未读部分，不能由“经典”推断全部结论已核验。
 
 ## Branches
 
@@ -52,3 +53,5 @@ endorsement: ai-candidate
 噪声强度、采样与控制参数同时变化时，哪些观测或扰动实验能区分恢复变慢与驱动变化？问题保留在[完整解释](../notes/ecological-resilience-and-early-warning.md)；已有受控实验主文，尚无本库原数据复算、误报率或提前量验证，不能标记已解决。潜在存储映射也只作待检验方向，不另建同义问题。
 
 [返回地图入口](_index.md)。
+
+2026-12-10新增2015指定主文/补充及模型计算路径；恢复率的每日映射斜率与绝对固定点距离分开估计，动态自相关不显著和原数据缺口保留。2026-12-17优先匹配可读原数据与扰动单位，不以新模型替代2012数据复算。
