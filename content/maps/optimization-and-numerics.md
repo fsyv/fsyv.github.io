@@ -22,6 +22,7 @@ endorsement: ai-candidate
 1. [问题敏感和算法不稳定怎样区分](../notes/numerical-conditioning-and-stability.md)：先固定问题、输入域、范数与允许扰动，通过三个反例建立条件数、前向/后向误差与残差的区别。
    接着看同页[固定注意力与输入表示](../notes/numerical-conditioning-and-stability.md#fixed-attention-and-input-rounding)：将原意图、已存输入与机器输出分开，理解移位避免溢出与恢复丢失键差的区别。
 2. [右端同时变化时原基何时仍最优](../notes/lp-rhs-sensitivity-certificates.md)：再研究精确 LP 中固定矩阵/目标/基的证书，理解单项范围为何不能任意组合，以及充分区域之外为何仍可能可行。
+   接着读[储能时间聚合](../notes/storage-time-aggregation-and-dual-values.md)：此处改变时间表示，最优成本相同要求存在块内两类恒定对偶价值；它允许活跃约束不同，不能把固定基证书直接搬来。先用能量时序反例理解平均为何失真，再看双向最优性证明。
 3. [总分配与存活峰值](../notes/tensor-liveness-and-peak-memory.md)：固定计算图后比较执行顺序，再检查模型内最优证书与实际 wrapper/allocator 的一致性；需额外掌握有向无环图、依赖与存活期。接着读[训练激活压缩与换出](../notes/tensor-liveness-and-peak-memory.md#compression-and-offload)，理解表示改变时为何必须重新建模准入、传输与重算；再读[按需求重放和保存集合](../notes/tensor-liveness-and-peak-memory.md#demand-driven-replay)，共享上游使保存收益不相加，有限候选前沿上的DP不证明全局Pareto最优。
 4. [剪枝与修复的复合目标](../notes/depth-pruning-and-repair.md)：改变允许变换后重新定义目标、搜索空间和实现开销；精确枚举仅消除该空间的搜索遗漏，不保证独立任务质量。前置为[Transformer完整生成链](../notes/transformer-generation.md)中的层结构，以及校准/测试的区别。
 5. [可行性泵与连续投影](../notes/feasibility-pump-and-continuous-projection.md)：在LP证书之后理解连续松弛、舍入与整数外循环，分开单次凸投影收敛、首个整数可行解和原MILP最优性，再检查GPU表示与计时边界。
@@ -46,6 +47,14 @@ endorsement: ai-candidate
 
 [酶动力学的准稳态识别](../notes/enzyme-quasi-steady-state-and-identifiability.md)补充另一种缺口：两组不同结合/解离速率可以给出相同约化饱和曲线。提高数值精度不能在该观测层面区分它们，需要瞬态等额外观测；这是可识别性的方法联系，与ADMM收敛或机器稳定性没有等价关系。
 
+[下界全频证书](../notes/two-block-admm-multiplier-step.md#independent-lower-certificate)接在上界见证之后：通过零频因子消除、Hermitian主子式与精确Bernstein区间树，分开全频代数条件和实际初始化轨道的解析桥梁。独立通过的局部证书没有替代其余步长段与完整定理复核。
+
+[输出分区与forward保证](../notes/certified-summation-and-layout-invariance.md#output-partitions-and-forward-guarantees)补充归约布局路线：能消除的部分求和先消除，必须合并的部分固定项与尺度，再把逐位一致和接近参照分别验收。
+
+[有限记忆core证书](../notes/two-block-admm-multiplier-step.md#independent-core-certificate)接在近端点全频证书之后：下降与状态下界必须分别成立，八端点的精确LDL复算仅覆盖core四段[1.5,1.885]，完整解析桥梁与较小步长先行定理另核。
+
+[同一数值计划与跨厂商前向](../notes/certified-summation-and-layout-invariance.md#logical-plan-and-cross-vendor-forward)接在布局保证之后：先固定每个 tier 的算术对象，再把绝对位置的随机选择、投机提交和执行检查接起来。逐位相同可与明确近似并存，不能把同 checkpoint 等同原生 BF16 bits。
+
 ## Questions
 
 [基础模型与真实负载的差距](../questions/foundations-validation.md)包含固定切片的状态扰动与高精度参考检验，仍 open。LP 分支尚需选择仅右端改变的真实应用，并检查退化/近奇异基的计算误差；没有应用数据时不宣称证书已落地。
@@ -55,3 +64,7 @@ endorsement: ai-candidate
 ## Cross-platform-selection
 
 [AF3 的同种子跨平台测量](../notes/numerical-conditioning-and-stability.md#af3-cross-platform-selection)接在两键算子之后：先固定模型、输入与每 seed 的候选集合，再以同平台重编译作对照，分开连续坐标差、top1 身份变化和阈值成功。它提供作者实测而非本库复现，不能由可重复性推出质量或一般稳定性。
+
+接着读[近并列与输出约定](../notes/numerical-conditioning-and-stability.md#near-ties-and-output-contracts)：固定模型之后还须固定返回单一候选还是集合。圆整或扩大候选集可以改变表面一致性，统计分母也随指标改变，不能用后处理一致替代数值误差或成功质量检验。
+
+[配对原件与条件成功](../notes/numerical-conditioning-and-stability.md#paired-artifact-and-conditional-success)接在近并列规则之后：沿冻结身份重算300配对，区分原成功翻转、留下的单候选与改为多候选的排除组。派生表/哈希链相合不等于重新计算原结构质量或运行模型。

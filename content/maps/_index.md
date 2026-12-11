@@ -41,6 +41,14 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [波动光学与成像](wave-optics-and-imaging.md) | 有限孔径怎样形成像，谷、旁瓣与光量怎样限定分辨判据？ |
 | [量子相关与实验检验](quantum-correlations-and-tests.md) | 局域模型怎样约束共同试次，缺测筛选与事件就绪怎样改变检验？ |
 | [非线性动力学与可预报性](nonlinear-dynamics-and-predictability.md) | 确定性和耗散为何仍可容纳初值分离，精度怎样约束条件预测期限？ |
+| [进化与选择](evolution-and-selection.md) | 亲本贡献重加权与后代性状改变怎样分开，总体均值不变为何仍可隐藏选择？ |
+| [免疫学与识别](immunology-and-recognition.md) | 发育期暴露、供者挑战与双向反应怎样限定特异耐受和细胞机制？ |
+| [昼夜节律与生物时钟](chronobiology-and-circadian-clocks.md) | 自由运行、分子转录和局部干预怎样区分内部振荡与行为输出？ |
+| [电化学与储能](electrochemistry-and-energy-storage.md) | 可逆宿主、电极配对与界面怎样共同支持器件，材料理论能量为何不同于电芯能量？ |
+
+[感觉神经科学与编码](sensory-neuroscience-and-coding.md)从受体组合、浓度与轴突投射进入，说明细胞身份怎样保留刺激差异，并把感知读出的证据单独留下。
+
+[细胞生物学与膜运输](cell-biology-and-membrane-transport.md)从区室运输读出、最小膜融合重构与 ATP 回收进入，区分整体依赖、组分充分性和持续循环条件。
 
 [知识实践地图](knowledge-practice.md)从“笔记应当多大”这一问题出发，说明笔记、资料与开放问题怎样协作。
 

@@ -75,6 +75,8 @@ $$
 
 因此，复用的字节数增加并不证明输出等价；选择哪些状态重算需要同时看任务质量与服务目标。CacheSmith 的离线需求分布代理用于规划复用/重算，并不是逐次在线输出正确性的证明。[逐请求质量与时延联合成功](storage-latency-and-slo.md#joint-success)解释如何评价这类取舍。本文未复现该系统，也没有将其任务分数当作所有语义正确性的保证。
 
+[近似 KV 与生成工作量](approximate-kv-and-generated-work.md)补充近似复用的另一层验收：状态偏差还可能伴随后续推理变长，首 token 提前不保证完整请求提前。需同时保留质量、生成长度与到达—完成计时，不能固定相同输出长度后遗漏执行方法改变的工作量。
+
 ## Residency-boundary
 
 2026-10-20 AI 候选延伸：[驻留与可访问性](kv-cache-optimization.md#residency-and-accessibility)以本页字节公式估计跨调用保留状态，但生产模型保密时只能用替身几何。每 token 理论大小不包含会话终止/闲置回收、路由隔离、量化元数据或分配器碎片；这些是容量计划的额外前提，不能从因果复用证明推出。
@@ -184,3 +186,8 @@ Table 34 在相同的 270 个问题上改变较早块是否也来自 full：只�
 ## Input-representation-and-arithmetic
 
 [固定注意力反例](numerical-conditioning-and-stability.md#fixed-attention-and-input-rounding)补充数值前提：在两键算子里，移位可避免指数溢出，却无法还原写入 binary64 前已经丢失的键差。应分别比较原意图状态、实际保存状态及该状态的高精度输出，再讨论算术求值。这是固定数学算子的支持性联系，尚未评价本页真实模型的量化格式、缓存恢复或整段生成。
+
+
+## Trace-identity-and-replay
+
+[KV trace的身份合同](kv-trace-identity-and-replay-schedule.md)以本页的前文依赖为前置：完整路径相等才指向相同前缀对象。它进一步分开身份无损、固定顺序串行等变与并发准入，不用trace压缩相合代替恢复数值正确性或真实引擎逐请求相合。

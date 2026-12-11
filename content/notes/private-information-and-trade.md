@@ -107,3 +107,5 @@ $$
 - **模型边界区别：**[协同缓存与学习](cooperative-caching-and-learning.md)的团队目标优化没有覆盖私人目标与报告激励；现有笔记未给私人类型和支付，尚无两模型的等价性。
 - **分析方法联系：**[公共池资源与规则选择](common-pool-resources-and-institutional-rules.md)也需固定信息、行动与制度，但重复互动中的交流不等同本页报告前公开私人类型。不能迁移均衡数值或推断信息一般有利/有害。
 - **开放检验：**[应用评价与保证](../questions/evidence-to-guarantees.md)保留如何形式化评分效用及逐类型偏离的问题；[Web3 地图](../maps/web3-foundations.md)仅把激励建模作为补充前置，协议安全仍需自己的证明。
+
+- **信息与行动边界比较：**[下降时钟拍卖](descending-clock-auctions-and-feasibility.md)让卖方在单调报价下永久退出，单站阈值行动与本页私下报告的弱贝叶斯均衡采用不同结构；不能由前者升级本页均衡保证或迁移交易概率上界。

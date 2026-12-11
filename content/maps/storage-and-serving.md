@@ -35,6 +35,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [模式诊断到端到端验证](../notes/storage-latency-and-slo.md#patterns-and-end-to-end)继续评价分支：先区分日志模式与根因，再核建议的语义和等价工作下配对总耗时；分类F1、建议减少或局部写步加速都不能跨过这些证据义务。
 
+[轨迹证据与故障判决](../notes/trace-evidence-and-diagnostic-verdicts.md)在这一链条前再拆测量与判决：整条轨迹测到真实等待后，先核量级及所问阈值，再核完整解释。开发基准上的误报比较与工业根因、处置收益分别验证。
+
 [固定实现与完成口径](../notes/storage-placement-and-migration.md#implementation-and-completion)把 Rocksteady 设计推进到历史代码的状态、重试与停表事件，区分后台重放结束、side log 提交和恢复证据。再看[同目标读值顺序](../notes/storage-placement-and-migration.md#client-visible-version-order)，把本地索引更新变为可以测试的客户端值与版本断言，并另行核查恢复摘要。
 
 [最终产出 token 与能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)在同批量对照中分开板卡能量与平均时延。[逐请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)接续最终产出计量，解释如何对共同执行步骤、共享前缀和改变调度的反事实分账。
@@ -100,6 +102,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [控制影响的传播次序](../notes/telemetry-response-and-control-sufficiency.md#propagation-order-and-independent-check)补充静态与双时统计的区别：两级稳定队列中，外部到达对下游占用的响应从二阶时间项开始，本地自协方差却从一阶开始。先固定控制直接改变的跳转，再选择遥测；参考模型复算不替代真实服务的动态验证。
 
+[隐藏信息与动态检测成本](../notes/telemetry-response-and-control-sufficiency.md#hidden-score-and-testing-cost)补遥测分支：校准边际 score 后，检测可能只剩短暂的动态信号，有限阶跃验收与完整控制充分性分别判断；模型正态功效投影不等于生产测量成本。
+
 ## Connections
 
 放置与缓存都在有限资源下选择数据，但语义不同：可重新取得的缓存可以淘汰，承担持久性的副本还需满足恢复与一致性条件。[协同缓存的学习目标](../notes/cooperative-caching-and-learning.md)帮助理解命中与路由的耦合；其中的价值分解条件不能直接推广到副本迁移。
@@ -110,10 +114,42 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 **可恢复表示的边界：**[选择性历史KV重建](../notes/kv-cache-optimization.md#selective-reconstruction)把恢复质量、共享predictor驻留和恢复时间加入字节成本；它是特定推理对象的条件解释，不替代协同缓存或存储迁移的端到端验证。
 
+[联合请求长度与服务预测](../notes/joint-request-lengths-and-serving-prediction.md)接在逐请求驻留与排队之后：相同输入、输出边际仍可能有不同配对，导致累计驻留和预测误差不同。微基准迁移仅限同GPU与指定单模型范围，平均量不构成保守SLO。
+
+[近似 KV 改变生成工作量](../notes/approximate-kv-and-generated-work.md)接在服务配置和联合成功之后：先核近似状态是否改变推理长度，再比较首 token 与完整请求；冷编译摊销与热服务计时分别验收，读数不能混成一个速度比。
+
+## Object-layout-and-shared-state
+
+[热度碎片与净回收](../notes/hotness-fragmentation-and-net-reclaim.md)接在压缩记录重排之后：先区分相似块共享匹配历史与热对象共占回收页，再将全冷页比例、压缩池驻留和完整回收窗口计入净收益。相同冷字节比例不代表相同可回收容量，原静态布局预先给定且未计在线识别/搬移成本，不是在线搬移结论。
+
+[共享祖先与沙箱放置](../notes/lineage-sharing-and-sandbox-placement.md)接在放置/迁移之后：先核恢复是否保留物理共享，再按身份去重驻留和祖先传输，最后加入工具争用与任务完成。应用边界检查点不替代持久副本恢复，较少字节也不单独证明尾延迟改善。
+
+## Shared-compute-and-physical-kv
+
+[公共投机步骤与请求预算](../notes/speculation-externality-and-request-budgets.md)接在投机产出和逐请求时延之后：先解释所有请求共同等待而接受数不同，再核cap参照、计时窗口及消融，平均吞吐不替代每请求收益。
+
+[CPU KV物理提交与准入](../notes/cpu-kv-commit-return-and-admission.md)接在分页、驻留和排队之后：分清首次写入、整页归还、未来KV预约，再比较调好的slot加排队基线。物理容量增加仍须单独核CPU饱和与跨轮复用。
+
+## Evaluation-and-decision
+
+在[逐请求服务目标](../notes/storage-latency-and-slo.md)之后，读[基准保真与部署选择](../notes/benchmark-fidelity-and-deployment-choice.md)：先保留真实调用依赖，再看并列集合允许哪些配置和损失；分数误差与实际选择错误分别评价。
+
+[固定直存调用链的结果检查](../notes/kv-cache-optimization.md#application-result-validation)接在完成顺序之后，区分参数保活、完成通知和 I/O 结果验收。[取消与远端回收](../notes/storage-latency-and-slo.md#cancellation-and-reclamation)接在工具批次收尾之后，把本地终止与目标消失分项记账；两者只共享“局部确认须对应具体义务”的结构，不互相替代系统证据。
+
 ## Questions
 
 [来源证据补全](../questions/storage-source-evidence.md)决定哪些机制还不能进入解释；[迁移收益如何计入过渡代价](../questions/storage-migration-evaluation.md)决定怎样比较动态策略。当前范围支持基本分析路径，不支持把不同论文拼成统一最优算法。
 
 [基础模型与负载差距](../questions/foundations-validation.md)继续核验预测误差、容量及归一轨迹下的结论能否迁移到原尺度部署；候选解释没有关闭这些实验缺口。
 
+## Trace-identity-and-execution
+
+[KV trace身份与回放调度](../notes/kv-trace-identity-and-replay-schedule.md)接在对象可复用与服务目标之后：先保完整前缀身份，再核重命名下的状态转移，最后确定并发准入、锁定期及失败残留。服务块与提供块的命中分母不同，聚合接近也须检查逐请求结果；不能以压缩无损直接证明回放代表真实引擎。12-15优先精确build、原矩阵和引擎joins，或具体引擎所需事件集合。
+
 [返回主题地图](../maps/_index.md)。
+
+## Workload-guarantees-and-pooled-memory
+
+[SCW 执行覆盖与安全](../notes/scw-execution-coverage-and-safety.md)接在在线重配置与结果验收之后：先列实际持久化步骤和可能的中间崩溃状态，再问工作负载的全称定理覆盖什么。执行域、可信语义、安全和活性分别判断，不能用一个组件定理替整个服务保证。
+
+[跨阶段池化与逐层回收](../notes/kv-cache-optimization.md#cross-phase-pooling-and-layer-reclaim)接在分页与 CPU 物理提交之后：当前少读不等于历史少存，迁出字节不等于回收整块；逐层分配解除绑定后，再比较热缓存占用、远程访问与并发。它不替代持久副本的故障语义。

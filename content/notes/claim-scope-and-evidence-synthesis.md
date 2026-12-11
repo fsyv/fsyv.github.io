@@ -60,6 +60,8 @@ Table6 对 ResearcherBench 的 61 问题，分别重新生成 web、web 加 cali
 
 ## Links-and-next
 
+- **方法互补：**[轨迹证据与故障判决](trace-evidence-and-diagnostic-verdicts.md)给出工程实例：真实等待仍须达到所问故障门槛，正确首行判决也不保证完整解释。它支持对观测、量级和结论分别核证，不把两种rubric或分数当数学等价。
+
 - [知识实践地图](../maps/knowledge-practice.md)按“输入表示→综合范围→组织方法→读者效果”阅读；有来源支持与人类理解改善仍是不同命题。
 - 与[反复评分和留出集复用](adaptive-validation-and-holdout-reuse.md)互补：该页研究选择规则和统计泛化，本页研究结论的语义范围与整组证据。审计措辞不能代替独立验证、统一误差或应用时序证据。
 - 对本库的候选建议是比较同方面的支持、限制与冲突，逐项保留适用域；是否接受由用户决定，不把模型裁判标分当确认。

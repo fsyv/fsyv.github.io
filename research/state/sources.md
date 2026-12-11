@@ -2,6 +2,95 @@
 
 公开来源去重账本。DOI 小写、arXiv 按基础 ID 去重并记录版本；HTML/PDF/早稿别名不重复计数。未合并分支只提供去重证据，不是已接受知识。仅读题录/摘要、官方入口复查与正文深读分开计。
 
+## 2026-12-04
+
+本日12 canonical（A4/B4/C4）、6次指定部分深读：A同一AF3研究的论文/版本段与固定工件两范围，B两研究各一范围（CPU文含同研究artifact），C两讲演各一范围；不是六篇全文，也不重复计算跨角色复核。C两天文初筛虽排除仍计对象。最终A1/B1/C1/B2四项，沿唯一research/batch-2026-12-01/PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd。40/35/25为投入参考，未精确计时；旧十二项未升级接受。研究partial保留旧执行及原样本缺口，今天完成范围与实际审核/构建/发布分别见[回执](runs/2026-12-04.md)；[晨报](../digests/2026-12-04.md)直接给机制与比较。
+
+B窗口2026-11-27T07:30—12-04T07:30+08并补昨日遗漏。07:33:27+08重核六recent首屏：DC50/136、PF26/26、OC50/296、soc-ph41/41、LG50/1788、AI50/1856，最新12-03公告；只筛可见标题，非分页/replacement/会议期刊穷尽。初两次href正则漏空格而空列表，修复后真读标题，不作零文献。四B对象本轮首见12-03公告，但首提均早于昨日终点，不称昨日监测后首发。
+
+| canonical / 版本 | 发表或版本日期 | 实际范围、价值与决定 |
+| --- | --- | --- |
+| arxiv:2611.34462v2；[AF3](../../content/sources/paper-alphafold3-reproducibility.md#rounding-and-tie-set-artifacts) | v1 11-25T14:35:24Z；v2 11-29T22:12:23Z | A1两deep：v2 III-B/C、IV-E、V-B/C与v1对应段；固定zenodo-v1 peeled提交564883afcb00e87b5c6441657829f8fe23efed91下rounded_score/ranking_rules指定函数、三规则CSV及TII、表生成/评分指定段。圆整/tie内容v1已有，非新实验。原R1/R2、samples/manifest403，未统计/GPU复现；AI Decimal两候选例实际执行。研究高/启发高，代码局部可靠高、作者测量中；12-11可读原样本与固定评分条件触发。 |
+| arxiv:2611.24549v1；[CLOCK](../../content/sources/paper-clock-ttl-approximations.md) | 本轮题录仍v1 | A只元数据/工件可得性，项目页只有论文链接，限定题名未定位PH/trace原件，不证明不存在。零deep/发现；12-11明确原件或实质版本再推进。 |
+| arxiv:2611.34584v1；[PARK](../../content/sources/paper-park.md) | 本轮题录仍v1 | A只题录/外链/限定代码查询，未定位作者实现或同trace任务/会话原件，既有sglang基线不替代实现。零deep/发现；12-11仅明确原件触发。 |
+| doi:10.1073/pnas.2532180123；[交通](../../content/sources/paper-climate-transport-collapse.md) | 作者tip仍8104d02cd15560dd1eccdd572018ca5c6d28757d，08-28T09:50:08Z | A完整tree1493项、nontruncated的指定路径筛未取参数cache/ERA5/图日志；今日未重新核arXiv版本或执行拟合。零deep/发现；12-11明确原参数/气候/日志再推进。 |
+| arxiv:2612.04294v1；[Cadence](../../content/sources/paper-cadence.md) | 12-02T18:31:39Z首提、12-03公告 | B1一deep：HTML2.2–3.4/4.1–4.4/6/Alg1式1–4/Table1与B2–B3/C/D9指定，主控/Reviewer另核D13。warm AR与drafter-off、queue非空decode计时、cap不bind与overshoot边界分别解释。未完整A3/源码/原logs/GPU/PDF视觉。研究高/启发高/可靠中；12-11固定实现、原步骤log/profile与prefill全请求。 |
+| arxiv:2612.02487v1；[Write, Return, Reserve](../../content/sources/paper-write-return-reserve.md) | abs history/citation_date/HTML均11-27T10:42:06Z；12-03公告，ID跨月原因未核 | B2另一deep：原文3–5.3/6.1–6.6/6.9–6.11/8/D与Table2–3；官方artifact22,382,501B、6505成员，实际README/kvmem/admit/patch指定读，非只目录。固定stock、布局/全proxy/margin及归还早一步条件保留；未执行/复算510runs。研究高/启发高/可靠中；12-11原logs/释放断连/同batch与更新stock。 |
+| arxiv:2612.03651v1；[AutoCache](https://arxiv.org/abs/2612.03651v1) | Chi-Chih Chang等，12-02T11:32:12Z首提、12-03公告 | B仅题录/摘要，Agentic Search for LLM Prefix Cache Compression的架构相关压缩线索择优暂缓；未核算法/性能/实现，不引用性能。研究高/启发高/摘要可靠低。 |
+| arxiv:2612.02874v1；[MLP Cache](https://arxiv.org/abs/2612.02874v1) | Huzheng Yang等，12-01T22:53:59Z首提、12-03公告 | B仅题录/摘要，A Post-Hoc Memory-Compute Trade-off for Transformer Inference；局部缓存线索暂缓，未核算法/性能/实现，不引用性能。研究高/启发高/摘要可靠低。 |
+| [Mayor2019讲演](https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf) | 2019旧讲演 | Sol为C只题录/搜索片段与HTTP200可取性，未正文；天文已有覆盖，择优新领域，不构成深读或发现，排除仍计对象。 |
+| [Queloz2019讲演](https://www.nobelprize.org/uploads/2019/10/queloz-lecture.pdf) | 2019旧讲演 | Sol为C只官方入口题录/可取性，未正文；天文已有覆盖后排除，未将系外行星当已读新领域，仍计对象。 |
+| [Goodenough2019讲演](../../content/sources/goodenough-whittingham-battery-lectures-2019.md) | 2019-12-08讲演；年鉴出版年未核 | C1一deep：PDF1–5/印165–169文字、PDF4/印168 Fig1视觉；其余每页前450字定位非全文。半电池/全电池与热力学窗口/SEI动力学分开，不套水系阈值。研究中/启发高，限定历史机制可靠高；12-25同电芯组成与固定运行记录。 |
+| [Whittingham2019讲演](../../content/sources/goodenough-whittingham-battery-lectures-2019.md) | 2019-12-08讲演；PDF2022-01仅生成时间 | C1另一deep：PDF1/6–12（印184/189–195）文字，PDF8Fig7/PDF11Table2脚注视觉，PDF17仅refs33–34题录；其余前450字符定位。晶格膨胀非体积测量，理论活性组分/实际18650比非效率；refs34未读。研究中/启发高，表口径可靠高、现代外推未验；12-25原放电/循环及质量清单。 |
+
+原样本、TDC明确实现及真实执行未由新项替代；没有新增用户采纳或长期权重调整。上述选择性范围与运行完成状态分开，历史日期区段保留。
+
+## 2026-12-03
+
+本日11 canonical（A3/B4/C4）、6次指定部分深读（各通道2），不是6篇全文；同研究论文/blog/数据目录与跨角色复核不重复计数。最终B1/A1/C1/B2四项，40/35/25为投入参考，未精确计时。沿唯一research/batch-2026-12-01和Draft PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd。旧八项和历史日期区段保留，未并候选不是接受知识。真实失败和后续独立审核/构建/发布见[回执](runs/2026-12-03.md)，核心论证见[晨报](../digests/2026-12-03.md)。
+
+B窗口2026-11-26T07:30—12-03T07:30+08及昨日遗漏。07:34:53.857–54.136+08再核六类recent首屏，最新12-02：DC50/151（12-02全28及12-01首22/35）、PF26/26、OC50/309（12-02全49及12-01首1/87）、soc-ph45/45、LG50/1774、AI50/1913。初单引号class解析为0，修正后真读title，不把解析失败当无文献。不穷尽分页、replacement、期刊会议或发行。下列四B对象均12-02公告、本轮首次发现，但12-01首提早于昨日监测，不称昨日监测后首发。
+
+| canonical / 版本 | 发表或版本日期 | 实际范围、价值与决定 |
+| --- | --- | --- |
+| arxiv:2611.22847v1；[压缩重排](../../content/sources/paper-similarity-aware-storage-reordering.md) | 11-17T14:28:30Z首提，本轮仍v1 | A仅题录/外链和精确题名工件检索，未得可归属冷映射/恢复/混合更新原件，不证明实现不存在。零新发现/深读；12-10仅明确作者工件触发。 |
+| arxiv:2611.22280v1；[XM-Sparse](https://arxiv.org/abs/2611.22280v1)及[团队旧blog](https://www.lmsys.org/blog/2026-11-04-xm-sparse/) | 11-17T06:32:15Z首提，仍v1；blog页显示11-05 | A一deep：§5.1测试床/负载/指标及同研究blog的PilotVM/容量段。重复映射物理内存模拟大容量、固定miss/专家循环仍不是真实容量；未源码/GPU。研究高/启发中/整体可靠中，零新发现；12-10真实物理容量与固定工件推进。 |
+| doi:10.1126/science.1219805；[Dai等2012](../../content/sources/ecological-resilience-foundations.md#dai-2012) | Science2012-06-01旧资料，镜像2024非发表 | A1另一deep：原刊1175–1177主文全段/Fig1–3图注，无视觉，未SOM/S5/原数据。Dryad元数据目录可读，ZIP/README403，Science补充cookieAbsent；未拟合恢复/相关。研究高/启发高，主文可靠中高、外推未验；12-10可读原件及固定采样处理再复算。 |
+| arxiv:2612.02176v1；[Hotness Fragmentation](../../content/sources/paper-hotness-fragmentation.md) | 12-01T16:35:10Z首提、12-02公告 | B1一deep：HTML §§2–8指定机制/方法/结果，未PDF像素/代码/CSV/复现。页粒度、zswap净容量及两计时窗口分开；同轮r输入不称事前预测。研究高/启发高/可靠中；12-10动态热集含识别/搬移成本与原CSV。 |
+| arxiv:2612.01191v1；[ForkTide](../../content/sources/paper-forktide.md) | 12-01T07:40:08Z首提、12-02公告 | B2另一deep：§2/3–7.3/8.1–8.6/10、式1–2/Alg1/Tables3–8指定段，未完整附录/源码/原logs。共享祖先与争用分开，72MiB非全RSS，P95差CI跨零、单轮bootstrap非重复运行。研究高/启发高/可靠中；12-10固定实现、异常边界及重复云原件。 |
+| arxiv:2612.01305v1；[Sharp DRS题录](https://arxiv.org/abs/2612.01305v1) | 12-01T09:00:06Z首提、12-02公告 | Kang Liu、Jianchen Hu，Sharp Last-Iterate Objective Bounds for Douglas--Rachford Splitting；仅题录/摘要/history，未核精确界和证明。研究高/启发高/摘要可靠低，择优暂缓。 |
+| arxiv:2612.01823v1；[Dual-Band Attention题录](https://arxiv.org/abs/2612.01823v1) | 12-01T13:51:32Z首提、12-02公告 | Zheng Liu、Kaixin Huang、Jiaxi Li、Meng Hao、Weizhe Zhang、Hui He；仅题录/摘要/history，未核实际配置与性能。研究高/启发中/摘要可靠低，择优暂缓，非负反馈。 |
+| [Kahneman2002讲演](https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/) | 2002旧资料 | Sol为C仅搜索元数据/片段，已有心理学/经济相邻分支，择优新领域，未深读或产生新结论；仍计对象。 |
+| [Ostrom2009讲演](https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/) | 2009旧资料 | Sol为C仅元数据/片段，公共池已有解释，择优暂缓，未深读；不因排除漏计。 |
+| [Rosbash2017讲演](../../content/sources/rosbash-young-circadian-lectures-2017.md#rosbash) | 讲演2017-12-07；年鉴出版年未核 | C1一deep：PDF1–6/13–19/21–22/25–26指定文字，印刷365–370/377–383/385–386/389–390（390仅开头），无视觉/原轨迹。3株仅per低/不振荡，不扩为per+tim。研究中/启发高/可靠中；12-24原筛选配对及LD/DD/温度、局部干预条件。 |
+| [Young2017官方slides](../../content/sources/rosbash-young-circadian-lectures-2017.md#young) | 2017讲演；PDF Creation2017-12-08/Mod2018-02-19仅文件时间 | C另一deep：24页中1/4–6/17/20–21文字，其余标题浏览，无图视觉/原数据。择优不作C主证据，不延伸医学因果；同Rosbash合页但两canonical不混计。 |
+
+TDC明确实现审计沿12-09原件触发，压缩冷映射/崩溃与实际容量仍缺；生态已有原研究报告但原数据复算未完成，不以新项抹去旧缺口。研究整体partial，今天三通道完成范围与后续审核/构建/交付分开记录。历史日期区段保持原文。
+
+## 2026-12-02
+
+本日11个canonical对象（A3/B4/C4），6次指定部分深读（各通道2），未超12/6。A为TLOE理论/功效程序一范围与晶体原方法/补充目录一范围，后者没有读反射数据或拟合。B两新文、C两讲演各一范围；同研究补充、代码、版本和跨角色复核不重复计数。C的两经济学初筛虽排除仍计对象。最终B1/A1/B2/C1四项；40/35/25为投入参考，未精确计时。复用research/batch-2026-12-01和Draft PR34，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，不把旧未并候选视为接受。详见[晨报](../digests/2026-12-02.md)及[真实回执](runs/2026-12-02.md)。
+
+B窗口2026-11-25T07:30—12-02T07:30+08，补昨日监测后遗漏。07:38:57–07:38:59再核六类recent首屏最新12-01公告：DC50可见（12-01为35/35、11-30首15/41），PF31/31（12-01九、11-30五、11-26三、11-25四、11-24十），OC12-01首50/87，soc-ph47/47（12-01十二、11-30九、11-26七、11-25八、11-24十一），LG12-01首50/555，AI12-01首50/600。标题列表不是正文阅读，未穷尽分页、replacement、会议期刊或工具发行；本轮首次见到两入选文献的12-01公告；昨日可见最新公告为11-30。两文首提时间早于昨日监测，不将新近可见公告误写成监测后才首提。
+
+| canonical / 版本 | 首发或版本日期 | 实际范围、价值与决定 |
+| --- | --- | --- |
+| arxiv:2512.09961v1；[TDC](../../content/sources/published-tdc-cache-2025.md) | 2025-12-10；仍v1 | 到期题录与限定作者实现入口查询，精确题名GitHub repository为0、网页未定位归属实现；不证明不存在。未新正文深读或执行终止/重置/terminal，零新发现。研究高/启发中/实现未验；12-09仅明确作者实现、可取正式全文或实质版本推进。 |
+| arxiv:2611.20780v1；[TLOE新增范围](../../content/sources/paper-tloe.md#hidden-score-and-power-projection) | 首提2026-11-16T09:27:45Z；固定作者提交仍e0ced5d91eaeb36af24c903f7fb9748aca1a7cd5，11-13T14:42:17Z | A1指定§6.2 Proposition5/Remark8、§7.1/7.4 Table9、§5.4Table5指定行，tf_power.py/tf_power_A.py及expected_output全范围与exact.py指定定义；旁读模拟入口以辨任务。隐藏score恒等式属原文，功效是模型正态投影，程序选最少m而非最短时长。未运行solver、真实遥测、新严格界或完整统计校准。研究高/启发高，条件式可核、成本可靠中；12-09实际独立阶跃与估计噪声原件。 |
+| doi:10.1107/s2052519213010014；[Parsons等2013](../../content/sources/parsons-flack-wagner-absolute-structure-2013.md) | 2013旧研究，本轮不是新版本 | 指定复读原方法与官方补充材料目录；EuropePMC同研究归档成功200、12671642B、SHA256 d61ec396ae45667caef7593377f5e05a31be50ea5151ad7827b941615fddb3b0，实际只列外层/嵌套ZIP目录；重取超时/慢流中止，未打开alanine成员内容、解析反射对/权重、计算x或精修。零新增知识发现，不把可下载或文件名当数据验证。研究高/启发高，目录范围可靠，原数据未验；12-09仅实际可读反射和权重对象推进。 |
+| arxiv:2611.41720v1；[Fast to Start, Slow to Finish](../../content/sources/paper-fast-to-start-slow-to-finish.md) | 11-30T17:42:25Z首提，12-01公告 | B1指定§§2.3/3.1–3.4/4.1–4.4/5.1–5.5/6.1–6.2、AppendixC Algorithm1/D Table3指定行。未PDF像素/源码/原logs/GPU；三场景输出token范围与仅一场景完成时长变慢分开，repair损伤相关非完整因果。编译在warmup期间、受测请求之外，冷摊销另测。研究高/启发高/可靠中；12-09固定实现与同问题质量/token/完成原日志。 |
+| arxiv:2611.41181v1；[BranchCert](../../content/sources/paper-branchcert.md) | 11-30T13:37:08Z首提，12-01公告 | B2指定§§3/4.1–4.3/Theorems1–2/Lemma1/式1–4、5.1–5.5/Tables1–3/6与重执行边界。未完整附录证明/参数/源码/原logs；仓库仅指针。固定表路径级错误与条件决定错误率/新任务泛化分开，paid share非墙钟。研究高/启发高/可靠中；12-09固定commit及评分身份/batch/readorder/重复执行契约。 |
+| arxiv:2611.41045v1；[AdaptShift题录](https://arxiv.org/abs/2611.41045v1) | 11-30T12:32:27Z首提，12-01公告 | Yunfan Cui等，仅题录/history/摘要，频率切换延迟、能耗与SLO机制未深读，不引用性能。研究高/启发中/摘要可靠低，择优暂缓。 |
+| arxiv:2611.40460v1；[Two Layer Opinion Dynamics题录](https://arxiv.org/abs/2611.40460v1) | 11-30T05:15:59Z首提，12-01公告 | Xiaoqun Wu、Guanfu Zhong、Yutong Christina Wang、Ruiwu Niu，Inferring Private Network Structure from Public Opinions in Two Layer Opinion Dynamics；仅题录/history/摘要。positive anchoring/noiseless条件未读原论证，不传播恢复规模或精度。研究中/启发高/摘要可靠低，暂缓。 |
+| [Tinbergen1969讲演](https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/lecture/) | 1969-12-12旧资料 | Sol为C仅搜索metadata和开篇模型三步骤/末尾shocks片段，未完整讲义或模型。已有经济分支，择优改新免疫领域；排除仍计canonical，不构成新发现。 |
+| doi:10.2307/1879431；[Akerlof1970题录](https://academic.oup.com/qje/article/84/3/488/1896241) | 1970-08，QJE84(3):488–500 | Sol为C仅搜索metadata与镜像题首页摘录，未正文；已有经济分支择优排除，仍计canonical，无新结论。 |
+| [Burnet1960讲演](../../content/sources/medawar-burnet-tolerance-1960.md) | 1960-12-12旧资料 | C1一deep，官方PDF1–9=印刷689–697指定文本，重点692/694–697，无像素；后4页仅初全文输出可见不列深读。历史删除/抑制备选不可改为现代机制已证。研究中/启发高/可靠中；12-23原分组、剂量、时间与抗原持续条件。 |
+| [Medawar1960讲演](../../content/sources/medawar-burnet-tolerance-1960.md) | 1960-12-12讲演；实际官方HTML来自1964文集版本 | C1另一deep，开头三段、Some properties三段、Tolerance and runt disease全段、Theories末段；其余输出可见未作分析证据。PDF路径404，恢复官方HTML；1961再刊仅题录、不冒充全文。牛第三方对照不混小鼠概述，central failure不译现代中枢耐受。研究中/启发高/可靠中；未1953/1956原报告或逐只数据。 |
+
+输运生成器仅库内复评，未外查，不能声称没有公开增量。晶体补充目录与TDC入口缺口均未变成已完成精修/实现审计；旧GPU/恢复与其他原件任务仍按原排期保留。重要任务未完，整体partial；各日真实失败、角色、审核和同SHA构建由回执区分，不回写历史为成功。所有旧日期区段保持原文。
+
+## 2026-12-01
+
+本日11个canonical对象（A4/B4/C3），6次指定部分深读（A2/B2/C2），未超12/6。A为ADMM与Flide各一范围，C为Price1970与1972各一范围；跨角色重复复核、同研究论文/代码/发行和镜像不增加对象或深读计数。最终A1/B1/B2/C1四项；40/35/25为投入参考，未精确计时。PR33已合并，本日从origin/main c1c022a2a5426829f43e093c2efb9208a754ecbd建立research/batch-2026-12-01，旧批记录保留，本批四项待审；不自动改旧endorsement。详见[晨报](../digests/2026-12-01.md)与[实际回执](runs/2026-12-01.md)。
+
+B选择性窗口2026-11-24T07:30—12-01T07:30+08，补11-30后遗漏。07:39:09+08成功解析六类recent首屏所有可见标题：DC50/140、PF26/26、OC50/278、soc-ph41/41、LG50/1500、AI50/1657，最新11-30公告。初正则因单引号返回0，后修正并核数量；没有把解析零当无论文。仅4项进题录/摘要筛选，2项深读，未穷尽分页、replacement、会议期刊或工具发行。
+
+| canonical / 版本 | 发表或版本日期 | 实际范围、价值与决定 |
+| --- | --- | --- |
+| arxiv:2611.09169v1；[ADMM](../../content/sources/paper-admm-multiplier-step.md#lower-certificate-check) | 仍v1，2026-11-06T08:51:05Z首提；作者main b47d6b67a0a9ec4d4d9079d8e5f8ae6a73aff11b | A1。C.1完整折扣初始化/去折扣与C.2、固定归档README/symbols/verify指定范围一deep；positive.json仅数据，独立整数/有理Laurent—切比雪夫—Bernstein全频通过，未运行作者代码。core四段/完整解析/Lean未验。研究高/启发高/限定代数可靠高、整体中；12-08按明确证书/桥梁或新端点回访。 |
+| arxiv:2610.42148v1；[Flide](../../content/sources/paper-flide.md#same-round-prefix-merging) | 论文仍v1；v0.2.1发行2026-11-29T03:54:21Z，固定2e4688176fdd8e1de895ef75c7141b4c8ff21862 | A指定深读merge.py/engine.py/tests一范围，PR64贡献者报告另定位；不运行/GPU。新静态同轮完全前缀合并不等于跨轮恢复，仅读结构测试不作概率相等证明；仅来源增量，不凑第五发现。研究中/启发中/静态门槛可靠高、数值性能整体中；12-08仅固定输入同设备输出或session原件。 |
+| arxiv:2610.41508v1；HiState | 本日题录仍v1 | A仅题录/history及明确外链检索，没有取得可归属实现/恢复日志，不断言不存在。零深读/新发现；12-08仅固定模型/GPU/输入与恢复边界原件。 |
+| arxiv:2611.13412v1；Bursts | 本日题录仍v1 | A仅题录/history及明确外链检索，未取可归属32B冲击恢复原日志或实现。零深读/新发现；12-08仅明确作者工件触发。 |
+| arxiv:2611.37869v1；[Unimatch](../../content/sources/paper-unimatch.md) | 2026-11-27T18:24:53Z首提、11-30公告 | B1。HTML §§2–5.5/6/7.1–7.6/9、Table1指定机制/实验/限制；图仅文字和图注，未像素/源码/GPU。输出分区、共同整数项和forward保证，宽松anchor消融62.55%行归零。研究高/启发高/整体可靠中；12-08固定实现/overflow与同responses原日志。 |
+| arxiv:2611.37708v1；[ServeCast](../../content/sources/paper-servecast.md) | 2026-11-27T16:29:38Z首提、11-30公告 | B2。HTML §§2–4.6/Tables1–8、A.2–A.3/A.5指标与邻段；公开repo只入口/目录，未源码/原数据/运行。联合长度、闭环条件、同GPU迁移与平均误差分开；AI token步例主控独立精确核。研究高/启发高/整体可靠中；12-08固定revision与配对消融原件。 |
+| arxiv:2611.37952v1；[RiRoPE](https://arxiv.org/abs/2611.37952v1) | 2026-11-27T18:59:26Z首提、11-30公告 | B仅读题录/摘要，query选择key原序连续重编及训练线索未核实现/匹配训练。零deep，研究高/启发高/摘要可靠低，择优暂缓，不引用性能。 |
+| arxiv:2611.34954v1；[TRACE](https://arxiv.org/abs/2611.34954v1) | abs/history显示2026-07-30T09:08:59Z，但ID/recent在11月，日期矛盾未解决 | B仅题录/摘要schema相关性与conformal校准，未核风险定义/交换性/保证。零deep，不归窗口新首发、不传播实验；研究高/启发高/摘要可靠低，先澄清日期。 |
+| doi:10.1038/227520a0；[Price1970](../../content/sources/price-selection-covariance.md) | 1970-08-01旧资料 | C1一deep：p520定义/式1–4视觉、p521离散世代/多基因线性函数指定片段，未完整p521/未勘误。与1972合一来源页但两canonical对象计数。研究中/启发高/限定恒等式可靠高；真实谱系未验。 |
+| doi:10.1111/j.1469-1809.1957.tb01874.x；[Price1972](../../content/sources/price-selection-covariance.md) | 1972-04旧资料 | C1另一deep：pp485–487加权定义/A6–A15/群体例及共有索引，p488 A16–A19邻层次；p486视觉，未489–490。第二项后代权重已核；AI抵消例研究员/主控Fraction各核。研究中/启发高/限定代数可靠高；12-22公开谱系/终点/传递原件。 |
+| doi:10.1002/j.1538-7305.1932.tb02344.x；[Nyquist1932再版开篇](https://catalogimages.wiley.com/images/db/pdf/0780360214.excerpt.pdf) | 1932-01旧资料 | C由Sol仅题录及再版开篇检索片段初筛，未指定deep，择优Price新领域。未建立控制论新结论，仍计候选，不因排除漏计。 |
+
+计量、Callo普通请求、预测区间选种和现场故障只库内到期复评，未外查，不能称当前没有公开增量。未取得的执行原件及TDC明确请求仍开放，整体partial；今日三通道及后续审核/构建/发布分别记录，不以选择性索引冒充穷尽，也不把旧缺口抹成完成。C网页/镜像和内存工具的实际失败与成功记在当天回执，未写论文全文或中间原件。历史区段原文保持；当前批次往期仅本日，不丢上一批已合并记录。
+
 ## 2026-11-30
 
 10个canonical对象（A4/B5/C1），5次指定部分深读（A2为同一uGDS研究的两个代码范围、B2、C1），对应4个不同深读研究对象，未超12/6。最终B1/B2/C1/A1四项，40/35/25只为投入参考，未精确计时。未并批次只用于去重；历史晨报共30份，其中29份字节不变，11-27仅修三处公式定界符；加今日共31份，原40决定逐行保留，累计44项。内容见[晨报](../digests/2026-11-30.md)，阶段失败及实际审核/构建/发布见[回执](runs/2026-11-30.md)。
@@ -706,3 +795,114 @@ B 窗口为 2026-10-09T07:30:00+08:00—2026-10-16T07:30:00+08:00，核查至07:
 | doi:10.1038/nature08227；[Scheffer等PDF](https://pdodds.w3.uvm.edu/files/papers/others/2009/scheffer2009a.pdf) | P15；10-15 / 10-15 | 2009-09-03；53–55 Theory/Boxes1–3/Fig1–2图注、57–58 Outlook；56/补充/引用未深核；Box2为transcritical |
 
 历史日期表中的10-xx首/最近读取均为2026年；P15的Native和Obsidian错误已显式纠正，其他未读部分没有升级为已核。
+
+
+## 2026-12-07 固定结果消费、部署选择、嗅觉组合与取消回收
+
+正式活动 research/batch-2026-12-01，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，PR34待审。旧候选只用于去重与继续研究，不视为已接受。实际12canonical筛查对象（A6/B4/C2）、6指定部分deep（各2），不等于6篇全文或独立实验；40/35/25为投入参考，未精确采集。全部旧日期块保留。
+
+| canonical / 固定版本 | 实际阅读与身份 | 增量、选择或排除原因 |
+| --- | --- | --- |
+| arxiv:2610.30868 v2；uGDS 05bada9174eed5055cf886fac385ff191cf86f6a | 12-07回访；官方题录仍v2，首提10-22T07:45:58Z/v2 10-23T01:57:07Z。README News/示例环境及callback1–58指定深读范围一；未重新深读论文。 | A1沿作者入口追上游实际集成；未绑定性能二进制，不重荐旧速度图。 |
+| LMCache PR4420 / ac2f9cf3e19aa9282df61a5e0769227ae41cf225；当前局部980aeedae9aa8cd95c15b7ec981a19c3ace43ad8 | 合并2026-08-18T01:54:10Z；固定提交/结果/上层/测试指定范围与归档符号筛查深读二，精确见[来源](../../content/sources/paper-ugds.md#lmcache-result-consumption)。当前committer12-06T13:36:41Z，仅新backend与context局部，未新staging全链。 | A1：保活/完成与完成字节验收分离。原码可靠高、设备后果未验，整体中；研究高/启发中。未运行外部代码/GPU/故障，不以旧size0例当应用输入。 |
+| arxiv:2610.30552 v1；Repair | 12-07仅官方题录与精确题名/code限定查询；未深读。 | 未定位归属fold实现/CSV，未匹配部署；查询未取不证明不存在，零新发现。 |
+| arxiv:2610.40287 v1；AcceptedTokens | 12-07仅官方题录与限定工件查询，仍v1；未深读。 | 仍缺能量时间戳/prefill边界与原日志，不用第三方解读填补。 |
+| arxiv:2611.13802 v1；StepSplit | 12-07仅题录及限定code查询，仍v1；未深读。 | 未取得热缓存跨窗口原件，不重复归属公式当新实证。 |
+| PipeAxes / 既有来源 | 12-07仅精确名称/github查询所见摘要片段，未打开正文或独立核版本。 | 保守计入筛查；未归属实现或prefix-hit/完整会话JSON，搜索未取不作不存在判断。 |
+| arxiv:2612.04608 v1；Pathak | 首提12-02T20:38:31Z、12-04公告；12-07首次指定深读HTML §§III–IV/VI–VIII/X、TablesI–VII，未图像视觉/原receipt/逐task数据/分析脚本/GPU。 | B1入选：依赖删除与并列选择损失分开；H1失败/参照floor/离线重评分保留。研究高/启发高/可靠中，完整见[来源](../../content/sources/paper-serving-benchmark-choice.md)。 |
+| arxiv:2612.04803 v1；Liu/ Lu | 首提12-03T01:34:56Z、12-04公告；12-07指定读contract/probe/资源账本/limits、固定artifact20c55536fe1dd369d4935e6fd91f0e0e5a8ed163指定范围、SDK e654726234172564860a76b82d2b26909bbf4aa8 sandbox.py759–870、官方default600 CSV3行。 | B2入选：已接受未交ID的清理责任。未原events/完整ZIP重算或Docker；研究高/启发高/整体可靠中。完整见[来源](../../content/sources/paper-cancellation-reclamation.md)。 |
+| arxiv:2612.05921 v1；XPool；Donghua Jiang/Yuqing Yang/Yangjia Hu/Wei Liu/Kai Liu/Jianchen Zhu | 首提12-03T15:31:39Z、12-04公告；12-07仅[题录/摘要/history](https://arxiv.org/abs/2612.05921v1)。 | 择优暂缓，不援性能；研究高/启发高/仅摘要可靠低，不建永久解释。 |
+| arxiv:2612.05058 v1；Esteban Vargas-Bernal/Naoki Masuda | *Improving early warning in network dynamics by adding designed dynamical noise*，首提12-03T06:02:29Z、12-04公告；12-07仅[题录/摘要/history](https://arxiv.org/abs/2612.05058v1)。 | 暂缓；协方差/线性化/扰动安全和模拟未核，不以题名更新生态结论。研究中/启发高/仅摘要可靠低。 |
+| Linda B. Buck；Unraveling the Sense of Smell；2004-12-08 Nobel lecture | C初筛1，指定deep1：印269–277（PDF3–11），印274 Fig7/8实际视觉；[官方PDF](https://www.nobelprize.org/uploads/2018/06/buck-lecture.pdf)。2005期刊DOI10.1002/anie.200501120仅别名题录，未期刊正文。 | C1合并两讲演为一解释；同细胞响应/RT-PCR、14细胞谱与浓度招募，未原实验全文或知觉容量。 |
+| Richard Axel；Scents and Sensibility: A Molecular Logic of Olfactory Perception；2004-12-08 Nobel lecture | C初筛2，指定deep2：印236–242（PDF3–9），印239 Fig3视觉、238 Fig2正文/图注；[官方PDF](https://www.nobelprize.org/uploads/2018/06/axel-lecture.pdf)。 | C1嗅觉首次独立探索，受体身份汇聚/替换邻近靶球，不把受体写成独自定靶；研究中/启发高/限定历史机制可靠高。两原件不等原实验复现，见[阅读范围](../../content/sources/buck-axel-olfaction-lectures-2004.md)。 |
+
+B选择性窗口2026-11-30T07:30+08—12-07T07:30+08，并补上次12-04终点遗漏。实际约07:40:30+08读六recent首屏标题DC50/PF28/OC50/soc-ph43/LG50/AI50，最新12-04公告；非分页/replacement/会议期刊穷尽。四B候选均早于12-04监测终点首提，属于补遗漏，不冒称上次后新首发。C两讲演为旧资料新读，历史受体数量/组合估计不当当前普查或实际感知容量。
+
+当前PR34与近期11研究PR三类33端点无新增可信反馈；只有PR29两条原有fsyv追问、原文/时间未变，已跨日去重。继续研究不等接受，不从沉默改长期权重。工具失败、真实审核/同SHA构建及发布阶段由[12-07回执](runs/2026-12-07.md)记录，不预填成功。
+
+
+## 2026-12-08 有符号能量、回放合同、光合瞬态与精确聚合
+
+继续唯一research/batch-2026-12-01，basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，PR34待审。实际9canonical（A4/B4/C1）、6指定范围deep（各通道2），不是6篇全文；独立复核及同研究工件不重复计数。40/35/25投入参考未精确计时，旧日期块全文保留。
+
+| canonical / 固定版本 | 实际读取身份与范围 | 增量、选择或排除 |
+| --- | --- | --- |
+| arxiv:2611.09169 v1；ADMM；固定归档dbc85ba3e257a389e95106c2b3c50431ce1ef9d1 | 首提11-06T08:51:05Z，题录仍v1、main仍b47d6b67a0a9ec4d4d9079d8e5f8ae6a73aff11b。deep1原§3.2–3.3/Lemma3.2/式3.2–3.11/Table1、Appendix A式A.1–A.8；deep2固定core README14–32/verify.py12–170/JSON字段。 | A1：只把28,745B positive.json作数据，SHA2563434149f168696c94029fc83da7b3158513c3f013c134dba6e1ec490444dfaaa；独立Fraction重建16矩阵224枢轴>1e-7、流平衡/非负权/二维核。core仅[1.5,1.885]，非从0覆盖；作者代码仅读不执行，完整解析/Lean未形式化。研究高/启发高/限定代数可靠高，见[来源](../../content/sources/paper-admm-multiplier-step.md#core-certificate-check)。 |
+| arxiv:2610.41508 v1；HiState | 12-08题录仍v1，首提10-30T09:59:44Z；限定题名/作者/github工件查询，未新增deep。 | 未取归属模型/GPU/输入/恢复边界原日志，不称不存在；研究高/启发中/实际恢复证据不足。 |
+| arxiv:2611.13412 v1；Bursts | 12-08题录仍v1，首提11-10T00:46:51Z；限定归属工件查询，未deep。 | 未固定恢复原件，不重复命中曲线当恢复验证；研究高/启发高/本轮证据不足。 |
+| arxiv:2610.42148 v1；Flide v0.2.3 release | 论文仍v1；[release](https://github.com/OmniJev/Flide/releases/tag/v0.2.3)发布12-06T16:14:40Z，固定a38f48ecda2d8cfd567ce41f592daebc969611f1。仅读release/compare提交与文件名元数据，未新版kernel。 | 新实现版本元数据，不是新论文。release自述GDN末位舍入改变/更接近float32未独立验；不继承v0.2.1验证或称新恢复正确。研究高/启发高，元数据可核、数值主张仅作者自述。 |
+| arxiv:2612.07778 v1；Jia等；伴随68333c32786af374c0ab5d43bc4558df20f9fb86 | 首提12-04T16:41:29Z、12-07公告；指定deep读HTML §§1–6/Tables1–5及固定README/manifest/reproduce.py/check_table5.py四文件全文，未PDF/图视觉。 | B1：身份/串行等变/准入/分母/逐请求分层。独立Decimal仅核16印刷百分数；原strict build/12日志对/258矩阵/engine joins未提供，未执行作者code/引擎。研究高/启发高/限定理论高、测量中，见[来源](../../content/sources/paper-kv-trace-replay.md)。 |
+| arxiv:2612.07609 v1；Wogrin/Santosuosso | 首提12-04T15:01:57Z、12-07公告；指定deep读HTML §§I–V模型/KKT/Thm1双向证明/Cor1/案例设置与图注，未PDF视觉/原数据/代码。 | B2：特定LP内保最优值的双价存在性条件；AI四时段100/1/1例由主控精确有理原始/对偶证书核，非solver/作者复现。研究高/启发高/限定证明中高、测量中，见[来源](../../content/sources/paper-storage-exact-time-aggregation.md)。 |
+| arxiv:2612.07902 v1；CENT$；Hakbeom Jang等七人 | 首提12-04T18:09:30Z、12-07公告；仅abs/history。 | 择优暂缓，不援吞吐或staging结果验收结论；研究高/启发高/仅摘要低。 |
+| arxiv:2612.05058 v1；Vargas-Bernal/Masuda | 首提12-03T06:02:29Z、12-04公告；本轮仅题录/摘要/history，未新增deep。 | 仍未核协方差、线性化、扰动安全与原模拟，不以题名更新生态解释；研究中/启发高/仅摘要低。 |
+| calvin:carbon-photosynthesis:1961-12-11；Nobel官方讲演 | 旧资料新读，C唯一canonical；deep1印620–626、deep2印633–637，视觉核634Fig14/15及637Fig17，未全文/原实验。 | C1首次光合代谢。标记程度/活性池/通量分开，关灯与1%→0.003%CO2/6°C反向瞬态；六碳中间物未独立分离历史边界保留。研究中/启发高/历史解释高、原定量复核中，见[来源](../../content/sources/calvin-carbon-photosynthesis-1961.md)。 |
+
+B选择性窗口2026-12-01T07:30+08—12-08T07:30+08并补昨日遗漏；六recent首屏DC50/PF27/OC50/soc-ph41/LG50/AI50最新12-07公告，非分页/replacement/期刊会议穷尽。四B候选首提均早于昨日终点，不冒称昨日后新首发；A的Flide为新实现release、ADMM为旧文新验证，C为旧讲演新读。
+
+当前及近期11研究PR三类33端点无新增可信反馈，PR29两旧fsyv评论原文/updated不变并跨日去重。沉默不构成采纳或负反馈，不改长期主题权重。访问失败、原件缺口与实际独立审核/同SHA构建/发布只据[12-08回执](runs/2026-12-08.md)记录，不预填成功。
+
+
+## 2026-12-09 反射配对、逻辑计划与膜融合机器
+
+继续唯一 research/batch-2026-12-01 与 Draft PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd。实际 9 canonical（A2/B4/C3）、6 次指定范围 deep（各通道 2）；同一论文补充包、README 与重复核验不另计研究。C 两项只元数据筛选也计预算，未以入选数冒充投入。40/35/25 未精确计时；旧日期块完整保留。
+
+| canonical / 固定版本 | 实际身份、读取范围 | 增量、选择或排除 |
+| --- | --- | --- |
+| doi:10.1107/s2052519213010014；Parsons/Flack/Wagner 2013 | 旧研究新数据增读。deep1原§3.4/4.2–4.3/4.6/Tables2–3；deep2官方补充sup2元数据、sup3FCF、sup4输入输出/xtopas指定局部；非全文/作者程序执行。 | A1：284商、13圆整原子条件拟合，研究员/主控分别重建，x≈.008105、按.660缩放条件u≈.033943，接近作者.00861/.03400。平均通道.5不表示物理半反演；未重走异常筛除/联合协方差。研究高/启发高/限定算术可靠高、物理一般性中，见[来源](../../content/sources/parsons-flack-wagner-absolute-structure-2013.md#paired-data-followup)。 |
+| TDC旧题录 / v1 | 12-09 abs/history仍v1，首提2025-12-10T02:52:41Z；一次限定网页/代码查询，未deep。 | 未定位可归属作者实现，不证明不存在；终止/重置/terminal bootstrap执行审计未完成。旧明确追问继续，研究高/启发中/执行证据不足。 |
+| arxiv:2612.11575 v1；SamePath；Yifei Wang等八人 | 首提12-07T17:53:07Z=12-08 01:53+08，12-08公告，早于上次终点，属补公告/遗漏。指定deep读HTML§§3–7/式1–4/Tables3–5；图仅读文字图注。固定f1f9143cef87c12ddc9bfb18794df90e685c90d6 README全文与完整树，committer12-08T22:41:42Z=本日06:41+08。 | B1：数值计划、按位置选择与投机提交；bal8明确近似、不同tier不共享bits。13881为不同覆盖池含重复比较，非完整笛卡尔；当前仅说明/许可证/图片、代码待发，未源码/archive/GPU复现。研究高/启发高/整体可靠中，见[来源](../../content/sources/paper-samepath.md)。 |
+| arxiv:2612.11196 v1；SALT；Jie Dai/Meng Hao/Weizhe Zhang/Jiaxi Li/Hongwei Yang/Hui He/Desheng Wang | 首提12-07T14:34:07Z、12-08公告。deep读[HTML](https://arxiv.org/html/2612.11196v1)§§3–5/7、Thm3.1/Prop3.2/Alg1–2/Tables2–4与限制，未图视觉/原log/GPU。固定446328744ed569abe510812ddb2cdcb076b88d6d完整树仅README，全文读。 | 本日择优SamePath而暂缓，仍计deep；不是否定领域。新会话准入拒绝与已准入轮次分开，无cache/iid寿命/无retry主模型；近似预算非真实overflow硬界。原trace上goodput可比tuned window低16%/35%，不能单列优势。研究高/启发高/可靠中；实现与原trace缺口保留。 |
+| arxiv:2612.11707 v1；StayPut；Xun Zhou/Zhufan Gu/Hui Feng | 首提12-07T18:58:57Z、12-08公告，仅[题录/摘要/history](https://arxiv.org/abs/2612.11707v1)。 | 择优暂缓，CPU-GPUactivationoffload分析event模型不当GPU实测；未正文/代码/实验，不援性能。研究高/启发高/摘要证据低。 |
+| arxiv:2612.11692 v1；Retrobench；Amin Rezaei/Pouya Parsa | 首提12-07T18:54:45Z、12-08公告，仅[题录/摘要/history](https://arxiv.org/abs/2612.11692v1)。 | 择优暂缓，不以library速度替代workload/写保证，未正文或实验，不建永久解释。研究高/启发高/摘要证据低。 |
+| ostrom:polycentric-governance:2009-12-08；[官方讲演索引](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf) | Sol只读元数据/检索片段；与已有2010修订讲演同研究关系，不另深读。 | 已覆盖，C初筛排除，仍计canonical；不重复既有公共池解释，不声称本轮重读原讲演。 |
+| kahneman:bounded-rationality:2002-12-08；[官方讲演索引](https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf) | Sol只读元数据/检索片段，未正文deep。 | 让位此前未覆盖的细胞生物问题，不形成对心理学领域的负反馈或永久权重。 |
+| rothman:membrane-fusion:2013-12-07；Nobel官方讲演 | 旧资料新读，C实际深入一个来源两范围：印209–215/225–231；视觉214Fig12、230Fig24、231Fig25/26，非39页全文/原实验。 | C1首次细胞膜融合，运输互补、最小重构与NSF回收分层，275总体/9阳性分母分开；讲演未给lipid/content mixing或泄漏方法，不补写判据。研究中/启发高/可靠中，见[来源](../../content/sources/rothman-membrane-fusion-2013.md)。 |
+
+B选择性窗口2026-12-02T07:30+08—12-09T07:30+08并补上轮遗漏；实际读DC50/PF28/OC50/LG50四recent首屏标题，含跨列重复，最新12-08公告；非分页/replacement/会议期刊穷尽。四项首提均在上轮终点之前，是本轮补12-08公告和遗漏，不冒称上轮终点后新首提。SamePath仓库committer也早于本日07:30，启动后的实际读取与版本时间分别记录。
+
+反馈helper和11近期PR合并时间线无新增可信评论；PR29两条旧fsyv追问原文/updated不变，跨日去重。未选、缺实现、失败与真实审核/同SHA构建/发布由[12-09回执](runs/2026-12-09.md)据实记录；候选不当正式已接受知识，不从沉默推断偏好。
+
+
+## 2026-12-10
+
+本日实际10 canonical（A3/B5/C2）、6次指定范围deep（各通道2），不是6篇全文；同一研究的主文/SI或发布表不重复计canonical。40/35/25为投入参考，未精确计时。唯一research/batch-2026-12-01、PR34；basis仍c1c022a2a5426829f43e093c2efb9208a754ecbd，旧27候选未升级认可，本日新增A1/B1/C1。研究partial保留旧原件/真实执行缺口，发布容量及实际审核/构建另见[当日回执](runs/2026-12-10.md)。
+
+| canonical / 版本 | 发表或版本日期、实际读取范围 | 决定、增量与限制 |
+| --- | --- | --- |
+| arxiv:2611.22847v1；[压缩重排](../../content/sources/paper-similarity-aware-storage-reordering.md) | 11-17T14:28:30Z首提，本轮题录仍v1；仅题录/外链与精确题名工件检索，未新deep。 | 未定位归属冷映射/崩溃/混合更新原件，不证明不存在；不重复热映射IOPS凑发现。12-17明确原件触发。 |
+| doi:10.1126/science.1219805；Dai2012与同研究Dryad10.5061/dryad.p2481134 | 本日元数据仍version1、publication2012-06-01/lastmod2020-06-24；README_indicator25340、data_indicator25339、README25341实际均403，未读成员或S5。 | 未新增deep/数据复算，不将目录/旧主文当已取数据；旧阅读与失败保留，12-17可读原件再推进。 |
+| doi:10.1073/pnas.1418415112；[Dai2015](../../content/sources/ecological-resilience-foundations.md#dai-2015) | online2015-07-27、issue08-11。deep1为PMC Results/Fig1–5图注、Discussion/Methods；deep2为MIT合本SI印2–6/9/10–13/18，视觉核PDF12/16/25，非32页全文。 | A1双驱动方法/比较与联合模型分开；TableS3日映射由研究员/主控独立限定数值核，20点绝对余量降/恢复升、比例余量反升。原数据、随机模拟未复现；方法/计算可靠高、作者测量中高，研究高/启发高。失败入口及最终内容API见来源，12-17匹配原件/扰动口径。 |
+| arxiv:2612.12143v1；[TraceAssist](../../content/sources/paper-traceassist.md) | 首提12-07T22:08:07Z、12-09公告；deep1实读HTML3.1–3.7/4.2–4.5/5.1–5.6/6.1–6.3及Tables2–8，图仅文字图注。另读固定e8f7cd9c6c0f3e68ec4f11d7aa69efb59f5832ac README/DATASET_CARD/items/results/content_audit及代码库README。 | B1按258item真值/3612结果复算分类0冲突，首run误报24/356对113/356，完整解释另23/60对12/60。开发集、阈值选取和工具/提示差异保留，成稿只prompt约束；未原trace/模型/工业复现。研究高/启发高/整体可靠中，12-17留出与一致性原件。 |
+| arxiv:2612.13607v1；TraCT；Yoon/Kang/Min/Kim/Noh/Kim | 首提12-08T18:01:46Z、12-09公告；deep2实读[HTML](https://arxiv.org/html/2612.13607v1)3–5.5的锁/非一致CXL、CICL、相对offset、DMA完成后valid和负载/对照；图仅文字图注。 | 有机制增量但本日择优TraceAssist暂缓；锁不自动保证非一致内存可见性，匹配容量不表示路由等效。未代码/原log/GPU；2物理模拟逻辑2–16非16台实测。研究高/启发高/测量可靠中；12-17明确实现或正文复评。 |
+| arxiv:2612.12481v1；Kerur/Malkhi/Wieder，Fast Paxos meets Erasure-Codes and Elastic Quorums | 首提12-08T05:05:05Z、12-09公告；仅[abs/history](https://arxiv.org/abs/2612.12481v1)。 | 择优暂缓，未核证明/机制/原件，不引用性能。研究高/启发高/摘要可靠低。 |
+| arxiv:2612.12467v1；McLaughlin/Holton/Choi，Very Low-Precision Preconditioners for Least Squares on GPUs | 首提12-08T04:46:50Z、12-09公告；仅[abs/history](https://arxiv.org/abs/2612.12467v1)。 | 择优暂缓，未核证明/算法/原件，不引用性能。研究高/启发高/摘要可靠低。 |
+| arxiv:2612.12894v1；Pinki/Dubey/Reddy/Paul/Naik，Optimizing Compression of OS Images | 首提12-08T10:35:35Z、12-09公告；仅[abs/history](https://arxiv.org/abs/2612.12894v1)。 | 择优暂缓，未核算法/性能/工件，不由标题替代冷映射验证。研究高/启发中/摘要可靠低。 |
+| milgrom:auction-research:2020-12-07；[Nobel讲演](../../content/sources/milgrom-auction-design-2020.md) | 旧讲演新读；deep1印367末–368，deep2印369–371，视觉369–370；另359曝光段定位，非全文。 | C1首次拍卖计算分支：阈值行动、超时可行历史前提与采购成本分开，不引用未读原算法的量化优势。研究中/启发高/限定机制可靠高；12-31原定理/求解器/超时工件。 |
+| duflo:field-experiments-and-policy:2019；Duflo讲演 | Sol仅[官方视频题录/描述](https://www.youtube.com/watch?v=KFRnY-5K5OU)（2019-12-08、Field experiments and the practice of policy）及[MIT题录](https://economics.mit.edu/people/faculty/esther-duflo/lectures)检索片段；未播放视频、打开PDF或正文deep。 | 因果/自然实验已有覆盖，让位未覆盖的拍卖计算；仍计C canonical，不推断长期兴趣或否定领域。 |
+
+B选择性窗口2026-12-03 09:32至12-10 09:32上海，并补上轮12-09 07:30后遗漏。实际recent首屏DC50/PF29/OC50/LG50标题，含重复，最新12-09公告；非分页/replacement/会议期刊穷尽。五B首提均早于上轮终点，今天补公告/遗漏，不冒称终点后新首提。主文、版本元数据、固定发布表与未读原轨迹分别记录。
+
+反馈helper及11近期PR三类端点无新增可信评论，旧PR29两fsyv追问原文/updated不变，不重复执行；沉默不表示负反馈或采纳。旧digest、来源/轮换历史和27旧review行完整保留。未选和库内复评不等于外部无成果，实际发布与研究状态分开。
+
+## 2026-12-11
+
+本日12 canonical（A4/B5/C2/主控SmoothScore1）、6次指定范围deep（各通道2），不是6篇全文。A同一研究的派生评分与冻结绑定为两范围，C两范围均为Green2010同一论文；同研究工件和跨角色复核不重复计数。最终A1/B1/C1/B2四项，沿唯一research/batch-2026-12-01/PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd未变。40/35/25未精确分通道计时，旧30项未获自动认可。旧TDC作者实现、设备和原实验缺口仍开放，研究partial；本日实际阶段由[回执](runs/2026-12-11.md)分开记录。
+
+B选择性窗口2026-12-04T07:30—12-11T07:30+08，补上轮遗漏。recent DC50/PF33/OC50/LG50首屏标题（含cross-list重复），最新12-10公告；非分页/replacement/会议期刊穷尽。下列五B对象都首提于12-08/09，早于上轮监测终点，本次补遗漏，不称上轮后首发。
+
+| canonical / 版本 | 发表或版本日期 | 实际读取范围、决定与限制 |
+| --- | --- | --- |
+| arxiv:2611.34462v2；[AF3旧工件新取](../../content/sources/paper-alphafold3-reproducibility.md#paired-scores-and-freeze-binding) | 仍v2；R1/R2 v1发布11-25/updated11-26；作者主分支另至12-08 e30be3aae59a91ce403de07533990058d6c146d3，计算固定旧工件 | A1两deep：R2派生sample/排名代码与清单，R1 freeze/run绑定。14960行中4500主线重分组，每平台对300预测；11/300→2/139、10/300→3/138，9/7旧翻转在多候选排除组。研究员/主控独立复算，model哈希与900run连接均零冲突。未原mmCIF、RMSD/PoseBusters重算、bootstrap或AF3执行。研究高/启发高，限定计数可核、整体可靠中。12-18原坐标、集合级目标/留出target推进。 |
+| doi:10.1073/pnas.2532180123；[交通](../../content/sources/paper-climate-transport-collapse.md) | 作者HEAD仍8104d02cd15560dd1eccdd572018ca5c6d28757d | A复核完整树1493项的指定路径，未取原参数/ERA5/图日志，未拟合/执行。零deep/新发现；12-18仅明确原件触发，不将代码目录当运行。 |
+| arxiv:2611.24549v1；[CLOCK](../../content/sources/paper-clock-ttl-approximations.md) | 本日题录仍v1 | A仅题录与限定题名工件检索，未定位PH/trace新原件，不证明不存在。零deep/新发现；12-18明确工件或实质版本再推进。 |
+| arxiv:2611.34584v1；[PARK](../../content/sources/paper-park.md) | 本日题录仍v1 | A仅题录与限定工件检索，未定位作者路由实现/同trace新原件，不以现有baseline充当实现。零deep/新发现；12-18明确原件或实质版本触发。 |
+| arxiv:2612.15270v1；[SCW/Holt](../../content/sources/paper-self-checking-workloads.md) | 12-09T16:37:49Z首提，12-10公告 | B1一deep：HTML1–3.3/4.1/4.2及5局部、固定aef24f7树README与指定Lean文件。原子/分写例来自作者；kvraft待证设计与RaftWitness已连接顶层声明并存，未完成全部对象映射/编译，不由单文件推出全库无证。研究/启发高、整体可靠中；12-18精确目标/假设/可编译链。 |
+| arxiv:2612.15197v1；[UnifiedKV](../../content/sources/paper-unifiedkv.md) | 12-09T15:54:29Z首提，12-10公告 | B2一deep：HTML2.2–4.4.2/5/6.1–6.5、式1–3/Fig4–16文字图注。逐层40%只释7.6%跨层块；GLM149K热12→40%、miss6→1.2%、最大并发23.6→13.6；栈/闭环/SLO范围保留，未代码/log/GPU。研究/启发高、可靠中，12-18同栈原件。 |
+| arxiv:2612.14076v1；[固定检索质量ANN](https://arxiv.org/abs/2612.14076v1) | 12-08T23:10:27Z首提 | Sladojevic、Arsenović，Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries。B仅题录/摘要/history，未正文/代码/性能核验；择优暂缓，研究/启发中，摘要可靠低；12-18正文预算或明确原件。 |
+| arxiv:2612.15340v1；[BDRS](https://arxiv.org/abs/2612.15340v1) | 12-09T17:26:58Z首提 | Harrison Lemley，When does BDRS converge? Counterexamples and convergence theorems for matrix scaling and optimal transport。B仅题录/摘要/history，未证明/反例重算，不引精确保证；择优暂缓，研究/启发高、摘要可靠低，12-18原证明对象或正文预算。 |
+| arxiv:2612.15161v1；[统一内存专家tier](https://arxiv.org/abs/2612.15161v1) | 12-09T15:33:25Z首提 | Nishiuchi、Ohta，Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation。B仅题录/摘要/history，未正文/配置/代码/GPU，不引题名容量作独验；择优暂缓，研究高/启发中、摘要可靠低，12-18可归属工件或正文预算。 |
+| [Pääbo2022官方slides](https://www.nobelprize.org/uploads/2022/11/paabo-lecture-slides.pdf) | 2022旧讲演 | Sol只官方题录/搜索初筛，选择此前未覆盖的古DNA；Astra实际取slides/lecture失败（urllib403），未正文/视觉，零deep。仍计canonical，不能把搜索页片段当已读讲演。 |
+| doi:10.1126/science.1188021；[Green等2010](../../content/sources/green-neandertal-genome-2010.md) | Science2010-05-07旧论文 | C1两deep：Harvard PDF印710–712、718–722的指定测量/D/祖源/替代历史段及图表注。13页795095B；无可见截图，不记视觉。718正文Sanger合并值引S51（未读）与719Table4个体/38校正分开，D非祖源比例、古祖先结构仍可解释偏斜。未SOM/reads/全部扫描或现代综述。研究中/启发高、可靠中；2027-01-01明确SOM/古样本/片段长，早取可提前。 |
+| arxiv:2610.35793v1及[原标注入口](https://github.com/tiasa2/SmoothScore/tree/c77a61e75577ca095187cad9f0ac8dd1cf72c103) | HEAD仍10-26 c77a61e75577ca095187cad9f0ac8dd1cf72c103 | 主控仅HEAD/树复核，仍只有README；没有73条原标注/评分程序，零deep/新发现。不由单入口推全网不存在；12-18只原件或明确修订触发。 |
+
+各条未选项不是拒绝领域，未获用户明确采纳不升级endorsement。原mmCIF、全部形式证明链、原GPU日志与旧明确追问的实现缺口均未由新项替代；历史阅读/失败原文保留。

@@ -48,6 +48,8 @@ $$
 
 **机制前置：**[精确与近似 KV 复用](kv-cache-mechanism.md#approximate-reuse)解释为什么拼接分块状态可能改变答案；服务评价必须覆盖该变化。论文结果仅在其任务、负载、硬件与基线实现内成立，本文没有复现实验。
 
+[近似 KV 与生成工作量](approximate-kv-and-generated-work.md)进一步检验完整请求时长：同栈的某些推理配置虽然缩短 TTFT，却因生成更多 token 而更晚完成，另一些场景仍获益。该实测桥梁要求把质量、输出工作量和完成时间共同记录，不是所有近似复用的统一排名。
+
 ## Boundaries
 
 比较两种策略前，应固定请求构成、模型、并发与成功请求口径，并明确是否包含迁移、排队、冷启动和重试。百分位数还需说明采样窗口；不同目标之间的取舍应保留，不能只选择最好看的指标。
@@ -113,6 +115,8 @@ WRF一小时模拟将hourly restart由serialnetCDF改为PnetCDF，写步加速2.
 
 **AI增量：**沿“观测能否识别所称模式→建议是否保持所需语义→等价工作下总时间与资源成本是否改善”逐段核证；每段失败都可能使后一段不成立。这与原有局部/端到端SLO分层相接，但没有用分类F1预测真实服务收益。论文prompt在这些场景开发、手动实施、小样本/单文件系统且代码及测量尚待发布，专家劳动成本也未计量，因此本页不授予自动实施建议或跨环境推广的保证。
 
+2026-12-10新增的[轨迹证据与故障判决](trace-evidence-and-diagnostic-verdicts.md)细化这一证据链：真实等待还需对照量级和问句门槛，症状首行判对也不等于完整解释正确。TraceAssist在开发基准上的误报减少不替代本页的建议语义与等价工作端到端收益验证。
+
 ## Links
 
 相似但不同：[生态恢复与预警](ecological-resilience-and-early-warning.md)也要求区分评价对象和外部驱动；其恢复率、吸引域与噪声关系仅提供结构类比，不能证明服务时限或存储故障概率。本文也不能用 SLO 改善推断生态韧性。
@@ -171,6 +175,20 @@ $$
 
 真实执行将重试计入耗时，并以成功或失败的终止事件计算批结束。即使更早完成全批，仍须用单次调用计时、成功率或质量对照回答各自的问题。[会话验收](session-cache-pressure-and-metastability.md#client-gate-and-session-completion)用的是完成完整会话的指标，无法由这里的批终止时间直接替代。
 
+## Cancellation-and-reclamation
+
+**2026-12-07 AI 候选增量。** 上节把固定任务集的终止与成功分开，资源收尾还需再区分本地等待结束与远端工作消失。[Liu 与 Lu 的 v1 预印本及固定工件](../sources/paper-cancellation-reclamation.md)在容器创建的特定窗口检查这件事：后端已创建目标，响应中的身份却尚未交给客户端，此时取消等待能否同时完成清理？
+
+固定 SDK 先将目标 ID 设为空，等待创建响应后才赋值。异常处理只有在 ID 已知时才调用删除。研究者用代理扣住后端已完成的响应，再取消客户端任务；本地得到 `CancelledError`，不意味着后端已撤销创建。清理需要能追踪已接受工作的责任方，不能仅由本地 transport 关闭推断。
+
+主试验在固定 Docker Desktop、SDK/server revision、镜像及资源限额下，对正常销毁、已知 ID 后取消、ID 未交付前取消三路径，各用 60 秒寿命和 manual lifetime 重复三次，共 18 次。前两路径共 12 次都发出 SDK 删除，首次返回后检查目标已消失；未交 ID 的六次没有 SDK 删除，全部保留超过取消后 30 秒。这是预定注入时序的机制检查，不是线上取消发生率估计。
+
+寿命策略决定之后如何回收。60 秒寿命从后端创建时起算，三目标在取消返回后约 58.42–58.89 秒消失。manual 目标观测到期限仍在，之后另行管理删除；这段右删失不能写成永久泄漏。另三次默认 600 秒寿命检查，以后端创建计时的向外圆整消失区间上端最大为 600.55 秒。它是三个样本的观测上端，不是任意运行的硬保证。
+
+保留区间也影响资源账本。把目标配置的 1 CPU、256 MiB 限额乘以 600.55 秒，可记为 600.55 CPU-s 和向上圆整的 150.14 GiB-s 容量时长；它没有测得 CPU 实耗、实际 RSS 或能量。未消失的资源与右删失尾部仍属于评价边界，不能在客户端取消时直接停止记账。
+
+这为环境收尾增加四个可区分事件：本地等待终止、拿到远端身份、发出删除、精确目标消失。稳定创建身份、保留创建意图与后端查找是作者提出的设计方向，尚未在本轮形成修复对照。与[异步 I/O 的结果验收](kv-cache-optimization.md#application-result-validation)只有结构联系：局部确认不自动承担下一层义务；容器案例并不证明 LMCache 的取消或资源释放行为。原 events 未复算、Docker 未独立执行，跨后端和任意取消窗口仍开放。
+
 ## Configuration-and-queueing
 
 **2026-11-06 新增 AI 候选解释。** 引擎之间很大的首 token 时延差距，可能部分来自不同默认配置，而很小的吞吐差距又会在持续负载下变成很长的等待。[Anwar 与 Keshvadi 的 v1 预印本](../sources/paper-serving-configuration-and-cache.md)在历史版本中把分块 prefill 配置单独改动，展示这两层机制；它不是当前版本的引擎排名。
@@ -226,3 +244,9 @@ prefill 为输入建立状态，decode 则持续为已有请求生成后续 toke
 **2026-11-30 AI 候选解释。** [PipeAxes 的同批对照](prefill-layer-slicing-and-transport-granularity.md#sequential-ablation-and-request-targets)说明输出 token/s、同时通过全部 SLO 的请求数与完整会话时长可以有不同排名。双4090、Qwen3-8B的188请求中，native输出495.6 token/s且14项达标，PipeAxes输出472.3 token/s且135项达标。它们对应同一原工作负载，不是跨引擎普遍排名；每秒goodput的计量起止未在指定原文交代，本库不重建其分母。
 
 随后[同SWE轨迹的人为轮间隔对照](prefill-layer-slicing-and-transport-granularity.md#session-duration-and-quality)显示WAN完整会话p95仍可能由Fixed512更短，而其TPOT和全部SLO更差。评价前须明确用户等待的是整会话结束，还是生成阶段的交互目标，并另行核查有损激活表示的质量；这些量不能互相代替。
+
+## Shared-speculative-step
+
+[投机步骤的公共延迟与逐请求预算](speculation-externality-and-request-budgets.md)接在最终产出token/能量解释之后：共同验证成本与各请求接受数不同，吞吐增加仍可能让一部分请求变慢。先核cap相对于哪个AR-step，再分开条件界与完整请求SLO；没有把延迟账本当能量归属。
+
+[CPU KV物理页与准入](cpu-kv-commit-return-and-admission.md)补充排队和流式输出的取舍：更早开始可在CPU饱和时伴随更慢的每token输出，内存峰值改善需和完整请求收益分别测量。

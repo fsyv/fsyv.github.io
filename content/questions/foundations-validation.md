@@ -88,3 +88,7 @@ B 通道增加两项测量约束：[物理放置与访问历史](../notes/kv-cac
 ## Review-2026-11-19
 
 [固定两键注意力验算](../notes/numerical-conditioning-and-stability.md#fixed-attention-and-input-rounding)已按原意图、binary64 已存状态和高精度参考分层完成 AI 说明性执行；相同范数扰动的方向不同也已比较。它推进固定算子这一最小步骤，不是训练模型、KV 量化或 GPU 结果。实际模型/query/mask/位置与状态格式、误差传到 logits 的路径及后续离散选择仍需另测，本问题保持 open。11-25 仅在能固定公开模型切片、实际格式与高精度参考时继续。
+
+## Review-2026-12-11
+
+[AF3 配对原件复核](../notes/numerical-conditioning-and-stability.md#paired-artifact-and-conditional-success)首次取得原 R2 派生评分、R1 冻结与运行记录，重算300配对并区分完整分母与两侧单候选子集。它补足原记录身份与后处理统计，未从原 mmCIF 重算质量、运行 PoseBusters/模型或建立留出目标上的集合成功规则，因此本问题保持 open。12-18 沿这些明确对象继续，不以表相合代替模型或设备复验。
