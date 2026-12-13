@@ -819,3 +819,23 @@ C最近三次为植物光合代谢、细胞膜融合及首次拍卖计算，不�
 C最近三次为细胞膜融合、拍卖计算和首次古DNA，不连续重复，近四次含新领域，机会保留。12-14存储/跨层/修复/能量/地球/形态、12-15ADMM/恢复/计量、12-16TDC/晶体/TLOE/输运/PIC/BranchCert/SamePath/SALT、12-17压缩冷映射/生态/净回收/共享/TraceAssist等既定回访继续；12-22进化/23免疫/24昼夜/25电化学/28嗅觉/29光合/30细胞膜/31拍卖原件排期保留。11近期研究PR三类33端点只有PR29两旧fsyv评论，原文/updated未变；不从沉默改变认可或长期权重。
 
 发布预览发现12-10唯一q/λ/r公式移入往期details后裸露分隔符，按主控已验证格式仅改该块为独立单行公式；公式含义、历史正文与原运行状态保持。此为已知GitHub渲染问题的最小修复，非重新研究旧发现。
+
+## 2026-12-14 有限终局、任务深度、光泵循环与扩容净服务
+
+复用唯一research/batch-2026-12-01、OPEN Draft PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd经prepare核验未变。旧34决定逐行保留，新增A1/B2/C1/B1后38项待审；未并候选不当正式知识。8canonical（A2/B5/C1）/6指定范围deep，各通道2，不是6篇全文；40/35/25未精确计时。TDC作者实现、设备/原实验旧缺口仍在，研究partial；实际整合/审核/构建/交付见[回执](runs/2026-12-14.md)。
+
+| 问题 / 入口 | 本日推进、障碍或遗漏原因 | 下一次（上海） |
+| --- | --- | --- |
+| [首次重复与完整状态](../../content/notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities) | A1新算三节点完整80暂态，分条件采纳4/5、第二轮份额20/27与最终.7772495563，均时4.3822504663；两独立精确实现相同。未一般规模/拓扑、作者代码或真实网络。 | 2026-12-21，有明确更大有限对象/原实现再推进，不重复三节点结果。 |
+| [TDC作者实现](../../content/questions/greedy-value-improvement.md) | 题录仍v1，限定code/github入口未定位可归属作者实现，不证明不存在；终止/重置/terminal bootstrap审计未执行，零新deep/发现。 | 2026-12-21，可归属对象提前则提前；保留用户原追问。 |
+| [存储迁移](../../content/questions/storage-migration-evaluation.md)、[来源](../../content/questions/storage-source-evidence.md)、[跨层](../../content/questions/web3-evaluation-evidence.md) | 主控到期仅库内复评；仍缺Rocksteady固定运行、原多源/冷热计费澄清、完整同语义跨层场景。B1是权重扩容，不替代持久副本/完整Web3证据，本轮未新增外查或故障运行。 | 2026-12-21，明确可归属运行/原文/完整场景。 |
+| [GPU直存验收](../../content/notes/kv-cache-optimization.md#application-result-validation)、[剪枝修复](../../content/notes/depth-pruning-and-repair.md) | 今日A优先有限可计算对象，主控仅库内复评。设备deferred-error/完成字节/同请求输出、归属修复实现与完整部署成本仍缺；未新增外查/实机。 | 2026-12-21，仅固定版本设备日志或修复工件。 |
+| [投机能量](../../content/notes/storage-latency-and-slo.md#accepted-tokens-and-energy)、[能量归属](../../content/notes/storage-latency-and-slo.md#request-energy-attribution) | 到期库内复评，未新外查或计量运行。prefill起止、热缓存固定背景与原计量日志仍缺；不把容量时长或B1请求达标当能量。 | 2026-12-21，固定同请求原计量/脚本。 |
+| [工具收尾](../../content/notes/storage-latency-and-slo.md#batch-completion-and-environment)、[取消回收](../../content/notes/storage-latency-and-slo.md#cancellation-and-reclamation)、[预填传输](../../content/notes/prefill-layer-slicing-and-transport-granularity.md)、[基准选择](../../content/notes/benchmark-fidelity-and-deployment-choice.md) | 主控仅到期库内复评，未新外查；同样本轨迹、原events/修复对照、完整会话计时和冻结receipt仍缺，不称外部无成果。 | 2026-12-21，仅对应原件/明确版本/匹配运行。 |
+| [地球物理](../../content/maps/geophysics-and-inverse-evidence.md)、[形态发生](../../content/maps/morphogenesis-and-spatial-dynamics.md)、[电生理](../../content/maps/electrophysiology-and-dynamic-models.md) | 主控实际只库内读地图和缺口，未外查。独立磁年代/跨脊剖面、非线性稳定与实际物质、同速率Fig12原件仍缺。新C不替代这些任务。 | 2026-12-21，仅上述独立原件或固定复算对象推进。 |
+| [任务级顺序评估](../../content/notes/adaptive-validation-and-holdout-reuse.md#task-clusters-and-predictable-depth) | B2新增方差单位、每深度条件均值与合法赌注，效率近似另计；HumanEval冻结回放/假设计费、六比较筛选/事后参考保留。未code/新生成。 | 2026-12-21，原code/真实成本/任务漂移与生成依赖。 |
+| [扩容与联合服务](../../content/notes/storage-latency-and-slo.md#scale-out-bandwidth-and-joint-success) | B1新增权重未来容量、净达标与撤回窗口；限速小卡测试中Llama比最强+.52pp且TPOT损失，非全请求保证。未code/log/GPU。 | 2026-12-21，原实现/逐请求得失/更宽带大模型。 |
+| PicoVMs / NOAH / EdgeEnergyBench | 前两仅题录摘要择优暂缓，回放/隔离、算法/证明未核；后者日期与ID月份不协调，未决不称新发表，均不引性能。 | 2026-12-21，正文预算/正式题录或明确工件。 |
+| [原子冷却与涨落](../../content/maps/statistical-physics.md#laser-cooling-branch) | C首次进入原子激光冷却，旧讲演两范围/关键图核；光移转换与光泵耗散分开，多普勒模型限与Sisyphus反冲界分开。未原测温/完整量子理论，不把降温当钟准确。 | 2027-01-04，原铯测温/偏振磁场对照，原件早得则提前。 |
+
+C最近三次为拍卖计算、古DNA和首次原子激光冷却，不连续重复，近四次含此前未覆盖领域，独立机会保留。12-15ADMM/恢复/计量、12-16晶体/TLOE/输运/PIC/BranchCert/SamePath/SALT、12-17压缩冷映射/生态/净回收/共享/TraceAssist、12-18AF3/交通/CLOCK/PARK/SCW/UnifiedKV及其它既定原件继续；TDC本日已额外复评后排12-21，不删除旧追问。12-22进化/23免疫/24昼夜/25电化学/28嗅觉/29光合/30细胞膜/31拍卖/2027-01-01古DNA保留。无新增真实反馈，不由沉默改变认可或长期权重。

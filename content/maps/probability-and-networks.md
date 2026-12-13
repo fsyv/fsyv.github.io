@@ -61,6 +61,8 @@ endorsement: ai-candidate
 
 [滚动预测的区间验证](../notes/epidemic-forecast-interval-validation.md)接续评分与独立验证：先对同样起报周和预测跨度比较区间评分、实际覆盖与历史基线，再看全系列选种能用到何时的信息。这里的预测结果会跨起报窗重叠。
 
+[任务级聚类与可预测深度](../notes/adaptive-validation-and-holdout-reuse.md#task-clusters-and-predictable-depth)接在固定族与顺序判决之后：先分任务间和同题重复噪声，再核看到当前任务之前的深度/赌注选择，最后比较成本效率。这里检验目标总体的条件均值，BranchCert 则固定有限表和无放回读序，不能互换保证对象。
+
 ## Sources-and-open
 
 [概率资料阅读范围](../sources/foundations-probability.md)区分讲义定义和仅读的实证摘要；[网络资料](../sources/foundations-networks.md)区分理论生成模型与统计检验。真实流量的时间局部性及现实拓扑是否符合模型，保留在[边界检验问题](../questions/foundations-validation.md)，不以空标题代替已有解释。
@@ -75,4 +77,4 @@ endorsement: ai-candidate
 
 ## Repetition-memory-and-consensus
 
-[首次重复、群体意见与隐藏记忆](../notes/repetition-memory-and-plurality-consensus.md)在拓扑生成之后另开动态分支。先理解每轮一个观察、重复就采纳并清空的规则，再看两轮平方放大的条件比例，最后用同票数不同记忆的四节点反例检查状态闭合。作者的初始多数收敛界只对同步完全图等条件；这不是任意网络或账本的安全保证。
+[首次重复、群体意见与隐藏记忆](../notes/repetition-memory-and-plurality-consensus.md)在拓扑生成之后另开动态分支。先理解每轮一个观察、重复就采纳并清空的规则，再看两轮平方放大的条件比例，最后用同票数不同记忆的四节点反例检查状态闭合。再读[三节点有限终局](../notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities)，按条件采纳、第二轮群体份额、最终胜率的顺序核算，并用完整意见—记忆状态求吸收。作者的初始多数收敛界只对同步完全图等条件；有限例也不是任意网络或账本的安全保证。

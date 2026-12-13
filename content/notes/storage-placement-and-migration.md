@@ -123,3 +123,8 @@ Rocksteady §4.1–4.2提供迁移字节率与请求服务反向变化的直接�
 ## Shared-ancestry-and-contention
 
 [沙箱祖先共享](lineage-sharing-and-sandbox-placement.md)提供另一类放置对象：共享依赖按身份去重，但子分支工具会争用槽位与存储。按祖先—目的地只传一次与持久数据复制有结构相似，应用适配器的工具边界恢复却不包含本页副本版本和故障协议，不能互相替代。
+
+
+## Scale-out-service-connection
+
+[扩容带宽与联合服务目标](storage-latency-and-slo.md#scale-out-bandwidth-and-joint-success)把本页“计过渡期服务”的要求推进到共享链路上的模型副本准备：权重流量改变未来容量，有限候选计划用新达标减失去达标作预测目标。它提供服务计量和调度的特例，不继承持久副本版本、一致性或故障恢复的保证。

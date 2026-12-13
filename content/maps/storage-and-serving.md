@@ -153,3 +153,8 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 [SCW 执行覆盖与安全](../notes/scw-execution-coverage-and-safety.md)接在在线重配置与结果验收之后：先列实际持久化步骤和可能的中间崩溃状态，再问工作负载的全称定理覆盖什么。执行域、可信语义、安全和活性分别判断，不能用一个组件定理替整个服务保证。
 
 [跨阶段池化与逐层回收](../notes/kv-cache-optimization.md#cross-phase-pooling-and-layer-reclaim)接在分页与 CPU 物理提交之后：当前少读不等于历史少存，迁出字节不等于回收整块；逐层分配解除绑定后，再比较热缓存占用、远程访问与并发。它不替代持久副本的故障语义。
+
+
+## Scale-out-and-service
+
+[扩容带宽与净联合达标](../notes/storage-latency-and-slo.md#scale-out-bandwidth-and-joint-success)接在逐请求联合成功和迁移期服务评价之后：权重传输会挤占当前通信，也会提前新容量可用；先预测同一批请求的得失，再核带宽撤回和实际逐请求结果。总达标提高允许少数请求变慢，不构成逐请求硬保证；权重/KV 扩容也不替代持久副本的恢复语义。

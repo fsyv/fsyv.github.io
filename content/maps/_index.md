@@ -28,7 +28,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [遗传与实验识别](molecular-genetics-and-experimental-inference.md) | 密度分布与独立培养对照怎样区分分子复制、谱系历史及尚未识别的机制？ |
 | [实验心理学与机制识别](experimental-psychology-and-inference.md) | 任务、计分与练习对照怎样限制心理机制解释？ |
 | [流体力学与相似性](fluid-mechanics-and-dynamic-similarity.md) | 无量纲参数怎样组织实验，扰动和观察判据怎样限制转变阈值？ |
-| [统计物理](statistical-physics.md) | 非平衡功怎样给出自由能，有限样本为何仍会漏掉关键事件？ |
+| [统计物理](statistical-physics.md) | 非平衡功怎样给出自由能，原子冷却中的阻尼与涨落又怎样形成温度边界？ |
 | [放射化学与持续转变](radiochemistry-and-transformation.md) | 恒定活性如何由生成与衰减平衡产生，分离和时间响应能识别什么？ |
 | [历史流行病学与自然实验](epidemiology-and-natural-experiments.md) | 供水变化、暴露分类、比较分母和观察期怎样限定历史效应？ |
 | [形态发生与空间动力学](morphogenesis-and-spatial-dynamics.md) | 局部稳定的反应为何能出现空间差异，数学机制怎样推进到生物证据？ |

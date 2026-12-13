@@ -906,3 +906,22 @@ B选择性窗口2026-12-04T07:30—12-11T07:30+08，补上轮遗漏。recent DC5
 | arxiv:2610.35793v1及[原标注入口](https://github.com/tiasa2/SmoothScore/tree/c77a61e75577ca095187cad9f0ac8dd1cf72c103) | HEAD仍10-26 c77a61e75577ca095187cad9f0ac8dd1cf72c103 | 主控仅HEAD/树复核，仍只有README；没有73条原标注/评分程序，零deep/新发现。不由单入口推全网不存在；12-18只原件或明确修订触发。 |
 
 各条未选项不是拒绝领域，未获用户明确采纳不升级endorsement。原mmCIF、全部形式证明链、原GPU日志与旧明确追问的实现缺口均未由新项替代；历史阅读/失败原文保留。
+
+## 2026-12-14
+
+本日8 canonical（A2/B5/C1）、6次指定范围deep（各通道2），非6篇全文。同研究的多个入口、讲演/正式版别名和跨角色原证复核不重复计。最终A1/B2/C1/B1四项，沿唯一research/batch-2026-12-01/PR34，basis c1c022a2a5426829f43e093c2efb9208a754ecbd核验未变；旧34项未获自动认可。40/35/25为投入参考，未精确分通道计时。TDC作者实现及旧设备/原实验缺口仍开放，研究partial；实际阶段见[回执](runs/2026-12-14.md)。
+
+B选择性窗口2026-12-07T07:30—12-14T07:30+08，补12-11后遗漏。实际recent cs.DC前50/182、cs.PF全31、cs.LG前50/1547、math.OC前50/297标题，含cross-list重复；再选5个canonical核abs/history。非分页/replacement/会议期刊穷尽，不把检索标题数当阅读篇数。
+
+| canonical / 版本 | 日期与实际读取范围 | 决定、增量与限制 |
+| --- | --- | --- |
+| arxiv:2611.34534v1；[DéjàVu](../../content/sources/paper-dejavu-plurality.md#finite-followup) | 2026-11-25T15:17:53Z首提，仍v1；A两deep：§3规则；§2.1–2.2及§4.2 Definition8/Lemma9条件记忆律。旧源新增问题，不称新版本。 | A1首算三节点AAB空记忆完整终局。80暂态/100可达，胜率.7772495563、均时4.3822504663，研究员/主控独立有理结果一致；两次直接模拟均保留。未完整大n证明/作者代码/一般图。研究中、启发高，限定计算可靠高；12-21仅明确更大有限对象或原实现推进。 |
+| arxiv:2512.09961v1；[TDC](../../content/sources/published-tdc-cache-2025.md) | 首提2025-12-10T02:52:41Z，仍v1；A只abs/history及限定题名code/GitHub查询，零deep。 | 未定位可归属作者实现，不证明不存在。旧终止/重置/terminal bootstrap审计未执行，零新发现；12-21或明确实现提前触发，状态不升级。 |
+| arxiv:2612.16457v1；[Unison](../../content/sources/paper-unison.md) | 12-10T09:53:55Z首提、12-11公告；B一deep，§§2.2–3.4/4–6、式1–5/Alg1/Tables1–3及相关文字图注。 | B1新增未来容量/净联合服务与可撤回窗口。6台8GiB、200Gbps NIC但源限5/10Gbps、PD/TP2和参考SLO条件保留；Llama相对最强只+.52pp且TPOT下降。未视觉/代码/log/GPU。研究/启发高、可靠中；12-21固定实现/原log/更宽带大模型。 |
+| arxiv:2612.17256v1；[任务级顺序评估](../../content/sources/paper-anytime-cost-aware-evaluation.md) | 12-10T18:32:30Z首提、12-11公告；B一deep，§§3–5/AppA.1–A.3/C.1–C.3/Tables1/3/5。 | B2新增聚类方差、可预测深度/合法赌注与效率分层。Table1的shortfall=参考−本法，负数才是本法拒绝更多；标准误跨六比较。冻结HumanEval回放/有放回/假设计费与事后参考保留，匿名code指针未打开。研究/启发高，证明推理可靠中高、实证外推中；12-21原code/真成本/漂移与生成依赖。 |
+| arxiv:2612.16603v1；[PicoVMs](https://arxiv.org/abs/2612.16603v1) | Shawn Wanxiang Zhong、Junxuan Liao、Xiangpeng Hao、Andrea C. Arpaci-Dusseau、Remzi H. Arpaci-Dusseau；PicoVMs: Agent Environments as Deterministic State Machines。首提12-10T11:57:41Z、12-11公告；仅abs/history。 | 确定性回放线索择优暂缓，未核隔离/覆盖/工件，不引性能。研究/启发高、摘要可靠低；12-21正文预算或明确工件。 |
+| arxiv:2612.17227v1；[NOAH](https://arxiv.org/abs/2612.17227v1) | Lek-Heng Lim、Xinran Liu、Tianyun Tang；The numerical optimizer's ADAM。首提12-10T18:08:51Z、12-11公告；仅abs/history。 | 未核精确等价、近似或收敛定理，择优暂缓，不据摘要引保证。研究/启发高、摘要可靠低；12-21原证明/正文预算。 |
+| arxiv:2612.13725v1；[EdgeEnergyBench](https://arxiv.org/abs/2612.13725v1) | Huan Yang、Yudong Zhao、Kangqi Wei、Yu Mao、Deyu Zhang。recent12-10，但abs/history和HTML页头明示2026-08-08T08:39:53Z，与编号月份不协调；仅题录/摘要/页头，零deep。 | 日期未决，不当窗口内新发表，不引方法性能。研究高/启发中，当前可靠低；12-21核正式题录/归属修订。 |
+| doi:10.1103/revmodphys.70.707；[Cohen-Tannoudji](../../content/sources/cohen-tannoudji-laser-cooling-1998.md) | 1997-12-08讲演、正式1998-07-01；C两deep为I.A–C印708–710与II.A–B印710–712，另首页/III.A开头温度约定。Nobel入口403转APS成功，同文按1canonical。 | C1首次原子激光冷却：阻尼/反冲、光泵耗散、模型下限与方案界。实际视觉核711Fig2/3仅定性，未原测温/量子理论/现代方案。研究中/启发高/可靠中；2027-01-04原1990测温/偏振磁场对照，可得提前。 |
+
+主控33端点/11近期PR零错误，仅PR29旧两条fsyv追问，原文和updated未变，无新增反馈。原账本前缀、旧日报和34旧提议保留；未选不是拒绝领域，沉默不升级endorsement。原始工件/中间计算仅会话或本地非公开状态，公开仓库仅保完整解释和可追溯范围。

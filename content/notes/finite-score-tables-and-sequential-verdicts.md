@@ -73,3 +73,8 @@ $$
 [概率与网络地图](../maps/probability-and-networks.md)将本页接在评价与选择之后，先固定被保证的总体，再理解随机性来源。[数值一致与归约](certified-summation-and-layout-invariance.md)给出执行契约的互补问题：分数不随批组成改变是本页的输入条件，不由缓存命中或 temperature 0 自动成立。
 
 研究价值高，提供对固定评分表的成本与有效判决分离；启发价值高，表明历史信息可以改善效率而不担当保证本身。可靠性中：主文定义、定理条件和原测量可定位，完整证明、固定实现与原日志未独立核验。后续优先固定 program/task 评分身份、batch/read-order 与重复执行契约，再谈实际墙钟和计费收益。
+
+
+## Task-population-boundary
+
+[任务聚类与可预测深度](adaptive-validation-and-holdout-reuse.md#task-clusters-and-predictable-depth)讨论独立抽取任务、同题重复和目标总体的条件均值检验。本页则冻结有限评分表、按均匀无放回顺序读取。两者都审查停止规则，但不能把一种抽样契约的证书移给另一种对象。

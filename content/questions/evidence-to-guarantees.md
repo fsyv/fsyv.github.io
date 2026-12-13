@@ -35,3 +35,6 @@ status: open
 2026-11-06，AI 候选进展：[rPoA 具体评分与时序](../notes/reputation-and-consensus.md#score-and-data-timing)补上随机数据哈希零值评分、DAC 先登记再分配评审及验证的论文描述。复算确定性评分、确认数据来源与检验模型泛化需要不同证据；原实验不是已经审过的保密留出测试。真实合约的数据/评分版本、门槛、拒绝重试旧票及申诉仍缺实现证据，总问题保持 open。2026-11-13 仅在明确代码或规格对象上继续，不以一般统计反例替代系统审查。
 
 2026-12-11 AI 候选进展：[SCW 的执行覆盖案例](../notes/scw-execution-coverage-and-safety.md)补充全称定理与现实步骤之间的缺口，原子化持久化模型可能漏掉分写之间的状态。它没有核完本问题 rPoA/TDC 的具体合约、评分与消息时序；整体保持 open，12-18 只沿明确实现/规格或可编译证明对象继续。
+
+
+2026-12-14 AI 候选进展：[任务聚类与顺序停止](../notes/adaptive-validation-and-holdout-reuse.md#task-clusters-and-predictable-depth)补上同题多次生成、可预测深度及条件均值要求。它仍未核实际 TDC/rPoA 评分数据与合约；统计方法不会替代本问题的部署证据，状态保持 open。
