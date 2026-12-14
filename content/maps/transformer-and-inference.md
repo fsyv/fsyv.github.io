@@ -108,3 +108,10 @@ endorsement: ai-candidate
 [投机公共步骤](../notes/speculation-externality-and-request-budgets.md)和[CPU KV物理生命周期](../notes/cpu-kv-commit-return-and-admission.md)提供服务层的两项补充：分别固定共同计算的成本承担与未来驻留的准入。两者都可能改变批组成，须另检每请求时延与输出一致性。
 
 [基准保真与部署选择](../notes/benchmark-fidelity-and-deployment-choice.md)接在服务目标和配置之后：保留调用依赖，再分开基准分数、并列候选与真实任务选择损失。模型或调度改变引起的输出分岔仍需另验。直存分支另以[固定应用的结果验收](../notes/kv-cache-optimization.md#application-result-validation)补上参数存活与完成字节校验的区别，不由事件完成宣布数据有效。
+
+
+## Precision-and-recovery-sets
+
+在[静态四位内核](../notes/kv-cache-optimization.md#four-bit-kernels-and-request-cost)之后，读[运行时降位与验证后提交](../notes/kv-cache-optimization.md#dynamic-precision-and-output-commit)：先问位平面是否真正归还整块，再问临时token何时成为对外输出，最后核联合请求SLO与质量。指定INT8路径的逐位参照不替代BF16或跨厂商保证。
+
+在[混合检查点](../notes/kv-cache-optimization.md#hybrid-checkpoints)之后，读[恢复集合的条件价值](../notes/kv-cache-optimization.md#conditional-value-of-recovery-sets)：先确定哪些对象共同构成有效恢复点，再按当前保留集合和所在层级计算边际费用；最长前缀、单块热度和最便宜恢复路径不必相同。

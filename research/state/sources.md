@@ -925,3 +925,24 @@ B选择性窗口2026-12-07T07:30—12-14T07:30+08，补12-11后遗漏。实际re
 | doi:10.1103/revmodphys.70.707；[Cohen-Tannoudji](../../content/sources/cohen-tannoudji-laser-cooling-1998.md) | 1997-12-08讲演、正式1998-07-01；C两deep为I.A–C印708–710与II.A–B印710–712，另首页/III.A开头温度约定。Nobel入口403转APS成功，同文按1canonical。 | C1首次原子激光冷却：阻尼/反冲、光泵耗散、模型下限与方案界。实际视觉核711Fig2/3仅定性，未原测温/量子理论/现代方案。研究中/启发高/可靠中；2027-01-04原1990测温/偏振磁场对照，可得提前。 |
 
 主控33端点/11近期PR零错误，仅PR29旧两条fsyv追问，原文和updated未变，无新增反馈。原账本前缀、旧日报和34旧提议保留；未选不是拒绝领域，沉默不升级endorsement。原始工件/中间计算仅会话或本地非公开状态，公开仓库仅保完整解释和可追溯范围。
+
+
+## 2026-12-15 原子步、动态位宽、空间模块与恢复集合
+
+本日11canonical：A2、B5、C2（含一个未取到的Nobel候选）与主控元数据复评2；6次指定范围deep，A/B/C各2，不是6篇全文。新结果仍为待审候选；正式知识和未合并研究分开。B选择性窗口2026-12-08T07:30至12-15T07:30+08，实际官方recent cs.DC前50/198、cs.PF全34、cs.LG前50/1554、math.OC前50/299标题，含cross-list；标题扫描不是canonical阅读，未穷尽分页/替换/会议期刊。web首读缓存落后，后由同一官方端点的最新页面补核，不冒称此前已覆盖。
+
+| canonical / 版本 | 日期与实际读取范围 | 决定、增量与限制 |
+| --- | --- | --- |
+| arxiv:2611.09169v1；[Liu等ADMM](../../content/sources/paper-admm-multiplier-step.md#small-step-followup) | 首提2026-11-06T08:51:05Z，仍v1。A一deep复读§3.1–3.3，重点Lemma3.1/小步长引用；另复读C.1初始化去折扣段，未独立形式化完整证明。 | A1增量是实际补先行条件映射，不重复core证书/不造新端点。研究高/启发高；限定映射可靠高、完整解析中。12-22仅逐项C.1/可编译目标或端点实质新证据。 |
+| doi:10.1007/s10589-016-9864-7；[Chen/Sun/Toh](../../content/sources/chen-sun-toh-admm-convergence-2017.md) | 2016-08-01在线、期刊2017年，近期发现旧资料。A一deep为作者期刊PDF§3 Example3.1印333–336、§4 Prop4.1/Theorem4.1(d)与证明印337–341；题录另核。DOI工具失败转作者PDF成功，未视觉/全文。 | A1核单位约束算子/首prox后重启，原子步未取得反例归作者，AI核分段/KKT。不将像prox存在倒推原轨道。PDF591833B/SHA256见来源；未求解器/Lean。 |
+| arxiv:2612.18060v1；[Downshift](../../content/sources/paper-downshift.md) | 首提12-11T07:00:55Z、12-14公告。B一deep指定§§2.3–2.4/3.1–3.5/4.1–4.4/5.1Table2/5.2–5.3/6/AppA Tables3–5/B Tables6–7；非全文、无视觉/代码/log/GPU。 | B2新增整块归还、内部投机与验证后外发。单GPU小模型/人为KV压力、INT8参照、池外1GiB、DV独立负载及质量负例均保留。研究/启发高、可靠中；12-22原实现/固定batch-invariant契约与全到达输出logs。 |
+| arxiv:2612.17776v1；[Premix](../../content/sources/paper-premix.md) | 首提12-10T23:24:48Z、12-14公告。B一deep为§§2.1–3.3/4.1–4.4/Alg1–2/5/6.1–6.4/AppB模型与Prop5/6/Thm3；AppA/C未完整核、非全文/无视觉/代码/log/GPU。 | B1新增恢复集合的条件价值/分层费用。AppB单位cost/size、无共享、浅回退与资源增强范围保留，9/8非离线费用1.125倍；B200仅prefill测量非完整交付。研究/启发高、可靠中；12-22原library/trace或明确小对象独验。 |
+| arxiv:2612.17590v1；[BRACE](https://arxiv.org/abs/2612.17590v1) | 首提12-10T19:35:50Z、12-14公告，仅abs/history，零deep。 | 质量预算与修复线索择优暂缓，正文/工件未读，不引性能或质量保证。12-22正文预算或明确工件。 |
+| arxiv:2612.18125v1；[MTP acceptance transfer](https://arxiv.org/abs/2612.18125v1) | You Liu，首提12-11T08:09:11Z、12-14公告，仅abs/history，零deep。 | 配对运行与迁移条件未核，择优暂缓，不引收益。12-22正文预算或明确工件。 |
+| arxiv:2612.16243v1；[KVCC](https://arxiv.org/abs/2612.16243v1) | 首提12-10T07:06:27Z、12-11公告，仅abs/history，零deep。 | DSL/runtime与正文未读，择优暂缓，不引性能。12-22正文预算或明确工件。 |
+| nobel:edvard-moser-2014-lecture；[官方讲演候选](https://www.nobelprize.org/uploads/2018/06/edvard-moser-lecture.pdf) | 2014讲演，Sol初筛后C取件失败，未读讲演正文，零deep。 | 失败计入canonical，不以搜索片段补阅读。C改读下一行可取综述；本候选不成为支持性来源页。 |
+| doi:10.1101/cshperspect.a021808；[Moser等综述](../../content/sources/moser-place-grid-memory-2015.md) | 2015-02旧综述。C两deep为§UPSTREAM OF PLACE CELLS: GRID CELLS AND OTHER CELL TYPES（#s4）和§REMAPPING AND MEMORY（#s5），含Fig2/3图注，题录/定义另读。独立图页CAPTCHA，未视觉或原实验。 | C1首次空间导航编码：周期歧义/发育必要性/模块关系。相位到位置群切换仍假说，AI一万离散组合不是容量实测。研究中/启发高/可靠中；2027-01-05独立模块操控与位置细胞同录原实验，原件早得提前。 |
+| arxiv:2611.13412v1；[Bursts](../../content/sources/paper-bursts-outlast-themselves.md) | 首提2026-11-10T00:46:51Z，主控仅题录/history复评，仍v1，零deep。 | 未取得新增归属恢复运行，未执行设备/原logs，不称实现不存在。12-22仅明确固定恢复原件。 |
+| flide:v0.2.3；[官方release](https://github.com/OmniJev/Flide/releases/tag/v0.2.3) | 2026-12-06T16:14:40Z，固定a38f48ecda2d8cfd567ce41f592daebc969611f1。主控仅release元数据/说明，零deep。 | 发布说明称Gated DeltaNet舍入延后、末位答案改变；未读新版kernel/验证/GPU，旧v0.2.1输出验证不继承到新版。仅来源状态增量，不凑新发现；12-22固定新版原件。 |
+
+主控11近期PR三类33端点零错误；仅PR29两条旧fsyv原文及updated未变，见今日feedback，不重复导入或推断采纳。其他到期问题本日只库内复评，缺口与下次原件入口记coverage，不计外部canonical/deep。选择性覆盖不冒称穷尽；TDC明确实现、真实设备和原实验旧缺口仍开放。旧账本完整前缀保留。

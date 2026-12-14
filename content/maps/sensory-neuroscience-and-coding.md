@@ -11,7 +11,7 @@ endorsement: ai-candidate
 
 ## Overview
 
-感觉系统怎样用有限种细胞和连接保留外部刺激的差别？本路径从嗅觉自身的问题开始，把受体响应、分子身份、轴突投射与感知读出分别处理。当前仅覆盖 Buck 与 Axel 2004 两讲演的指定历史证据及 AI 教学例，不是神经编码综述；组织和判断均为候选。
+感觉系统怎样用有限种细胞和连接保留外部刺激的差别？本路径从嗅觉自身的问题开始，把受体响应、分子身份、轴突投射与感知读出分别处理。当前嗅觉分支覆盖Buck与Axel2004两讲演的指定历史证据；空间分支新增Moser等2015综述的周期输入、发育与模块重映射。两支均限指定范围与AI教学例，不是神经编码全景综述；组织和判断均为候选。
 
 ## Questions-and-branches
 
@@ -27,6 +27,12 @@ endorsement: ai-candidate
 2. 再看多对多组合和浓度招募，区分身份模式与活动总量，不由组合数量推感知容量。
 3. 读[投射与指导](../notes/olfactory-combinations-and-projection.md#projection-and-guidance)，先观察汇聚，再用受体替换判断分子身份参与了什么。
 4. 最后读[来源范围](../sources/buck-axel-olfaction-lectures-2004.md)和解释边界，明确原实验、现代条件与行为证据仍待补。
+
+## Spatial-coding-route
+
+空间分支另从“周期响应为何不唯一标出位置”进入，不把嗅觉作为其前提。先读[周期与位置](../notes/grid-modules-and-spatial-remapping.md#periodicity-and-position)，理解位置场和网格周期的区别；再读[发育与必要性](../notes/grid-modules-and-spatial-remapping.md#development-and-necessity)，用出现先后限制唯一输入说；最后看[模块与重映射](../notes/grid-modules-and-spatial-remapping.md#modules-and-remapping)，分开同模块协调观察、模块间对齐假说与独立组合计数。需要周期、空间平移和多路输入的基本概念，不要求先接受特定网络读出模型。
+
+嗅觉受体组合与网格模块组合只共享“联合模式可能保留单路歧义”的结构类比；分子身份、空间相位和行为任务不同，没有建立共同机制或数学等价。开放问题是独立操控模块关系是否会引起可预测的位置细胞切换，2027-01-05以该类原实验为回访入口，原件提前可得则提前推进；原嗅觉回访继续。
 
 ## Connections
 

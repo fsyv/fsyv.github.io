@@ -839,3 +839,23 @@ C最近三次为细胞膜融合、拍卖计算和首次古DNA，不连续重复�
 | [原子冷却与涨落](../../content/maps/statistical-physics.md#laser-cooling-branch) | C首次进入原子激光冷却，旧讲演两范围/关键图核；光移转换与光泵耗散分开，多普勒模型限与Sisyphus反冲界分开。未原测温/完整量子理论，不把降温当钟准确。 | 2027-01-04，原铯测温/偏振磁场对照，原件早得则提前。 |
 
 C最近三次为拍卖计算、古DNA和首次原子激光冷却，不连续重复，近四次含此前未覆盖领域，独立机会保留。12-15ADMM/恢复/计量、12-16晶体/TLOE/输运/PIC/BranchCert/SamePath/SALT、12-17压缩冷映射/生态/净回收/共享/TraceAssist、12-18AF3/交通/CLOCK/PARK/SCW/UnifiedKV及其它既定原件继续；TDC本日已额外复评后排12-21，不删除旧追问。12-22进化/23免疫/24昼夜/25电化学/28嗅觉/29光合/30细胞膜/31拍卖/2027-01-01古DNA保留。无新增真实反馈，不由沉默改变认可或长期权重。
+
+
+## 2026-12-15 可执行原子步、动态精度、空间模块与条件价值
+
+唯一research/batch-2026-12-01、OPEN Draft PR34沿用，prepare核basis c1c022a2a5426829f43e093c2efb9208a754ecbd未变，没有merge或修改主目录/main。旧38决定逐行保留，新增A1/B2/C1/B1后42待审；候选不当正式知识。11canonical（A2/B5/C2/主控2）与6指定范围deep（各通道2），不是6全文，40/35/25未精确计时。旧TDC实现、设备和原实验缺口仍开放，研究partial；审核/生产/交付另见[当日回执](runs/2026-12-15.md)。
+
+| 问题 / 入口 | 本日推进、障碍或遗漏原因 | 下一次（上海） |
+| --- | --- | --- |
+| [ADMM原子步与先行定理](../../content/notes/two-block-admm-multiplier-step.md#attainment-and-small-step-bridge) | A1首次核Chen/Sun/Toh期刊Theorem4.1(d)及原反例，单位算子/首步restart接上小于1.5。KKT存在不保证子步取得，core区间不扩大；C.1完整逐项解析/Lean和精确端点未完成。 | 2026-12-22，仅完整独立解析桥梁、可编译形式化目标或端点实质新证据。 |
+| [恢复积压](../../content/notes/session-cache-pressure-and-metastability.md#cache-recovery-and-session-backlog)、[验证门槛](../../content/notes/kv-cache-mechanism.md#verification-gates) | 主控外核Bursts题录仍v1与Flide0.2.3 release；后者声明舍入/末位变化，未核新版kernel/验证/原logs/GPU，不继承v0.2.1结果。未取得固定模型/输入/恢复边界新增原件。 | 2026-12-22，仅固定恢复原logs或新版同请求概率/内核原件。 |
+| [Callo](../../content/notes/kv-cache-optimization.md#invalidated-kv-and-verification)、[选种区间](../../content/notes/epidemic-forecast-interval-validation.md)、[现场故障](../../content/notes/storage-replica-reliability.md#annual-counts-and-repair-risk) | 到期仅库内复评，A预算优先可取ADMM先行证据，未新外查。普通流量门槛/trace、按起报重选重算、退役及短时修复原件仍缺，不称外部无成果。 | 2026-12-22，仅相应可归属运行、可评分样本或短时故障时序。 |
+| [计量稳定度](../../content/maps/metrology-and-frequency-stability.md) | 主控库内地图/Allan解释与缺口复评，无匹配公开序列、参考钟贡献、采样间隙与CI对象，未新增外查、仪器或区间复算。 | 2026-12-22，公开序列/参考贡献/采样及估计法齐备再推进。 |
+| [数值一致](../../content/notes/certified-summation-and-layout-invariance.md#output-partitions-and-forward-guarantees)、[联合长度](../../content/notes/joint-request-lengths-and-serving-prediction.md) | 主控仅库内到期复评，无新原kernel/配对trace外查；B2指定INT8参照不替代跨厂商或联合长度原测量。 | 2026-12-22，仅明确实现/同responses或固定revision配对trace。 |
+| [KV回放](../../content/notes/kv-trace-identity-and-replay-schedule.md)、[储能聚合](../../content/notes/storage-time-aggregation-and-dual-values.md) | 到期仅库内复评，仍缺strict build/原12对logs/258矩阵/引擎joins，以及储能原时序/解/对偶或扩展模型。本轮无外查/重算，不重复旧算术。 | 2026-12-22，仅明确原件、最小事件集合或可核扩展模型。 |
+| [动态位宽与外发](../../content/notes/kv-cache-optimization.md#dynamic-precision-and-output-commit) | B2新读位平面回收/延迟验证/固定INT8参照及负载口径，保DV独立运行、池外1GiB和质量负例。未作者代码/原logs/GPU，未扩大逐位一致范围。 | 2026-12-22，固定实现、batch-invariant契约和所有到达输出logs。 |
+| [恢复集合的条件价值](../../content/notes/kv-cache-optimization.md#conditional-value-of-recovery-sets) | B1新读依赖闭包/分层定价，完整恢复点互补与替代。单层资源增强竞争界非多rank保证，prefill吞吐非完整交付；未library/trace/设备。 | 2026-12-22，原library/trace或明确小对象独验。 |
+| BRACE / MTP acceptance transfer / KVCC | B仅abs/history择优暂缓，未质量预算/配对运行/DSL-runtime正文，不引性能或保证，不否定领域。 | 2026-12-22，正文预算或明确工件。 |
+| [空间导航编码](../../content/maps/sensory-neuroscience-and-coding.md#spatial-coding-route) | C首次进入空间分支，2015综述两正式节/图注，成熟网格非唯一前提；重映射因果仍假说。NobelPDF未取、图页CAPTCHA，未原实验/视觉或路径积分/地标/巩固。 | 2027-01-05，独立模块相对操控与位置细胞同录原实验，原件早得提前。 |
+
+C最近三次为古DNA、原子激光冷却和首次空间导航编码，没有连续主题重复，近四次含此前未覆盖分支；复用感觉编码地图不把新问题当旧嗅觉重复，也不强行认定共同机制。12-16晶体/TLOE/输运/PIC/BranchCert/SamePath/SALT、12-17压缩冷映射/生态/净回收/共享/TraceAssist、12-18 AF3/交通/CLOCK/PARK/SCW/UnifiedKV及其他既定原件安排继续；TDC昨已额外复评后12-21，不抹除旧明确追问。12-22进化/23免疫/24昼夜/25电化学/28嗅觉/29光合/30细胞膜/31拍卖、2027-01-01古DNA/01-04冷却保留。无新真实反馈，不从沉默改认可状态或长期主题权重。

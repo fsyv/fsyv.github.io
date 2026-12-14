@@ -51,7 +51,7 @@ endorsement: ai-candidate
 
 [输出分区与forward保证](../notes/certified-summation-and-layout-invariance.md#output-partitions-and-forward-guarantees)补充归约布局路线：能消除的部分求和先消除，必须合并的部分固定项与尺度，再把逐位一致和接近参照分别验收。
 
-[有限记忆core证书](../notes/two-block-admm-multiplier-step.md#independent-core-certificate)接在近端点全频证书之后：下降与状态下界必须分别成立，八端点的精确LDL复算仅覆盖core四段[1.5,1.885]，完整解析桥梁与较小步长先行定理另核。
+[有限记忆core证书](../notes/two-block-admm-multiplier-step.md#independent-core-certificate)接在近端点全频证书之后：下降与状态下界必须分别成立，八端点的精确LDL复算仅覆盖core四段[1.5,1.885]，其后读[原子步可解性与小步长桥梁](../notes/two-block-admm-multiplier-step.md#attainment-and-small-step-bridge)：12-15已核先行定理在像空间单位算子下的适用条件，原变量子步取得最小值仍须单独保证。完整近端点解析桥梁继续开放。
 
 [同一数值计划与跨厂商前向](../notes/certified-summation-and-layout-invariance.md#logical-plan-and-cross-vendor-forward)接在布局保证之后：先固定每个 tier 的算术对象，再把绝对位置的随机选择、投机提交和执行检查接起来。逐位相同可与明确近似并存，不能把同 checkpoint 等同原生 BF16 bits。
 

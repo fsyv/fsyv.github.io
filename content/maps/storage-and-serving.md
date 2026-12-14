@@ -158,3 +158,10 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 ## Scale-out-and-service
 
 [扩容带宽与净联合达标](../notes/storage-latency-and-slo.md#scale-out-bandwidth-and-joint-success)接在逐请求联合成功和迁移期服务评价之后：权重传输会挤占当前通信，也会提前新容量可用；先预测同一批请求的得失，再核带宽撤回和实际逐请求结果。总达标提高允许少数请求变慢，不构成逐请求硬保证；权重/KV 扩容也不替代持久副本的恢复语义。
+
+
+## Precision-and-dependent-caching
+
+[动态位宽与对外提交](../notes/kv-cache-optimization.md#dynamic-precision-and-output-commit)接在物理容量回收与逐请求服务目标之后：整块归还、默认近似和验证后外发分别验收。延迟验证另占host与HBM资源，完整方案的达标提高不能全部归于降位。
+
+[混合恢复集合的条件价值](../notes/kv-cache-optimization.md#conditional-value-of-recovery-sets)接在前缀共享与分层加载之后：必要对象互补、完整恢复点可替代，淘汰费用随其余驻留和所在层级变化。AppendixB的资源增强竞争比与多rank系统实测属于不同证据范围，prefill吞吐不替代完整decode交付。
