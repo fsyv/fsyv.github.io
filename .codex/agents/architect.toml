@@ -1,5 +1,5 @@
 name = "architect"
-model = "gpt-6.1-sol"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "xhigh"
 description = "知识架构师：整合研究为完整解释，维护语义链接与主题地图，记录重要认知变化。"
 sandbox_mode = "workspace-write"
