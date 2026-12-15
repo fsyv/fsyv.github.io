@@ -75,6 +75,8 @@ endorsement: ai-candidate
 
 **能量与服务目标分支：**理解完整生成链后，读[最终产出token与板卡能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)，先计入被拒draft的验证成本，再在同批量/同模型下比较能耗和平均时延。静态批次均值不替代逐请求尾部、质量或线上到达负载。
 
+再从[单步与累计成本](../notes/kv-cache-mechanism.md#cost)读到[缓存历史的增量能量](../notes/kv-cache-mechanism.md#cached-context-energy)。比较固定回复长度下的从头预填、零历史命中和长历史命中，区分历史增量占比和整次调用降幅。
+
 [请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)在确定硬件与总能量范围之后，解释什么时候可按使用者等分共享步骤或前缀块。连续批子集可能发生不同的执行步骤，归属证据需检查实际调度重放。
 
 [Transformer/视频/采样资料](../sources/foundations-transformer.md)、[KV 系统资料](../sources/foundations-kv-systems.md)和[Switch 资料](../sources/foundations-moe.md)均列出实际读取范围。没有来源或实验条件的性能倍数不构成比较依据。

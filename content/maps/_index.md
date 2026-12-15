@@ -27,7 +27,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [信息、激励与集体选择](information-and-incentives.md) | 私人报告如何限制交易，个人一致偏好又为何不保证集体一致？ |
 | [遗传与实验识别](molecular-genetics-and-experimental-inference.md) | 密度分布与独立培养对照怎样区分分子复制、谱系历史及尚未识别的机制？ |
 | [实验心理学与机制识别](experimental-psychology-and-inference.md) | 任务、计分与练习对照怎样限制心理机制解释？ |
-| [流体力学与相似性](fluid-mechanics-and-dynamic-similarity.md) | 无量纲参数怎样组织实验，扰动和观察判据怎样限制转变阈值？ |
+| [流体力学与相似性](fluid-mechanics-and-dynamic-similarity.md) | 无量纲参数、扰动和观测判据怎样限制管流转变阈值？风驱海盆为何在西岸出现急流，比较输运怎样还原尺度？ |
 | [统计物理](statistical-physics.md) | 非平衡功怎样给出自由能，原子冷却中的阻尼与涨落又怎样形成温度边界？ |
 | [放射化学与持续转变](radiochemistry-and-transformation.md) | 恒定活性如何由生成与衰减平衡产生，分离和时间响应能识别什么？ |
 | [历史流行病学与自然实验](epidemiology-and-natural-experiments.md) | 供水变化、暴露分类、比较分母和观察期怎样限定历史效应？ |

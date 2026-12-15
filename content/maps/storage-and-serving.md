@@ -39,7 +39,7 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [固定实现与完成口径](../notes/storage-placement-and-migration.md#implementation-and-completion)把 Rocksteady 设计推进到历史代码的状态、重试与停表事件，区分后台重放结束、side log 提交和恢复证据。再看[同目标读值顺序](../notes/storage-placement-and-migration.md#client-visible-version-order)，把本地索引更新变为可以测试的客户端值与版本断言，并另行核查恢复摘要。
 
-[最终产出 token 与能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)在同批量对照中分开板卡能量与平均时延。[逐请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)接续最终产出计量，解释如何对共同执行步骤、共享前缀和改变调度的反事实分账。
+[最终产出 token 与能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)在同批量对照中分开板卡能量与平均时延。[单次缓存命中](../notes/kv-cache-mechanism.md#cached-context-energy)再问已缓存历史还增加多少生成成本，对零历史与长历史调用都扣除闲置功耗贡献。[逐请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)转向包含忙时底功耗的口径，解释如何对共同执行步骤、共享前缀和改变调度的反事实分账。
 
 [混合模型检查点分层](../notes/kv-cache-optimization.md#hybrid-checkpoints)接续跨调用驻留：先核完整状态能否在匹配前缀处恢复，再按访问量与保留量安排KV和循环检查点。全请求尾部、命中差筛选子集均值及不同存储预算的基线必须分别比较；这不证明各混合引擎已组合。
 

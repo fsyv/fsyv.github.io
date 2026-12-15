@@ -1,0 +1,27 @@
+---
+title: "Lu 等的一源与两源判决及空间模式分选"
+date: 2026-12-16
+draft: false
+tags: [wave-optics, imaging, hypothesis-testing]
+id: "3ea172ea-aad3-4b50-8def-bc7284e4b7a8"
+kind: source
+maturity: developing
+endorsement: not-applicable
+read_status: partial
+---
+
+## Identity
+
+Xiao-Ming Lu、Hari Krovi、Ranjith Nair、Saikat Guha、Jeffrey H. Shapiro，*Quantum-optimal detection of one-versus-two incoherent optical sources with arbitrary separation*，[npj Quantum Information 4, 64](https://doi.org/10.1038/s41534-018-0114-y)，2018-12-07 发表。期刊 2018-02-16 收稿，11-15 接受。[arXiv:1802.02300](https://arxiv.org/abs/1802.02300) 仅列 2018-02-07 的 v1，PDF 版首另印的日期不作为新版本。
+
+## Evidence
+
+2026-12-16 读取[期刊正文](https://www.nature.com/articles/s41534-018-0114-y)的指定范围，并对照[预印本 v1](https://arxiv.org/pdf/1802.02300v1)第 2–6 页的相应段落。
+
+- Results 的 One source versus two sources 式 (1)、B-SPADE 及式 (8)–(9) 给出两种假设、误判风险和居中模式的分选概率。两种来源布局具有相同总亮度，单源位于双源的几何中点。
+- Weak-source model 式 (11)–(14)、Direct imaging 式 (17) 给出弱光混合与位置读数的分布。期刊版式 (12)、(17) 可以按两源亮度分配权重，v1 第 4、5 页的相应式子仅列等权。有关不等亮度的说明采用期刊版。
+- Decision rule 式 (19) 附近与 Discussion 说明正交端有点击这一判据的依据及暗计数、对轴误差带来的限制。另核 Contributions 关于合并前期工作的说明。
+
+## Scope
+
+[孔径与两种二元读出](../notes/aperture-shaping-and-resolution-criteria.md#one-versus-two)结合 [Tsang 等的模式投影](tsang-superresolution-2016.md)，把同一判决任务放在两种矩形瞳面下比较。文中给出了测量和判决的依据，本库的两区数值积分、遮挡前后排序及按入射计的推导为 AI 算例。未完整核 Methods、表 2 及前期独立稿，未复现实验或证明一般量子最优性。
