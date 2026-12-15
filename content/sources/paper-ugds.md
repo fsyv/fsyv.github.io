@@ -55,3 +55,20 @@ Figure14用发起线程CPU time/wall time定义利用率：一线程/一QP/1MiB�
 - [bench客户端196–244行](https://github.com/ScaleX-IO/uGDS/blob/05bada9174eed5055cf886fac385ff191cf86f6a/examples/vllm_lmcache_bench/bench_client.py#L196-L244)将两项外部query/hit计数正增量作为通过条件；[README121–129行](https://github.com/ScaleX-IO/uGDS/blob/05bada9174eed5055cf886fac385ff191cf86f6a/examples/vllm_lmcache_bench/README.md#L121-L129)再要求初始化日志，TTFT speedup不是通过门槛。脚本215–247行核raw-device初始化并关内存prefix cache；客户端98–157行仅计时与token计数，没有文本比较。
 
 未编译或执行原测试、服务、GPU、SSD或故障注入，未审LMCache实际结果消费函数。因此只支持[异步结果与服务观测](../notes/kv-cache-optimization.md#async-result-and-service-observation)的限定契约和验收区分，不称LMCache静默吞错、输出正确性或线上SLO已验证。
+
+## Lmcache-result-consumption
+
+2026-12-07 回访旧实现。官方题录仍为 v2，本轮没有重读论文正文。作者固定 README 的 News 链到 [LMCache PR4420](https://github.com/LMCache/LMCache/pull/4420)，实际核 merged=true、2026-08-18T01:54:10Z 合并，提交为 [ac2f9cf3e19aa9282df61a5e0769227ae41cf225](https://github.com/LMCache/LMCache/tree/ac2f9cf3e19aa9282df61a5e0769227ae41cf225)。uGDS 作者 HEAD 仍为前述 05bada 提交；示例环境脚本安装本地 sibling LMCache/vLLM，没有固定其 revision，不能据路径追溯将合并代码绑定为每次性能运行的二进制。
+
+指定实际读取的两范围是 uGDS README/环境路径与 callback 1–58 行，以及 LMCache 固定集成/测试和局部当前重构：
+
+- [`_ugds_async.py` 289–315/362–408](https://github.com/LMCache/LMCache/blob/ac2f9cf3e19aa9282df61a5e0769227ae41cf225/lmcache/v1/gpu_connector/_ugds_async.py#L289)：保存延后使用参数与结果字段，入口 `_check` 后返回 `Submission`；结果属性可读，不意味着调用者已读。
+- [`gds_context.py` 203–205/238–243/392–448](https://github.com/LMCache/LMCache/blob/ac2f9cf3e19aa9282df61a5e0769227ae41cf225/lmcache/v1/gpu_connector/gds_context.py#L392)：按流保活，每 64 次提交后建立事件，按事件完成释放；未读取结果字节数。
+- [`gpu_ops.py` 29–32](https://github.com/LMCache/LMCache/blob/ac2f9cf3e19aa9282df61a5e0769227ae41cf225/lmcache/v1/gpu_connector/gpu_ops.py#L29)将 GDS 对象交给 `transfer_async` 后返回。旧 [`lmcache_driven_transfer.py` 490–502/545–553/599–609/1355–1435](https://github.com/LMCache/LMCache/blob/ac2f9cf3e19aa9282df61a5e0769227ae41cf225/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py#L1355)给出 slab→临时缓冲→分页 KV 的顺序，以及同步入队异常、键数、事件和成功标志的关系。
+- [`test_gds_context.py` 523–561](https://github.com/LMCache/LMCache/blob/ac2f9cf3e19aa9282df61a5e0769227ae41cf225/tests/v1/gpu_connector/test_gds_context.py#L523)为 24 MiB 正常 round-trip，同步后 `torch.equal` 比内容；`test_ugds_async.py` 的 fake-library 指定测试只核参数、入口错误和结果属性。只读未执行，不覆盖设备延迟错误。
+
+研究员还在内存中读取该固定提交的 GitHub tar.gz，8,165,797 字节，SHA256 `055e948e10624140c43c139fae7f3e1516d23dc11fe868f55a10c18876175b62`。2,285 文件中 1,195 个 Python 文件做 `bytes_done/_bytes_done` 精确符号筛查，命中仅三个 backend 的定义、传指针与文档及两个单测读取，未见生产 Python 直接消费。这是限定符号筛查，不覆盖其他语言、别名或全部代码语义；未解压落盘或执行外部代码。
+
+局部当前对照固定到 [980aeedae9aa8cd95c15b7ec981a19c3ace43ad8](https://github.com/LMCache/LMCache/tree/980aeedae9aa8cd95c15b7ec981a19c3ace43ad8)，committer 2026-12-06T13:36:41Z：实际读 `gds_backends/base.py` 17–36 及 GDSHandle 文档、`gds_backends/ugds.py` 提交/结果实现、`gds_context.py` 515–529 的 `event.is_complete()` 释放。当前 `gpu_ops.py` 已移除旧 GDS 特判，未追新 staging 全链，因此不把旧链写成当前所有服务行为。
+
+这些原码支持[生命周期与结果验收分开](../notes/kv-cache-optimization.md#application-result-validation)的候选修订。代码事实可靠性高，设备和用户后果未验证；未 GPU/NVMe 运行、注入故障或复现性能。下一次 2026-12-14 以固定版本 deferred-error 注入和逐请求输出原件推进。

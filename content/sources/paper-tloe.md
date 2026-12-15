@@ -43,3 +43,16 @@ Víctor Casamayor Pujol、Nefeli-Marina Rouska、Boris Sedlak，*Top-Level Opera
 对原参数、 $t=1$ 的第二级响应， $K=40,70,90$ 分别给出 0.255171896507、0.255171897752、0.255171897752。 $K=70$ 时总量协方差预测为 0.255171897752，本地预测为 0.797316572327； $t=4$ 则分别为真实 1.416292688638、总量预测 1.416292688638、本地预测 2.163903702529。另在同一初态下用 $h=10^{-4},10^{-5}$ 的正负扰动中心差分复核 $t=1$ ，结果为 0.255171897802、0.255171897756，与解析切线相差约 $5.0\times10^{-11}$ 和 $4.3\times10^{-12}$ 。
 
 [知识笔记的短时展开](../notes/telemetry-response-and-control-sufficiency.md#propagation-order-and-independent-check)是独立 AI 推导：无限缓冲稳定模型的真实响应从 $t^2$ 阶开始，本地自协方差公式从 $t$ 阶开始。计算在 $t=0.001,0.01$ 上核对阶数趋势，没有把这种有限数值一致说成严格全时间误差证书。研究价值高，补上既有参考模型的执行证据；启发价值高，提供控制影响沿状态跳转传播的解释；可靠性按层区分，指定原件与条件推导可核，浮点数值非严格，生产适用性未验。
+
+
+## Hidden-score-and-power-projection
+
+2026-12-02 题录仍仅 v1，作者 HEAD 仍 e0ced5d91eaeb36af24c903f7fb9748aca1a7cd5。新指定读 HTML §6.2 Proposition 5/Remark 8、§7.1/7.4 Table 9、§5.4 Table 5 指定行；固定代码 [finite_sample/tf_power.py 全 23 行](https://github.com/vikcas/TLOE-theoretical_analysis/blob/e0ced5d91eaeb36af24c903f7fb9748aca1a7cd5/finite_sample/tf_power.py)、tf_power_A.py 全 19 行、[results/expected_output_tf_and_signal.txt 全 21 行](https://github.com/vikcas/TLOE-theoretical_analysis/blob/e0ced5d91eaeb36af24c903f7fb9748aca1a7cd5/results/expected_output_tf_and_signal.txt)，及 finite_sample/exact.py 第 4–39 行的指定定义，旁读 sim.py/study.py/study_runlog.txt 以区分真实模拟任务和功效投影。未运行作者 SciPy、真实遥测或新严格截断界。
+
+Remark 8 已给 $R-R_Y=-\operatorname{Cov}(N_t,r(X_0))$ ，其中 $r=B-\mathbb E[B\mid Y]$ ；该式及隐藏态预测能力上界属原文，不是 AI 新定理。边际 score 保静态不证明充分；预设 $B=N$ 检验另一项 score 假设与充分性的联合命题，两者不能写成同一方法的速度竞赛。
+
+B3 取 $\lambda=1,\mu_1=2,\mu_2=1.6,K_2=3,K_1=70$ ，目标总量 $N$ ，控制 $\ln\lambda$ 。tf_power.py 第 12 行用 $h=10^{-5}$ 的稳态中心差分算边际 score，第 16 行同差分算真实响应，第 21 行算独立试验次数 $m(t)$ ，第 22 行从 401 格点排除零时刻后选择 $m$ 最小项，第 23 行输出该 lag 下的时长 $m(t)(t+3\tau_{\rm int})$ 。这不是最小化遥测时长。exact.py 第 31–35 行定义相关时间为归一自协方差积分；数值约 16.99，不是松弛谱隙或样本数。这里 exact 是截断模型浮点数值参考，不是严格全域误差界。
+
+原预期输出第 9–12 行在对数率步长 0.1 时给预设 N 的 lag 4tau、bias 1.253、sd 4.35、m9425、time65978tau；边际 score 的 lag 0.07tau、bias0.072、sd1.47、m329235、time1010751tau。步长 0.2 时次数为 2356/82309、时长16494/252688tau。它们按独立稳态小阶跃、正态近似双侧 alpha .05 与 80% 功效、每次三相关时间再平衡作投影。实际样本噪声、边际 score 估计噪声、线性化误差与事后选 lag 校正没有共同包含。
+
+研究员只以 Fraction 核原输出整数的比值和公式步长缩放，没有独立复现原 solver；舍入 bias/sd 复算不完全等于原 m，不能称数值复现。Table 5 的误差以静态敏感度归一，不是逐时刻相对误差；[知识页](../notes/telemetry-response-and-control-sufficiency.md#hidden-score-and-testing-cost)为避免混淆只列成本。该动态检验在所选运行点、目标和 lag 上有限验收，不证明全控制域 F、Markov 或完整 TLOE。

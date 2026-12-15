@@ -54,3 +54,13 @@ Appendix E/Table12的Qwen3.5-4B/RACE-all，默认14.3ms、C64吞吐118requests/s
 - PR #23 的 “How it was tested” 记载一张 RTX 5090 Laptop 24GB、torch 2.14.1+cu132、Triton 3.8.0、OneJev1.6-0.8B、4 请求 6 个问题、关闭批次不变模式。FP8 的 fork/load 最大坐标概率差为 0.0301/0.0387，同一报告普通权重下为 0.00736/0.00665。FP8 fork/load 均显示 PASS，符合首选容忍条件的比较各为 6/6。FP8 load 显示 “same bits” 0/6，但源码执行的是数值相等检查。混批是两请求一组，报告未列完整逐题概率或会话恢复实测。
 
 [固定量化配置下的验证](../notes/kv-cache-mechanism.md#quantization-and-validation)据此限定能运行的配置与通过口径。研究价值高，因为新增选项容易被误读为量化误差对照。启发价值在于先确定参考路径，再决定要归因哪种扰动。固定代码的配置门槛可直接核对。概率差来自贡献者报告，未在 v0.1.16 上独立运行，FP8 相对普通权重的准确率与底层浮点差来源未测。
+
+## Same-round-prefix-merging
+
+2026-12-01回访，论文仍v1；[v0.2.1](https://github.com/OmniJev/Flide/releases/tag/v0.2.1)发布于2026-11-29T03:54:21Z，固定提交 `2e4688176fdd8e1de895ef75c7141b4c8ff21862`。指定读取该提交的 [merge.py L16–73](https://github.com/OmniJev/Flide/blob/2e4688176fdd8e1de895ef75c7141b4c8ff21862/flide/runtime/merge.py#L16-L73)、[engine.py L475–506](https://github.com/OmniJev/Flide/blob/2e4688176fdd8e1de895ef75c7141b4c8ff21862/flide/runtime/engine.py#L475-L506)及 [test_merge_plans.py L13–61](https://github.com/OmniJev/Flide/blob/2e4688176fdd8e1de895ef75c7141b4c8ff21862/tests/test_merge_plans.py#L13-L61)。仅读代码和测试，没有执行作者程序或下载模型。
+
+这条路径把同一轮的完全相同前缀请求编译为共享主干和多个独立分支，并不要求先前调用已留下持久缓存。分组键包含前缀token元组、attention、offset和展平positions；media、空前缀、空后缀及携带vllm_ref的计划不合并。命中组后依次拼接suffixes并逐分支保留reads，返回时按原计划分支数拆回原索引。调用门槛同时要求_merge开启、batch_invariant开启且有多于一个非空计划。逻辑前缀相同与机器算术随形状不变分别受控，不能从这几个静态门槛推出所有输入逐位相同。
+
+结构测试核组数、分支顺序、reads数量、还原输出以及空/不同前缀情形，不是GPU概率输出相等测试。[贡献者PR #64](https://github.com/OmniJev/Flide/pull/64)报告OneJev1.6-0.8B、RTX5090 Laptop、6045-token共同前缀与batch_invariant=True下的4/8/16请求各三次run_plans对照，最大概率差均为0。此为贡献者报告，不是本库运行；其计时与merge.py头注的另一组计时不可混用，本日不引用性能倍数。
+
+engine.py L998–1075另涉及部分共同前缀的session-carrier路径，本轮只定位入口，未完整审其行为。新静态范围没有补上跨调用session恢复、32B冲击恢复或数值验证的执行缺口，因此仅记来源增量，不增加第五项晨报发现。研究价值中、启发价值中；固定代码门槛可靠性高，数值与性能整体仍中。12-08仅固定输入的同设备概率输出或session恢复原件触发后续。

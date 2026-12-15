@@ -1,5 +1,5 @@
 ---
-title: "统计物理：非平衡过程怎样约束功与自由能？"
+title: "统计物理：非平衡能量与涨落怎样形成约束？"
 date: 2026-10-19
 draft: false
 tags: [statistical-physics, probability]
@@ -11,11 +11,11 @@ endorsement: ai-candidate
 
 ## Overview
 
-统计物理从微观状态与概率出发，解释宏观能量和热力学约束。本地图先进入学科自身的问题：远离平衡的操作为什么仍能给出平衡自由能差，精确恒等式又为何不保证有限样本容易估准？当前只覆盖非平衡功的一条解释链，地图及推导为 AI 候选。
+统计物理从微观状态与概率出发，解释宏观能量和热力学约束。本地图先进入学科自身的问题：远离平衡的操作为什么仍能给出平衡自由能差，精确恒等式又为何不保证有限样本容易估准？当前覆盖非平衡功，以及原子激光冷却中的阻尼与涨落两条独立解释链；地图及推导为 AI 候选。
 
 ## Questions
 
-功与热怎样按符号和过程区分？哪些初态、热浴与协议条件支撑等式？普通均值、指数平均和单次实验为何不能互换？这些问题先在物理模型内回答，再讨论数学联系。
+功与热怎样按符号和过程区分？哪些初态、热浴与协议条件支撑等式？普通均值、指数平均和单次实验为何不能互换？受驱动原子为何既受阻尼又承受随机反冲，加入内部态为何能改变原模型下限？这些问题先在各自物理模型内回答，再讨论数学联系。
 
 ## Prerequisites
 
@@ -28,6 +28,16 @@ endorsement: ai-candidate
 3. 最后读[瞬时切换的 KL 特例](../notes/nonequilibrium-work-and-free-energy.md#sudden-switch-kl)：只有固定有限状态、有限能量、正则初态和瞬时不变状态才支持本文的端点展开。
 
 [两份来源及读取位置](../sources/nonequilibrium-work-sources.md)保留原始证据与未读范围，不把综述全部内容纳入已知。
+
+## Laser-cooling-branch
+
+原子冷却分支无需先读自由能恒等式。先具备动量、动能、吸收与自发发射概念，再进入偏振及原子子能级：
+
+1. 读[阻尼与随机反冲](../notes/laser-cooling-friction-and-optical-pumping.md#cooling-and-random-recoil)，分开平均速度作用与动量平方的涨落，并理解弱光多普勒模型下限。
+2. 再读[光泵与 Sisyphus 循环](../notes/laser-cooling-friction-and-optical-pumping.md#optical-pumping-and-sisyphus-cycle)，核对内态滞后、光移坡面与荧光耗散各承担什么作用。
+3. 最后读[反冲尺度与俘获](../notes/laser-cooling-friction-and-optical-pumping.md#recoil-scale-and-trapping)，把量级关系、方案边界、速度冷却和位置恢复分开；原证及未读原实验见[讲演来源](../sources/cohen-tannoudji-laser-cooling-1998.md)。
+
+这条分支与非平衡功共享按过程核算能量的方法视角，但受驱动光场未映射为固定正则热浴，不因此继承 Jarzynski 等式。原始速度分布、偏振/磁场对照与现代量子方案仍开放，2027-01-04 优先原实验。
 
 ## Connections
 

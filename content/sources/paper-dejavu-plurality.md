@@ -30,3 +30,10 @@ read_status: partial
 两轮平方放大和四节点状态不闭合反例是 AI 推导。主控以精确分数枚举下一轮抽样复核反例，未运行作者实验或复核大规模收敛。定义和有限推导可直接核验，整体可靠性仍受定理证明未完整审查所限。
 
 支持[首次重复与群体状态](../notes/repetition-memory-and-plurality-consensus.md)，并与[概率与网络地图](../maps/probability-and-networks.md)建立动态分支。不能把完全图里的群体意见选择外推为现实社会心理或 Web3 的安全保证。
+
+
+## Finite-followup
+
+2026-12-14 回访仍为 v1，无新版本。实际指定范围深读两次：§3 Configurations、uniform PULL、DéjàVu（HTML 行 403–412）核同步旧状态、自环、独立观察、空记忆与同标签重置；§2.1–2.2 及 §4.2 Definition 8/Lemma 9（行 267–333、531–552）核以完整公开意见和重置历史为条件的记忆律。未完整阅读大规模证明、其他附录、作者代码或真实网络实验。
+
+[三节点有限吸收](../notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities)是按原规则新做的 AI 数学计算，不是论文已有测量。意见—记忆配对的 80 暂态商链经有理消元和独立节点索引枚举得到相同胜率与期望时间；原文条件记忆律用于解释状态，不把它误写成无条件独立或仅票数闭合。最终胜率约 0.77725 只属于三节点 AAB 初态，不能据此改写作者的渐近条件定理。

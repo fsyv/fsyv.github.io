@@ -28,7 +28,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [遗传与实验识别](molecular-genetics-and-experimental-inference.md) | 密度分布与独立培养对照怎样区分分子复制、谱系历史及尚未识别的机制？ |
 | [实验心理学与机制识别](experimental-psychology-and-inference.md) | 任务、计分与练习对照怎样限制心理机制解释？ |
 | [流体力学与相似性](fluid-mechanics-and-dynamic-similarity.md) | 无量纲参数怎样组织实验，扰动和观察判据怎样限制转变阈值？ |
-| [统计物理](statistical-physics.md) | 非平衡功怎样给出自由能，有限样本为何仍会漏掉关键事件？ |
+| [统计物理](statistical-physics.md) | 非平衡功怎样给出自由能，原子冷却中的阻尼与涨落又怎样形成温度边界？ |
 | [放射化学与持续转变](radiochemistry-and-transformation.md) | 恒定活性如何由生成与衰减平衡产生，分离和时间响应能识别什么？ |
 | [历史流行病学与自然实验](epidemiology-and-natural-experiments.md) | 供水变化、暴露分类、比较分母和观察期怎样限定历史效应？ |
 | [形态发生与空间动力学](morphogenesis-and-spatial-dynamics.md) | 局部稳定的反应为何能出现空间差异，数学机制怎样推进到生物证据？ |
@@ -41,6 +41,14 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [波动光学与成像](wave-optics-and-imaging.md) | 有限孔径怎样形成像，谷、旁瓣与光量怎样限定分辨判据？ |
 | [量子相关与实验检验](quantum-correlations-and-tests.md) | 局域模型怎样约束共同试次，缺测筛选与事件就绪怎样改变检验？ |
 | [非线性动力学与可预报性](nonlinear-dynamics-and-predictability.md) | 确定性和耗散为何仍可容纳初值分离，精度怎样约束条件预测期限？ |
+| [进化与选择](evolution-and-selection.md) | 亲本贡献重加权与后代性状改变怎样分开，总体均值不变为何仍可隐藏选择？ |
+| [免疫学与识别](immunology-and-recognition.md) | 发育期暴露、供者挑战与双向反应怎样限定特异耐受和细胞机制？ |
+| [昼夜节律与生物时钟](chronobiology-and-circadian-clocks.md) | 自由运行、分子转录和局部干预怎样区分内部振荡与行为输出？ |
+| [电化学与储能](electrochemistry-and-energy-storage.md) | 可逆宿主、电极配对与界面怎样共同支持器件，材料理论能量为何不同于电芯能量？ |
+
+[感觉神经科学与编码](sensory-neuroscience-and-coding.md)从受体组合、浓度与轴突投射进入，说明细胞身份怎样保留刺激差异，并把感知读出的证据单独留下。
+
+[细胞生物学与膜运输](cell-biology-and-membrane-transport.md)从区室运输读出、最小膜融合重构与 ATP 回收进入，区分整体依赖、组分充分性和持续循环条件。
 
 [知识实践地图](knowledge-practice.md)从“笔记应当多大”这一问题出发，说明笔记、资料与开放问题怎样协作。
 
