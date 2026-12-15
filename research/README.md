@@ -48,8 +48,9 @@ research/
 
 | 职责 | 模型 / 强度 |
 | --- | --- |
-| 主控、问题研究、领域监测与资料初筛、Architect | gpt-6.1-sol / xhigh |
-| 独立开放探索与 Reviewer | gpt-6-astra / high |
+| 领域监测与资料初筛（domain_monitor） | gpt-6.3-astra / high |
+| 主控、知识整理（architect） | gpt-6.3-astra / xhigh |
+| 问题研究（researcher）、开放探索（frontier_explorer）、独立审核（reviewer） | gpt-6.3-astra / max |
 
 沿用 ChatGPT 订阅、项目级原生 Agent 和最多 4 个子 Agent，不配置 API Key。只读研究并行，同一文件由指定写作者编辑。实际角色、模型和工具限制如实记录，不把 TOML 解析当作已运行。
 

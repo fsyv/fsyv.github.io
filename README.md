@@ -106,7 +106,7 @@ hugo new content questions/my-question.md --kind question
 
 ## 让 Codex 研究并整理
 
-在仓库目录开启 Codex，按产品提示将此项目设为可信后重新开启会话，让项目级自定义 Agent 配置被加载。角色沿用 ChatGPT 订阅登录，项目采用 Sol 主控/研究/整理与 Astra 探索/审核分工，不需要额外模型 API Key，不修改其他项目的全局模型。不同 Codex 客户端对自定义 Agent 的呈现方式可能不同，不承诺正在运行的会话自动热加载配置。
+在仓库目录开启 Codex，按产品提示将此项目设为可信后重新开启会话，让项目级自定义 Agent 配置被加载。主控和五个子 Agent 均使用 GPT-6.3 Astra，按[角色职责分配思考强度](research/README.md)。项目沿用 ChatGPT 订阅登录，无需额外模型 API Key，不修改全局模型配置。不同 Codex 客户端对自定义 Agent 的呈现方式可能不同，不承诺正在运行的会话自动热加载配置。
 
 主 Agent 负责委派与汇总。可以直接提出这样的请求：
 
@@ -119,8 +119,8 @@ hugo new content questions/my-question.md --kind question
 | 角色 | 实际职责与边界 |
 | --- | --- |
 | `researcher` | 只读检索仓库与可用外部资料，分开事实、推论、假设和猜测，提供证据位置、冲突和缺口；不直接修改正式笔记 |
-| `domain_monitor` | Sol 只读监测领域变化、核实日期与去重，为开放探索先筛少量可信来源 |
-| `frontier_explorer` | Astra 只读探索新领域，深读高潜力方向，区分严格联系、结构类比与猜想 |
+| `domain_monitor` | 只读监测领域变化、核实日期与去重，为开放探索先筛少量可信来源 |
+| `frontier_explorer` | 只读探索新领域，深读高潜力方向，区分严格联系、结构类比与猜想 |
 | `architect` | 写入与整理笔记、地图、来源和问题；先检索再创建，维护相对链接，保留重要认知演化；不得自行改变用户已经确认的重要结论 |
 | `reviewer` | 独立只读检查推理、引用、重复冲突、结论归属、链接、构建和公开风险；提出可定位的问题，不代替用户确认 |
 

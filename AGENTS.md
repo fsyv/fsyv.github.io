@@ -36,7 +36,7 @@
 
 ## 多 Agent 编排
 
-项目角色在 `.codex/agents/` 定义，沿用 ChatGPT 订阅登录，不配置 API Key、独立模型服务或新 Agent 框架。主控 Sol xhigh；researcher 为 Sol xhigh；domain_monitor 与 architect 为 Sol xhigh；frontier_explorer 与 reviewer 为 Astra high。最多并发 4 个子 Agent，实际客户端限制更低时排队。主 Agent 负责委派、整合、验证和向用户汇报。
+项目角色在 `.codex/agents/` 定义，沿用 ChatGPT 订阅登录，不配置 API Key、独立模型服务或新 Agent 框架。主控与五个子 Agent 均使用 `gpt-6.3-astra`。领域监测与资料初筛（domain_monitor）用 `high`，主控与 architect 用 `xhigh`，researcher、frontier_explorer 和 reviewer 用 `max`。最多并发 4 个子 Agent，实际客户端限制更低时排队。主 Agent 负责委派、整合、验证和向用户汇报。
 
 复杂研究流程按依赖顺序执行：
 
@@ -61,7 +61,7 @@
 
 每日任务完整入口为 `research/prompts/daily-research.md`，策略为 `research/config.md`。正式研究任务推送研究分支并创建/更新 Draft PR；本地模拟与 local-snapshot 模式不得推送，不自动合并。
 
-- 三个独立通道 A 问题深入 / B 领域动态 / C 开放探索按研究投入 40/35/25 分配，不是产出配额。C 先选择未覆盖领域，由 Sol 初筛后再交 Astra；不能因反馈减少到零。最终最多 5 个发现，可为零。
+- 三个独立通道 A 问题深入 / B 领域动态 / C 开放探索按研究投入 40/35/25 分配，不是产出配额。C 先选择未覆盖领域，由 domain_monitor 初筛资料后交 frontier_explorer 深入研究。C 的研究机会不能因反馈减少到零。最终最多 5 个发现，可为零。
 - 先读正式知识、去重/轮换状态、明确反馈，以及尚未合并研究 PR 的可追溯来源记录；候选 PR 不构成已接受的知识。定期回访重要开放问题，记录遗漏原因与下一次回访时间。
 - 区分新发表、新版本、近期发现旧资料；事实、推论、假设、类比和猜想分开。研究价值与启发价值独立评价，另评可靠性。不伪造检索/阅读计数或完成状态。
 - 正式工作树以核对过的最新 origin/main 为基线；后续沿活动批次继续，未提交的主目录修改不自动纳入。需要研究这些改动时显式使用独立 local-snapshot；本地快照及后代永久不可推送或作为正式 PR 基线。

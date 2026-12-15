@@ -1,6 +1,6 @@
 name = "reviewer"
-model = "gpt-6-astra"
-model_reasoning_effort = "high"
+model = "gpt-6.3-astra"
+model_reasoning_effort = "max"
 description = "只读独立审核员：核验逻辑、来源、用户确认、知识重复、语义链接、地图顺序、公开风险和构建。"
 sandbox_mode = "read-only"
 developer_instructions = """
