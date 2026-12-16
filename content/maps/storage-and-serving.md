@@ -51,6 +51,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [服务配置与排队放大](../notes/storage-latency-and-slo.md#configuration-and-queueing)接续端到端目标：先核版本/分块 prefill，再核持续负载与吞吐不足，最后读时延分位数。它说明缓存结构之外的配置如何影响比较，不把残差全部归于单一架构。
 
+[单点校准的适用范围](../notes/storage-latency-and-slo.md#single-point-calibration)接着问同一引擎能否只测一个负载就估计其他负载。先比较逐次与分组误差，再检查混合注意力的容量分配和实际批量。
+
 [同键版本顺序](../notes/storage-placement-and-migration.md#version-order-during-handoff)接续固定实现：先区分分配下界与单键已有版本，再核对新写确认和后台回放的先后。这个历史分支的静态推演给出恢复实验前应检查的正常执行条件。
 
 [遥测与控制后的瞬态](../notes/telemetry-response-and-control-sufficiency.md)接续 SLO 指标：先核所调控制与所观测统计是否匹配，再比较静态增益与完整响应曲线。参考 Jackson 网络的充分性不自动适用于缓存反馈或真实服务率。
@@ -121,6 +123,8 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 ## Object-layout-and-shared-state
 
 [热度碎片与净回收](../notes/hotness-fragmentation-and-net-reclaim.md)接在压缩记录重排之后：先区分相似块共享匹配历史与热对象共占回收页，再将全冷页比例、压缩池驻留和完整回收窗口计入净收益。相同冷字节比例不代表相同可回收容量，原静态布局预先给定且未计在线识别/搬移成本，不是在线搬移结论。
+
+沿此问题读[在线布局与回收反馈](../notes/hotness-fragmentation-and-net-reclaim.md#online-layout-and-control)。先算同样的访问怎样改变判冷门槛，再比较只重排时的驻留集和另测的前端开销，区分控制动作与最终回收量。
 
 [共享祖先与沙箱放置](../notes/lineage-sharing-and-sandbox-placement.md)接在放置/迁移之后：先核恢复是否保留物理共享，再按身份去重驻留和祖先传输，最后加入工具争用与任务完成。应用边界检查点不替代持久副本恢复，较少字节也不单独证明尾延迟改善。
 

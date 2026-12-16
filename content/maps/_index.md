@@ -22,7 +22,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [存储与推理服务](storage-and-serving.md) | 数据放在哪里、从哪里读取、何时值得搬动？ |
 | [优化与数值分析](optimization-and-numerics.md) | 参数变化后的模型保证与实际计算误差怎样分别核验？ |
 | [天文学与观测推断](astronomy-and-observational-inference.md) | 距离标尺、方向修正与独立检验怎样分开？ |
-| [地球物理与反演证据](geophysics-and-inverse-evidence.md) | 磁场异常怎样约束地壳运动，独立年代为何不可省？ |
+| [地球物理与反演证据](geophysics-and-inverse-evidence.md) | 海底条带怎样记录运动，冰芯里的冰和空气为何需要两套年龄？ |
 | [生态与动力学](ecology-and-dynamics.md) | 局部恢复、有限扰动与临界转变预警怎样区分？ |
 | [信息、激励与集体选择](information-and-incentives.md) | 私人报告如何限制交易，个人一致偏好又为何不保证集体一致？ |
 | [遗传与实验识别](molecular-genetics-and-experimental-inference.md) | 密度分布与独立培养对照怎样区分分子复制、谱系历史及尚未识别的机制？ |
