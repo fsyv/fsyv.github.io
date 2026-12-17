@@ -897,3 +897,24 @@ C 最近三次为原子激光冷却、空间导航和物理海洋学。今天复
 | [缓存策略的明确追问](../../content/questions/greedy-value-improvement.md) | 复核既有评论与处理范围，不用今天的缓存摘要结论替代 TDC-Cache 的终止、重置和终端价值审计。 | 2026-12-21，作者实现、正式全文或实质新版可取时提前。 |
 
 C 最近三次为空间导航、物理海洋学和首次进入的古气候学。复用地球物理地图，海底运动与气体混合仅作测量坐标到时间标尺的方法比较。12 月 18 日量子实验、AF3、交通、CLOCK、PARK、SCW、UnifiedKV 和其他原件排期保留。12 月 21 至 23 日既定任务不后移，12 月 22 日进化、23 日免疫、24 日昼夜、25 日电化学、28 日嗅觉、29 日光合、30 日膜融合、31 日拍卖，2027 年 1 月 1 日古 DNA、4 日冷却、5 日空间导航、6 日海流继续按原安排复评。无新增明确意见，不改变长期主题权重。
+
+## 2026-12-18 分页复制、有效试次、强透镜与流式响应
+
+[本日晨报](../digests/2026-12-18.md)沿用 [Draft PR #36](https://github.com/fsyv/fsyv.github.io/pull/36)。基线 b91a374 未变。前两日八项和今日四项按[日期与编号](../review.md)分开处理。三通道共六次限定深读。其余资料的版本与阅读深度见[来源账本](sources.md)，回访的实际范围见[运行记录](runs/2026-12-18.md)。
+
+| 问题 | 今日证据与缺口 | 下次复评及推进条件 |
+| --- | --- | --- |
+| [分页读取与交付](../../content/notes/storage-placement-and-migration.md#paginated-replication) | B1 从已知的迁移量推进到观测本身要求的最低写入量。允许多余键的首次期限不能替代删除确认或一致快照。 | 2026-12-25，区分共享快照、逐页读取和明确的删除语义，考察哪个额外信号会使下界失效。 |
+| [事件就绪实验](../../content/notes/bell-local-models-and-event-ready-tests.md#fixed-trial-count) | A1 取得首轮补充材料和逐条记录。核实资格、得分、允许记忆的尾界及停止条款。未独验事前计划和设备在每种历史下的随机性。 | 2026-12-25，优先事前方案、运行记录或独立校准。顺序检验另按路径事件研究。 |
+| [强引力透镜](../../content/maps/astronomy-and-observational-inference.md#mass-sheet) | C1 首次进入强透镜时延宇宙学。精确缩放与模拟中的近似拟合分开，保留恒星轨道与质量剖面的混淆。 | 2027-01-08，复评空间分辨的恒星运动学，以及不同透镜样本能否共享分布。 |
+| [首块与完成](../../content/notes/storage-latency-and-slo.md#response-chunks-and-completion) | B2 比较同一推理基线的客户端计时。另一次版本对照有空响应，缺逐请求内容和达标的交叉计数。 | 2026-12-25，优先论文第 8 节对应日志、客户端和实际长度，按相同请求核首个有效输出与完整成功。 |
+| [缓存学习的明确追问](../../content/questions/greedy-value-improvement.md) | 额外提前回访。TDC-Cache 仍未定位作者实现，正式入口受限。缺终止条件、重置和终端价值代码。 | 保留 2026-12-21 复评，仅沿明确实现、正式全文或实质新版推进。 |
+| [联合路由](../../content/sources/paper-park.md#version-boundary)、[CLOCK](../../content/notes/clock-ttl-approximation-and-capacity.md) | PARK 补查到 v2，两版摘要的路由描述与对照组已变。CLOCK 题录仍为 v1。未定位作者提供的同轨迹工件。 | 2026-12-21 优先比较 PARK 两版方法及最强基线。2026-12-25 仅沿新版本或相位型参数和轨迹对应关系回访 CLOCK。 |
+| [论断范围与标注](../../content/notes/claim-scope-and-evidence-synthesis.md#semantic-repair-and-logical-strength) | 复查 SmoothScore 作者仓库，仍缺 73 条标注和评分实现。 | 2026-12-25，仅有原始标注、程序或明确修订时再核一致性。 |
+| [数值复核](../../content/questions/foundations-validation.md)、[交通延迟](../../content/notes/transport-delay-propagation-and-thresholds.md#fold-envelope-and-coverage) | 仅复评库内缺口。前者缺原坐标与集合级成功规则的留出检验，后者缺原参数、雨场输入和制图记录。未重新评分或重算包络。 | 2026-12-25，有可归属的输入与判定规则再推进。 |
+| [评分保证](../../content/questions/evidence-to-guarantees.md)、[执行覆盖](../../content/notes/scw-execution-coverage-and-safety.md)、[协同净成本](../../content/questions/web3-caching-evaluation.md) | 仅复评库内证据。缺实际评分合约、SCW 工作负载与最终定理的完整对应，以及计入通信和更新的同轨迹对照。B1 的读写单位无法代替这些证据。 | 2026-12-25，优先可编译证明目标或有完整成本的实现。 |
+| [拆分笔记](../../content/questions/evaluate-note-splitting.md) | 库内尚无目标读者对成对材料的论证重建记录，未做人类阅读研究。 | 2026-12-25，有明确样本和评估条件后再作比较。 |
+| [公共投机步骤](../../content/notes/speculation-externality-and-request-budgets.md)、[CPU 准入](../../content/notes/cpu-kv-commit-return-and-admission.md)、[跨权重恢复](../../content/notes/kv-cache-mechanism.md#cross-checkpoint-reuse)、[跨阶段池化](../../content/notes/kv-cache-optimization.md#cross-phase-pooling-and-layer-reclaim) | 仅复评已有解释。缺同批步骤、断连释放日志、固定版本的恢复和池化逐请求证据。B2 只解决另一组计时口径。 | 2026-12-25，优先同栈的逐步和逐请求记录，含批组成与完成条件。 |
+| ANN、BDRS、专家分层、本日排程与记忆审计 | 深读预算给了可直接检查的原始数据、数学证明和同基线对照。上述项目本次未核证明、排程重建或原日志。 | 2026-12-25，取得原件或分配正文预算时复评。 |
+
+C 最近三次为物理海洋学、古气候学、强引力透镜时延宇宙学。今天在既有天文学地图增加独立分支。历史速度标尺与透镜仅有参数乘积的代数结构相似。12 月 21–24 日既有排期保留，含 22 日进化、23 日免疫、24 日昼夜节律。25 日电化学、28 日嗅觉、29 日光合、30 日膜融合、31 日拍卖以及 2027 年 1 月 1 日古 DNA、4 日激光冷却、5 日空间导航、6 日海流、7 日冰芯仍按原定日期复评。没有新增明确反馈，不调整长期主题权重。

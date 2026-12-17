@@ -24,7 +24,8 @@ endorsement: ai-candidate
 1. 明确局域响应与设置独立，推导四相关统计量的界；分开本库 AI 推导和 Bell 1964 的原形式。
 2. 用设置相关的缺测反例，检查相同保留率为何仍可改变各组的隐变量分布。
 3. 将有效准备作为事件就绪条件，再读 Hensen 等的自旋实验、全部输出分配和时空安排。
-4. 最后比较独立同分布近似与允许记忆的统计结论，区分点估计、尾概率和待复核的原始试次。
+4. 从[分组相关与胜数](../notes/bell-local-models-and-event-ready-tests.md#counting-wins)重算 245 次有效试验。分开按设置等权的相关量与按试次计的胜数。
+5. 读[允许记忆的尾概率界](../notes/bell-local-models-and-event-ready-tests.md#fixed-trial-count)，先用局域性限制单次胜率，再用条件概率递推。最后用[两次查看的反例](../notes/bell-local-models-and-event-ready-tests.md#stopping-rule)区分等待就绪和按输赢决定停止。
 
 [Bell 来源](../sources/bell-locality-1964.md)和[Hensen 实验来源](../sources/hensen-event-ready-bell-test-2015.md)分别保留实际阅读范围；两者都是近期发现的旧资料。
 
@@ -36,6 +37,6 @@ endorsement: ai-candidate
 
 ## Open
 
-在可归属的逐试次记录上，停止规则、设置随机性缺陷和设备记忆分别怎样进入有效 p 值上界？目前仅有指定正文阅读和独立代数例，2026-12-18 优先补原数据与完整统计条件。量子预测为何超过局域界，以及无信号条件怎样同时成立，也仍需独立资料与推导。
+公开候选记录已能核对胜数与固定试次数的参考上尾。哪些独立记录能核实 245 次目标在何时确定，以及随机源在实验全程是否满足条件可预测性界？量子预测为何超过局域界，以及无信号条件怎样同时成立，也仍需独立资料与推导。
 
 [返回主题地图](_index.md)。

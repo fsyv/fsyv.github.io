@@ -57,6 +57,8 @@ $$
 
 ## Links
 
+[强透镜的时延距离](lensing-mass-sheet-and-time-delay.md#fixed-delay)也存在乘性抵消。改变质量分布并缩放未知光源，可让同一图像和实测时延对应不同距离。共同点在于尺度的可识别性，透镜的质量约束与这里的方向修正各需独立证据。
+
 [Gaia 视差零点](gaia-parallax-zero-point-calibration.md#transferring-the-anchor)提供结构类比。对象差分能识别相对视差偏差，却保留共同的加性角度自由度；此处速度—距离拟合保留的是乘性距离尺度。两种标定都需要额外约束，但不能互相代替。
 
 - 依据：[Hubble 原文与阅读范围](../sources/hubble-velocity-distance-1929.md)保留六页扫描的事实位置及当时结论边界。
