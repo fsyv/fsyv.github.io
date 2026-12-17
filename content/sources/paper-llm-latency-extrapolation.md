@@ -18,7 +18,7 @@ Yasmin Moslem、John D. Kelleher，*Estimating LLM Serving Latency Near and Beyo
 
 第 4 节与附录 A 界定留出负载。第 5 批 SGLang 沿用第 3 批的设计。按标称输入长度、输出长度、并发上限列举，单点缩放用 1k/1k/8，双点法另用 8k/1k/64。算分排除这两个点，各模型留下 1k/1k/1、1k/1k/64、8k/1k/2、8k/1k/16、1k/8k/8。标称长度不等于逐请求实长。
 
-第 4.2–4.3 节说明未拟合的 Roofline 模型和单点缩放方法。附录 D 表 26–27 的 Roofline TPOT 行或列给出相应结果。四模型共 20 次运行，目标为每次运行的逐输出词元生成时间中位数。绝对百分误差的中位数由 29.3% 变为 4.2%。按模型分组的结果见[校准与容量](../notes/storage-latency-and-slo.md#single-point-calibration)。文中另名为 calibrated roofline 的拟合器未与此方法合并。
+第 8 页第 4.2 节式 (1) 下方给出每步预填次数，等于运行批量除以输出长度。把式中各效率设为 1、额外开销归零，即得未拟合的 Roofline 估计。第 4.3 节另述单点缩放。附录 D 表 26–27 的 Roofline TPOT 行或列给出相应结果。四模型共 20 次运行，目标为每次运行的逐输出词元生成时间中位数。绝对百分误差的中位数由 29.3% 变为 4.2%。按模型分组的结果见[校准与容量](../notes/storage-latency-and-slo.md#single-point-calibration)。文中另名为 calibrated roofline 的拟合器未与此方法合并。
 
 附录 A 表 17 的 Gemma 4 额外对照发生在第 5 批打分之后。关闭和开启 radix 缓存时，全注意力容量分别为 23,745 和 102,835 个词元。未缩放的 Roofline 误差分别为 54.8% 与 17.7%，单点缩放后分别为 47.9% 与 19.6%。这里比较估计误差，所列百分比没有给出开关前后的吞吐或时延增益。
 
