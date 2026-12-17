@@ -904,7 +904,7 @@ C 最近三次为空间导航、物理海洋学和首次进入的古气候学。
 
 | 问题 | 今日证据与缺口 | 下次复评及推进条件 |
 | --- | --- | --- |
-| [分页读取与交付](../../content/notes/storage-placement-and-migration.md#paginated-replication) | B1 从已知的迁移量推进到观测本身要求的最低写入量。允许多余键的首次期限不能替代删除确认或一致快照。 | 2026-12-25，区分共享快照、逐页读取和明确的删除语义，考察哪个额外信号会使下界失效。 |
+| [分页读取与交付](../../content/notes/storage-placement-and-migration.md#paginated-replication) | B1 从已知的迁移量推进到观测本身要求的最低写入量。允许多余键的首次期限不能替代删除确认或一致快照。 | 2026-12-25，已核结束标志可减少写入，后续比较更紧的读预算、共享快照与明确删除语义。 |
 | [事件就绪实验](../../content/notes/bell-local-models-and-event-ready-tests.md#fixed-trial-count) | A1 取得首轮补充材料和逐条记录。核实资格、得分、允许记忆的尾界及停止条款。未独验事前计划和设备在每种历史下的随机性。 | 2026-12-25，优先事前方案、运行记录或独立校准。顺序检验另按路径事件研究。 |
 | [强引力透镜](../../content/maps/astronomy-and-observational-inference.md#mass-sheet) | C1 首次进入强透镜时延宇宙学。精确缩放与模拟中的近似拟合分开，保留恒星轨道与质量剖面的混淆。 | 2027-01-08，复评空间分辨的恒星运动学，以及不同透镜样本能否共享分布。 |
 | [首块与完成](../../content/notes/storage-latency-and-slo.md#response-chunks-and-completion) | B2 比较同一推理基线的客户端计时。另一次版本对照有空响应，缺逐请求内容和达标的交叉计数。 | 2026-12-25，优先论文第 8 节对应日志、客户端和实际长度，按相同请求核首个有效输出与完整成功。 |
