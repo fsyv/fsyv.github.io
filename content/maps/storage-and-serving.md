@@ -29,6 +29,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [跨调用 KV 驻留](../notes/kv-cache-optimization.md#residency-and-accessibility)扩展容量问题：回收时限、对象表示和路由可访问性分别改变哪项成本？生产遥测的替身估计与 pooled 回放不能直接回答真实副本预算和请求耗时。
 
+在迁移分支先问源端能提供什么信息。[仅靠分页的首次复制](../notes/storage-placement-and-migration.md#paginated-replication)用相同回复下的不同历史推导写入量，说明为什么仅知道表的最大行数还不足以估计迁移开销。
+
 [早转归属与恢复依赖](../notes/storage-placement-and-migration.md#early-ownership-and-recovery)在Squall之后比较另一种迁移协议：先交归属会把新写和旧数据分置两侧日志，须单列恢复依赖；作者未完成的恢复扩展不能当实现保证。LLM分支再读[直存控制与完成顺序](../notes/kv-cache-optimization.md#direct-storage-and-ordering)，区分payload直达GPU、CPU控制及同流依赖，比较性能前先核raw块设备与文件语义。
 
 [结果新鲜度与实际控制路径](../notes/storage-latency-and-slo.md#freshness-and-actuation)接续SLO分支：先分清观测年龄和前景deadline，再比较Hold后的排空/恢复与后台吞吐；微秒决策不等于资源已让出，实测profile不等于最坏时限证明。
@@ -39,7 +41,7 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [固定实现与完成口径](../notes/storage-placement-and-migration.md#implementation-and-completion)把 Rocksteady 设计推进到历史代码的状态、重试与停表事件，区分后台重放结束、side log 提交和恢复证据。再看[同目标读值顺序](../notes/storage-placement-and-migration.md#client-visible-version-order)，把本地索引更新变为可以测试的客户端值与版本断言，并另行核查恢复摘要。
 
-[最终产出 token 与能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)在同批量对照中分开板卡能量与平均时延。[逐请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)接续最终产出计量，解释如何对共同执行步骤、共享前缀和改变调度的反事实分账。
+[最终产出 token 与能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)在同批量对照中分开板卡能量与平均时延。[单次缓存命中](../notes/kv-cache-mechanism.md#cached-context-energy)再问已缓存历史还增加多少生成成本，对零历史与长历史调用都扣除闲置功耗贡献。[逐请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)转向包含忙时底功耗的口径，解释如何对共同执行步骤、共享前缀和改变调度的反事实分账。
 
 [混合模型检查点分层](../notes/kv-cache-optimization.md#hybrid-checkpoints)接续跨调用驻留：先核完整状态能否在匹配前缀处恢复，再按访问量与保留量安排KV和循环检查点。全请求尾部、命中差筛选子集均值及不同存储预算的基线必须分别比较；这不证明各混合引擎已组合。
 
@@ -50,6 +52,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 [工具并发与批次收尾](../notes/storage-latency-and-slo.md#batch-completion-and-environment)与开放到达的缓存陷阱使用不同负载。先看固定任务集怎样在工具槽位受限时供给推理工作，再区分末任务终止、最后一段的长度以及会话成功。
 
 [服务配置与排队放大](../notes/storage-latency-and-slo.md#configuration-and-queueing)接续端到端目标：先核版本/分块 prefill，再核持续负载与吞吐不足，最后读时延分位数。它说明缓存结构之外的配置如何影响比较，不把残差全部归于单一架构。
+
+[单点校准的适用范围](../notes/storage-latency-and-slo.md#single-point-calibration)接着问同一引擎能否只测一个负载就估计其他负载。先比较逐次与分组误差，再检查混合注意力的容量分配和实际批量。
 
 [同键版本顺序](../notes/storage-placement-and-migration.md#version-order-during-handoff)接续固定实现：先区分分配下界与单键已有版本，再核对新写确认和后台回放的先后。这个历史分支的静态推演给出恢复实验前应检查的正常执行条件。
 
@@ -122,6 +126,8 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 [热度碎片与净回收](../notes/hotness-fragmentation-and-net-reclaim.md)接在压缩记录重排之后：先区分相似块共享匹配历史与热对象共占回收页，再将全冷页比例、压缩池驻留和完整回收窗口计入净收益。相同冷字节比例不代表相同可回收容量，原静态布局预先给定且未计在线识别/搬移成本，不是在线搬移结论。
 
+沿此问题读[在线布局与回收反馈](../notes/hotness-fragmentation-and-net-reclaim.md#online-layout-and-control)。先算同样的访问怎样改变判冷门槛，再比较只重排时的驻留集和另测的前端开销，区分控制动作与最终回收量。
+
 [共享祖先与沙箱放置](../notes/lineage-sharing-and-sandbox-placement.md)接在放置/迁移之后：先核恢复是否保留物理共享，再按身份去重驻留和祖先传输，最后加入工具争用与任务完成。应用边界检查点不替代持久副本恢复，较少字节也不单独证明尾延迟改善。
 
 ## Shared-compute-and-physical-kv
@@ -132,7 +138,7 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 
 ## Evaluation-and-decision
 
-在[逐请求服务目标](../notes/storage-latency-and-slo.md)之后，读[基准保真与部署选择](../notes/benchmark-fidelity-and-deployment-choice.md)：先保留真实调用依赖，再看并列集合允许哪些配置和损失；分数误差与实际选择错误分别评价。
+在[逐请求服务目标](../notes/storage-latency-and-slo.md)之后，用[首块与完整交付](../notes/storage-latency-and-slo.md#response-chunks-and-completion)检查接口与客户端是否测到同一事件。再读[基准保真与部署选择](../notes/benchmark-fidelity-and-deployment-choice.md)，先保留真实调用依赖，再看并列集合允许哪些配置和损失。分数误差与实际选择错误分别评价。
 
 [固定直存调用链的结果检查](../notes/kv-cache-optimization.md#application-result-validation)接在完成顺序之后，区分参数保活、完成通知和 I/O 结果验收。[取消与远端回收](../notes/storage-latency-and-slo.md#cancellation-and-reclamation)接在工具批次收尾之后，把本地终止与目标消失分项记账；两者只共享“局部确认须对应具体义务”的结构，不互相替代系统证据。
 

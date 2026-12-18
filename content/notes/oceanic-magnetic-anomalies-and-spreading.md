@@ -65,3 +65,5 @@ $$
 - 依据：[Vine 与 Matthews 原文](../sources/vine-matthews-oceanic-magnetic-anomalies-1963.md)区分观测、模型图和作者未排除的替代机制。
 - 路径：[地球物理与反演证据](../maps/geophysics-and-inverse-evidence.md)先明确测量，再理解记录与运动，最后检查独立校准。
 - 结构类比：[天文距离共同标尺](velocity-distance-and-calibration.md#shared-scale)也展示相乘参数抵消及独立标尺的必要性。简化代数均含尺度自由度，但海底的时间/速度与天文的距离/系数是不同物理量，未建立完整反演等价，不能迁移误差模型或观测证据。
+
+[冰芯封气与时间混合](ice-core-age-and-smoothing.md#two-ages)也要求按记录形成机制把位置换回年代。海底运动学算例假设每个边界对应一个年龄，冰芯同一深度却可保存多种年龄的空气，因此不能沿用单一速度换算。

@@ -32,9 +32,13 @@ endorsement: ai-candidate
 
 [配置与排队](../notes/storage-latency-and-slo.md#configuration-and-queueing)将引擎比较接到服务负载：先匹配历史版本的分块 prefill，再分开小吞吐缺口与累积 TTFT；不把旧版本比较当当前排名。
 
+[单点校准与容量](../notes/storage-latency-and-slo.md#single-point-calibration)把预测接到这条路径上。混合注意力要分别给滑窗和全注意力留空间，前缀缓存开关还可能改变长请求的并行上限。
+
 读完混合状态的分叉与恢复，再看[Flide 验证门槛](../notes/kv-cache-mechanism.md#verification-gates)，先理解执行依赖、head 数值比较和首选容忍条件，再读[固定量化配置的对照](../notes/kv-cache-mechanism.md#quantization-and-validation)，区别同精度执行路径的验收和切换精度的误差。
 
 [四位 KV 的内核与完整请求成本](../notes/kv-cache-optimization.md#four-bit-kernels-and-request-cost)接在表示与访问成本之后：先核软件解码的指令预算和等待重叠，再比较整步解码、实际混合表示容量与完整请求。H200 对照中，容量与 decode TPOT 的改善仍可被 prefill 抵消；质量配置和任务输入输出比例须随结果一起读取。
+
+读完[有限槽的选择](../notes/kv-cache-optimization.md#attention-gates-and-eviction)，可用[分片摘要与最新值](../notes/kv-cache-optimization.md#merged-counts-and-latest-values)检验另一层要求。先从计数损失推出哪些类必在，再追踪同一类的最后一次更新是否随分片保留下来。
 
 ## Live-migration-route
 
@@ -74,6 +78,8 @@ endorsement: ai-candidate
 ## Evidence
 
 **能量与服务目标分支：**理解完整生成链后，读[最终产出token与板卡能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)，先计入被拒draft的验证成本，再在同批量/同模型下比较能耗和平均时延。静态批次均值不替代逐请求尾部、质量或线上到达负载。
+
+再从[单步与累计成本](../notes/kv-cache-mechanism.md#cost)读到[缓存历史的增量能量](../notes/kv-cache-mechanism.md#cached-context-energy)。比较固定回复长度下的从头预填、零历史命中和长历史命中，区分历史增量占比和整次调用降幅。
 
 [请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)在确定硬件与总能量范围之后，解释什么时候可按使用者等分共享步骤或前缀块。连续批子集可能发生不同的执行步骤，归属证据需检查实际调度重放。
 

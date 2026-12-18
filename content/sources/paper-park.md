@@ -28,3 +28,7 @@ Sentao Miao、Tianjiao Nie、Yuan Zhou、Song Yuan、Yuanwei Lu、Yibo Zhu，*Ro
 ## Support-and-limits
 
 支持[联合路由与保留解释](../notes/kv-cache-optimization.md#joint-routing-and-retention)，增加既有寿命/可访问性之后的控制策略和两层比较。两负载的已完成会话长度统计来自 PARK 自己的轨迹，不可据此声称所有方案经过同样的实际轨迹。128 GPU 的 scale 展示不构成同对照的线性加速定理。本轮不据吞吐判断任务质量、完整会话 SLO、外生冲击恢复或净能耗；12-04 先核明确实现和同轨迹的任务/请求/会话完成原件。研究与启发价值高，原测量证据可靠性中。
+
+## Version-boundary
+
+2026-12-18 补记 [v2](https://arxiv.org/abs/2611.34584v2)，该版于 2026-12-10 15:48:29 UTC 提交。仅比较两版题录和摘要。v1 的一步迁移前瞻与五条基线，在 v2 摘要中改述为多轮折扣出价与七条基线。16 张 H200 上相对最强基线的吞吐增幅，SWE 从 24.2% 改报 22.3%，Terminal-Bench 从 40.0% 改报 36.9%。参照集合已变，尚未核对 v2 正文、具体基线与日志，增幅变化本身不足以判定方法退步。[联合路由与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)中的结果仍对应 v1。

@@ -56,6 +56,8 @@ Table V 的 Qwen/vLLM、45.4 秒期限给出一个具体坏选择窗口。flatte
 
 ## Links-and-open-questions
 
+选定按时标准之前，先检查[首块到达与完整交付](storage-latency-and-slo.md#response-chunks-and-completion)。同一计时程序在流式与非流式接口上会记录不同事件。该基线对照提示了分数失真的另一种来源，尚无逐候选数据表明它会造成这里定义的选择损失。
+
 [完整服务目标](storage-latency-and-slo.md)是前置：先定义任务正确且按时，才有候选选择的价值尺度。[近并列与输出约定](numerical-conditioning-and-stability.md#near-ties-and-output-contracts)提供结构类比：报告单个赢家或一个集合会改变允许的结果与分母；这里是部署选择，那里是数值预测，并非同一经验规律。
 
 本解释补充[基础验证问题](../questions/foundations-validation.md)，未关闭其真实负载与部署缺口。下一次 2026-12-14 只在原冻结材料、逐任务结果或固定新运行可核时推进，并将实际打破并列规则作为评估对象。
