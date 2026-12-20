@@ -918,3 +918,30 @@ C 最近三次为空间导航、物理海洋学和首次进入的古气候学。
 | ANN、BDRS、专家分层、本日排程与记忆审计 | 深读预算给了可直接检查的原始数据、数学证明和同基线对照。上述项目本次未核证明、排程重建或原日志。 | 2026-12-25，取得原件或分配正文预算时复评。 |
 
 C 最近三次为物理海洋学、古气候学、强引力透镜时延宇宙学。今天在既有天文学地图增加独立分支。历史速度标尺与透镜仅有参数乘积的代数结构相似。12 月 21–24 日既有排期保留，含 22 日进化、23 日免疫、24 日昼夜节律。25 日电化学、28 日嗅觉、29 日光合、30 日膜融合、31 日拍卖以及 2027 年 1 月 1 日古 DNA、4 日激光冷却、5 日空间导航、6 日海流、7 日冰芯仍按原定日期复评。没有新增明确反馈，不调整长期主题权重。
+
+## 2026-12-21 · 新批次与五项候选
+
+[上一批 #36](https://github.com/fsyv/fsyv.github.io/pull/36) 已合并，原清单保存在[最后一次提交](https://github.com/fsyv/fsyv.github.io/blob/28a3b3997c2b17abe538c7ff41f8b3831bbb556e/research/review.md)。从核对过的 3d9817a 开始新批次。[当天晨报](../digests/2026-12-21.md)与[决定清单](../review.md)采用相同顺序。读到的版本与原件见[来源记录](sources.md)，失败及复算见[当日回执](runs/2026-12-21.md)。
+
+| 方向 | 今日进展与空缺 | 复评日与可推进条件 |
+| --- | --- | --- |
+| [缓存学习的明确追问](../../content/questions/greedy-value-improvement.md) | 回访预印本、作者目录、期刊和代码入口。仍缺可归属的实现，未核终止条件、重置和终端价值。维持研究中，原有排序解释不重写。 | 2026-12-28，仅沿有作者归属的程序、可比对的正式全文或实质修订推进，有新入口可提前。 |
+| [追加词元](../../content/notes/kv-cache-optimization.md#attention-after-append) | B1 补出相同输出下分母误差的可见条件及固定字节上限的对照。教师强制分布差异不能替代真实任务。 | 2026-12-28，核相同提示、精度分配及自由生成任务的配对日志，单查 32K 反向格。 |
+| [清理时机](../../content/notes/kv-cache-optimization.md#when-to-edit-cached-history) | B2 把共同费用与保留、改写的差价分开。计价与引擎的缓存常驻条件不同。 | 2026-12-28，找相同到达顺序的重复测量和逐请求逐出记录，区分命中口径。 |
+| [建筑声学](../../content/maps/room-acoustics.md) | C1 首次覆盖，比较吸声面积相等时的频带、声源与反射路径。单室重复测点不能替代独立重装或跨房间试验。 | 2027-01-11，复评独立重装与不同几何下的低频反向。 |
+| [联合路由](../../content/notes/kv-cache-optimization.md#routing-without-switching) | A1 由两版摘要推进到实际分母、保留参数和回访行为。更换准入和路由仍混合多项因素。 | 2026-12-28，限定固定版本同输入、仅调整出价或保留上限的对照，核完整会话和任务成功。 |
+| [首次重复与终局](../../content/notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners) | A2 完成五节点条件胜率，包含同票数、同记忆年龄和同标签边际的比较。未验证一般拓扑。 | 2026-12-28，考察去自环或不等度抽样时的状态合并条件，避免只增加一个规模。 |
+| [前缀抖动](../../content/notes/session-cache-pressure-and-metastability.md)和[贡献来源](../../content/maps/knowledge-practice.md) | 新编号扩展与旧作补见只核摘要和题录。深读预算优先可复算的同预算对照和实际成本。 | 2026-12-28，核前者的多副本干预和后者的人工判断审计实例。 |
+
+### 其余到期问题
+
+以下为库内复评，没有据此推断外部没有新证据。有限阅读优先给既有追问、已确认有新版的 PARK 和可独立验证的有限对象。以下各项于 2026-12-28 再评，原件或固定算例提前可得时再推进。
+
+- [迁移](../../content/questions/storage-migration-evaluation.md)、[来源](../../content/questions/storage-source-evidence.md)和[跨层评价](../../content/questions/web3-evaluation-evidence.md)仍分别缺 Rocksteady 的固定版本运行、原多源材料与冷热计费澄清、完整同口径的跨层实验。B2 的输入计费不补足这些缺口。
+- [直存](../../content/notes/kv-cache-optimization.md#application-result-validation)与[剪枝](../../content/notes/depth-pruning-and-repair.md)需要同请求的完成字节、延迟错误和输出记录，以及可归属的修复工件和部署代价。未做设备运行。
+- [投机能耗](../../content/notes/storage-latency-and-slo.md#accepted-tokens-and-energy)与[请求归属](../../content/notes/storage-latency-and-slo.md#request-energy-attribution)都缺同请求的预填起止、固定背景和量测日志。不能由生成速率推算。
+- [收尾](../../content/notes/storage-latency-and-slo.md#batch-completion-and-environment)、[取消](../../content/notes/storage-latency-and-slo.md#cancellation-and-reclamation)、[传输](../../content/notes/prefill-layer-slicing-and-transport-granularity.md)和[部署选择](../../content/notes/benchmark-fidelity-and-deployment-choice.md)仍需对应的同样本收尾轨迹、释放事件、整会话计时和冻结部署明细。
+- [任务级评估](../../content/notes/adaptive-validation-and-holdout-reuse.md#task-clusters-and-predictable-depth)与[扩容](../../content/notes/storage-latency-and-slo.md#scale-out-bandwidth-and-joint-success)需要真实成本和生成依赖、原实现和带宽改变时逐请求得失。PicoVMs、NOAH 尚未核回放和证明，EdgeEnergyBench 仍缺能澄清时间差的题录。
+- [地球物理](../../content/maps/geophysics-and-inverse-evidence.md)、[形态发生](../../content/maps/morphogenesis-and-spatial-dynamics.md)与[电生理](../../content/maps/electrophysiology-and-dynamic-models.md)分别缺独立磁年代和跨脊剖面、稳定图样与物质测量、相同速率下的图 12 对照。[非线性预测](../../content/maps/nonlinear-dynamics-and-predictability.md)已到三周复评点，高精度积分和步长对照留待固定误差范数与时窗后开展，今天计算预算用于概率终局。
+
+C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 月 22–25 日原有复评保留，包括进化、免疫、昼夜节律、电化学。12 月 28–31 日嗅觉、光合、膜融合、拍卖，2027 年 1 月 1 日古 DNA、4–8 日激光冷却、空间编码、海流、冰芯和强透镜的轮换不变。[历史意见](../feedback/2026-12-21.md)不重复计入新决定。

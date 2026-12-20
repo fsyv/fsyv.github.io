@@ -1008,3 +1008,21 @@ B 的五项均补查 12 月 16 日公告。三项首次提交在本周窗口内�
 | Chen 等 [TDC-Cache](../../content/sources/published-tdc-cache-2025.md) · arxiv:2512.09961，doi:10.1109/tmc.2025.3643947 | 2025-12-10 02:52:41 UTC 首提，题录仍为 v1。回查[正式入口](https://ieeexplore.ieee.org/document/11300725/)、题名及公开仓库线索。 | 研究价值高，直接对应历史追问。启发增量低。题录可靠性高，未取得正式全文或可归属的实现，未审程序行为。 |
 
 动态监测四项均为本周内首提、上次截止前已提交的预印本，补查了 12 月 16、17 日公告。没有按公告日期推定期刊发表。首次看到的旧作和历史问题回访单列。选择范围、受阻入口及复算见[当日运行记录](runs/2026-12-18.md)。
+
+## 2026-12-21 · 追加误差、编辑成本、声场、路由与记忆
+
+沿用合并后的账本。按研究对象去重后共九项。PARK 两版各占一次限定深读，两个编号的前缀抖动研究按同一谱系记录。日期为原件所列日期，预印本时间为 UTC。本次发现日为 12 月 21 日，回访另注首次读取。初筛网页和同一研究的出版目录按用途随该项列出。
+
+| 研究及标识 | 时间与本轮阅读范围 | 增量、证据与取舍 |
+| --- | --- | --- |
+| Jun He、Deying Yu [Beyond Static Fidelity](../../content/sources/paper-append-observational-distortion.md) · [arxiv:2612.27765v1](https://arxiv.org/abs/2612.27765v1) | 12-17 02:17:16 首提，12-18 公告。第 2 页式 (1)–(3)、第 6–7 页式 (21)–(23) 及优化范围、第 9–12 页图 3、表 II 和结果段。 | B1 研究价值高，在同一字节上限下比较压缩目标。启发价值高，当前加权平均会隐藏追加时所需的分母。代数可靠性高，实测可靠性中。没有重跑模型、复算原始日志或核尽所引先行工作。 |
+| Haoxuan Jia 等 [Mark Now, Sweep Later](../../content/sources/paper-lazysweep.md) · [arxiv:2612.28038v1](https://arxiv.org/abs/2612.28038v1) | 12-17 06:49:19 首提，12-18 公告。第 3–5 页第 2、3 节相关段，附录 A.1 引理 1，第 9–11 页并发对照和局限，附录 B、C 表 7–8。 | B2 研究价值高，增加编辑时机和失效后缀的计价。启发价值高，缩短提示、节约账单和减少引擎时间可以给出不同排序。固定序列分解可靠性高，单机测量中，未复跑。 |
+| Bartlomiej Chojnacki [小听音室的吸声位置与声源](../../content/sources/chojnacki-absorber-placement-2026.md) · [doi:10.3390/ma19214513](https://doi.org/10.3390/ma19214513) | 2026-10-27 正刊，首读旧作。导言节选、第 2.1–2.6 节及表 1、第 3.1、3.3 与 3.5 节图 6、8、第 4–5 节和数据声明。 | C1 研究价值中，同量同类墙面的直接比较。启发价值高，低频衰减可与平均值或早晚能量比方向相反。表内差值可靠性高，单间效果外推中，未重算原脉冲响应。 |
+| Jose Cucharero、Tuomas Hänninen、Tapio Lokki [模拟教室中的材料布置](../../content/sources/cucharero-absorber-placement-2019.md) · [doi:10.3390/acoustics1030038](https://doi.org/10.3390/acoustics1030038) | 2019-08-07 正刊，首读旧作。第 1–2、3.2、4.2、5 节和附录 B 指定段落，图 3–5、A2。[版本页](https://www.mdpi.com/2624-599X/1/3/38/notes)的 2026-08-16 HTML 更新未注明内容变化。 | C1 研究价值中，改变声场后重比位置。启发价值高，原来重要的反射路径可以因扩散而减弱。趋势可靠性中，图读小差异不作显著性检验，未测听者偏好。 |
+| Sentao Miao 等 [PARK](../../content/sources/paper-park.md) · arxiv:2611.34584 | [v1](https://arxiv.org/html/2611.34584v1) 11-25 15:45:44 首提、11-27 首读，[v2](https://arxiv.org/html/2611.34584v2) 12-10 15:48:29 提交，12-18 补见摘要。今日各读第 5.3、6.1–6.3、10.1–10.2 节指定段落，含算法 2、两版表 4 和参数表 7、8。 | A1 研究及启发价值均高。补齐 16 卡对照的分母和同一保留规则下的准入与路由比较。表值可靠性高，实机外推中。不能从两版汇总数判定出价变更的单独效果。 |
+| Niccolò D’Archivio 等 [DéjàVu](../../content/sources/paper-dejavu-plurality.md) · [arxiv:2611.34534v1](https://arxiv.org/html/2611.34534v1) | 11-25 15:17:53 首提，11-30 首读，12-14 推进三节点。今日仅定位题录及第 3 节同步更新规则。五节点计算为 AI 新推导。 | A2 研究价值中，补上更大有限模型。启发价值高，固定票数和年龄仍能反转条件终局胜负。有限计算可靠性高，独立整数界与有理方程相符，不重证渐近定理。 |
+| Jinyu Chen 等 [TDC-Cache](../../content/sources/published-tdc-cache-2025.md) · [arxiv:2512.09961](https://arxiv.org/abs/2512.09961)，[doi:10.1109/tmc.2025.3643947](https://doi.org/10.1109/TMC.2025.3643947) | 2025-12-10 02:52:41 首提，仍见 v1。[Taotao Wang 的发表目录](https://ttwang-szu.github.io/)第 14 项列 2025 年 12 月 Early Access，[UNSW 目录](https://research.unsw.edu.au/people/professor-wei-zhang/publications?page=0&type=journalarticles)列 2026 年正式卷页。未核首次上线日。 | 研究价值高，回应原追问，启发增量低。题录可靠性高，期刊正文受限，未定位可归属代码。终止、重置和终端价值尚无执行证据，不另列发现。 |
+| Akshat Valse、Mahdi Samani、Ali Jannesari [Prefix-Cache Thrashing](https://arxiv.org/abs/2612.29390v1) · arxiv:2612.29390 | 12-17 18:50:32 首提，12-18 公告。仅题录、摘要与 Comments。作者标明替代并扩展 [arxiv:2611.08902v1](https://arxiv.org/abs/2611.08902v1)，旧编号 11-06 02:44:08 首提。 | 研究价值高，接[会话缓存压力](../../content/notes/session-cache-pressure-and-metastability.md)。启发价值高，可检验多副本准入。版本关系可靠性高，新增模型和门控效果未核，效果证据低，暂缓。 |
+| Jingxian Su、Wenli Yang、Byeong Ho Kang [Matrica](https://arxiv.org/abs/2612.29143v1) · arxiv:2612.29143 | 12-18 公告，v1 题录为 10-08 09:11:32，早于窗口，列为补见旧作。仅读题录和摘要。 | 研究及启发价值中，建议将资料、流程和人工判断分开。题录可靠性高，未核工作流及效果，证据低，暂不修改[知识实践](../../content/maps/knowledge-practice.md)。 |
+
+本轮动态包含新预印本、另编号扩展和补见旧作，没有把公告日用作期刊发表日。检索窗口、遗漏、复算及运行状态见[当日回执](runs/2026-12-21.md)。
