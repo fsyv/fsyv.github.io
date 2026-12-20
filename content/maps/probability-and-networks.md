@@ -77,4 +77,6 @@ endorsement: ai-candidate
 
 ## Repetition-memory-and-consensus
 
-[首次重复、群体意见与隐藏记忆](../notes/repetition-memory-and-plurality-consensus.md)在拓扑生成之后另开动态分支。先理解每轮一个观察、重复就采纳并清空的规则，再看两轮平方放大的条件比例，最后用同票数不同记忆的四节点反例检查状态闭合。再读[三节点有限终局](../notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities)，按条件采纳、第二轮群体份额、最终胜率的顺序核算，并用完整意见—记忆状态求吸收。作者的初始多数收敛界只对同步完全图等条件；有限例也不是任意网络或账本的安全保证。
+在拓扑生成之后，先读[首次重复共识](../notes/repetition-memory-and-plurality-consensus.md)的同步抽样规则，理解两轮平方放大的条件，再用四节点反例检验票数能否决定下一步分布。[三节点有限终局](../notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities)用意见与记忆配对求吸收，区分条件采纳概率、群体份额和最终胜率。
+
+最后比较[五节点的两种记忆](../notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners)，看相同公开历史下，知道记忆内容为何能改变对赢家的预测。只看分组统计量能把终局预测误差控制到多小，仍是开放问题。这里依赖带自环的同步完全图，有限例不给出任意网络或账本的安全保证。
