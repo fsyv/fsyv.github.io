@@ -38,6 +38,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [电生理与动力学模型](electrophysiology-and-dynamic-models.md) | 固定电压识别的离子动力学怎样预测自由膜兴奋，预测为何不等于分子识别？ |
 | [晶体学与结构推断](crystallography-and-structural-inference.md) | 衍射位置怎样约束周期，强度又能区分哪些胞内排列？ |
 | [生化与酶动力学](biochemistry-and-enzyme-kinetics.md) | 饱和速率怎样由持续通量产生，相同曲线为何不唯一识别结合与解离？ |
+| [房间声学](room-acoustics.md) | 同量吸声材料换位置，频带、声源和扩散条件怎样改变对混响的判断？ |
 | [波动光学与成像](wave-optics-and-imaging.md) | 有限孔径怎样形成像，谷、旁瓣与光量怎样限定分辨判据？ |
 | [量子相关与实验检验](quantum-correlations-and-tests.md) | 局域模型怎样约束共同试次，缺测筛选与事件就绪怎样改变检验？ |
 | [非线性动力学与可预报性](nonlinear-dynamics-and-predictability.md) | 确定性和耗散为何仍可容纳初值分离，精度怎样约束条件预测期限？ |
