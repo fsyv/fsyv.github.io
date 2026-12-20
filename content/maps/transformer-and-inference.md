@@ -65,13 +65,13 @@ endorsement: ai-candidate
 
 [WorldPager相似性与画质](../notes/kv-cache-optimization.md#revisit-similarity-and-quality)补充预测预取分支：归一LPIPS保留率超100%仍可伴随画质下降，须保留指标、分母、开发/测试和位宽条件。
 
-[归一化门控与 KV 淘汰](../notes/kv-cache-optimization.md#attention-gates-and-eviction)接在容量优化之后。先检查连续训练能否保留原样的稠密注意力，再区分头内排序、推理槽数与头间分配。分数对照仅覆盖来源中的模型和负载。
+[归一化门控与 KV 淘汰](../notes/kv-cache-optimization.md#attention-gates-and-eviction)接在容量优化之后。先检查连续训练能否保留原样的稠密注意力，再区分头内排序、推理槽数与头间分配。接着看[追加词元后的输出](../notes/kv-cache-optimization.md#attention-after-append)，检验整行同乘可以约掉的条件为何随新词元加入而改变，再区分固定查询下的代数反例和多步预测分布的实测。
 
 [掩码扩散的批量校验](../notes/masked-diffusion-speculative-simulation.md)是独立解码分支。先理解条件抽样，再区分预抽时钟与按序提交。相对于选定 CTMC 保持轨迹分布之后，再分别核目标串行调用数、单批成本和墙钟。
 
 读完驻留和[会话缓存压力反馈](../notes/session-cache-pressure-and-metastability.md)后，可以沿两条证据路径比较会话边界。[缓存生命周期与共享](../notes/kv-cache-optimization.md#session-lifecycle-and-sharing)先用块的读者身份辨认潜在寿命，再用轨迹判断回收信号。[客户端控制与完整会话验收](../notes/session-cache-pressure-and-metastability.md#client-gate-and-session-completion)再把等待队列清空、完成所有轮次和用户等待分别记账。
 
-**模型变更、路由与上下文编辑分支：**先读[跨权重移植](../notes/kv-cache-mechanism.md#cross-checkpoint-reuse)，区分缓存格式、任务得分、行为一致和同版本恢复。再读[用目标权重提前预填](../notes/kv-cache-optimization.md#routing-and-native-prefill)，比较目标原生状态的提前计算、缓存存续及对正在解码的普通流量的影响。随后读[失效 KV 提案与精确验证](../notes/kv-cache-optimization.md#invalidated-kv-and-verification)，理解第三种路径怎样将旧状态限制在草稿，并用同传输消融衡量解码余量的收益。
+**模型变更、路由与上下文编辑分支：**先读[跨权重移植](../notes/kv-cache-mechanism.md#cross-checkpoint-reuse)，区分缓存格式、任务得分、行为一致和同版本恢复。再读[用目标权重提前预填](../notes/kv-cache-optimization.md#routing-and-native-prefill)，比较目标原生状态的提前计算、缓存存续及对正在解码的普通流量的影响。随后读[失效 KV 提案与精确验证](../notes/kv-cache-optimization.md#invalidated-kv-and-verification)，理解第三种路径怎样将旧状态限制在草稿，并用同传输消融衡量解码余量的收益。若改写时机可选，再算[保留旧词元与重读后缀的费用](../notes/kv-cache-optimization.md#when-to-edit-cached-history)，对照容量不足时的实际命中和运行时间。
 
 [工具调度与批次收尾](../notes/storage-latency-and-slo.md#batch-completion-and-environment)把工具期从会话容量问题推进到固定任务集。读法是先分开在场样本与同时运行的工具，再用批总时长、末段区间与终止语义判断调度效果。
 
@@ -95,7 +95,7 @@ endorsement: ai-candidate
 
 ## Joint-control-route
 
-在会话寿命与路由可访问性之后，读[联合路由、准入与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)：先用每字节和有效占用时间理解控制取舍，再读单副本保留消融与双副本整组比较。精确 LP 策略的渐近保证与实际 PARK 的启发控制分开，吞吐不替代会话成功与恢复。
+在会话寿命与路由可访问性之后，读[联合路由、准入与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)：先用每字节和有效占用时间理解控制取舍，再读单副本保留消融与双副本整组比较。将精确 LP 策略的渐近保证与实际 PARK 的启发式控制分开。随后读[v2 的回访与换端对照](../notes/kv-cache-optimization.md#routing-without-switching)，区分可以换副本、实际换过副本与吞吐来源。会话成功与恢复仍需另验。
 
 ## Prefill-and-network-scheduling
 
