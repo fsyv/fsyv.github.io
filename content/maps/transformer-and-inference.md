@@ -121,3 +121,7 @@ endorsement: ai-candidate
 在[静态四位内核](../notes/kv-cache-optimization.md#four-bit-kernels-and-request-cost)之后，读[运行时降位与验证后提交](../notes/kv-cache-optimization.md#dynamic-precision-and-output-commit)：先问位平面是否真正归还整块，再问临时token何时成为对外输出，最后核联合请求SLO与质量。指定INT8路径的逐位参照不替代BF16或跨厂商保证。
 
 在[混合检查点](../notes/kv-cache-optimization.md#hybrid-checkpoints)之后，读[恢复集合的条件价值](../notes/kv-cache-optimization.md#conditional-value-of-recovery-sets)：先确定哪些对象共同构成有效恢复点，再按当前保留集合和所在层级计算边际费用；最长前缀、单块热度和最便宜恢复路径不必相同。
+
+再看[下一轮到达前的检查点选择](../notes/kv-cache-optimization.md#checkpoint-choice-before-arrival)。当续写和改写能匹配的边界不同，先判断每个状态能恢复哪些请求，再用回载成本计算各自能省下多少重算。
+
+当许多会话共享内存池时，转到[恢复需求与会话准入](../notes/session-cache-pressure-and-metastability.md#recovery-obligations)。先按共享的 KV 前缀和逐点保存的循环状态计算所需页数，再看提前缩短保护范围如何改变并发量。

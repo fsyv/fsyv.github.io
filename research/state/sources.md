@@ -1026,3 +1026,20 @@ B 的五项均补查 12 月 16 日公告。三项首次提交在本周窗口内�
 | Jingxian Su、Wenli Yang、Byeong Ho Kang [Matrica](https://arxiv.org/abs/2612.29143v1) · arxiv:2612.29143 | 12-18 公告，v1 题录为 10-08 09:11:32，早于窗口，列为补见旧作。仅读题录和摘要。 | 研究及启发价值中，建议将资料、流程和人工判断分开。题录可靠性高，未核工作流及效果，证据低，暂不修改[知识实践](../../content/maps/knowledge-practice.md)。 |
 
 本轮动态包含新预印本、另编号扩展和补见旧作，没有把公告日用作期刊发表日。检索窗口、遗漏、复算及运行状态见[当日回执](runs/2026-12-21.md)。
+
+## 2026-12-22 · 年轮对齐、恢复需求、时序损耗与同半径下降
+
+新增及回访共十个研究对象。A 三项，B 五项，C 两项。预印本按 UTC 首提时间记录，版本均为 v1。B 的五项都在 12 月 21 日公告，四项窗口内首提，另有一项 11 月旧稿。C 两项为今天初读的旧作。订正、作者代码目录和图表工作簿随所属研究记录。检索与限定深读计数见[当日回执](runs/2026-12-22.md)。
+
+| 研究及标识 | 发表、版本及实际读取 | 增量、评价与取舍 |
+| --- | --- | --- |
+| Margot Kuitems 等 [Evidence for European presence in the Americas in AD 1021](../../content/sources/paper-kuitems-norse-timber-1021.md) · [doi:10.1038/s41586-021-03972-8](https://www.nature.com/articles/s41586-021-03972-8) | 2021-10-20 在线，2022-01-20 卷期。第 388–390 页相关段落、图 1–2、方法、扩展图 2、5、6 图注与图 7、图 2 的三张工作表。另核 [LAM1021](https://github.com/mwdee/LAM1021) 根目录和说明。 | C1 研究价值高，有了用年距约束检验末圈的实际案例。启发高，区分最佳值、未排除年份与人类活动。表值和指定列的代入可靠性高，归因中。未复现检验值，未确定程序用列。 |
+| Ulf Büntgen 等 [Tree rings reveal globally coherent signature of cosmogenic radiocarbon events in 774 and 993 CE](../../content/sources/paper-buentgen-radiocarbon-events.md) · [doi:10.1038/s41467-018-06036-0](https://www.nature.com/articles/s41467-018-06036-0) | 2018-09-06 正刊，2018-12-17 [订正](https://doi.org/10.1038/s41467-018-07636-6)仅改数据入口。第 2–5 页图 1–3、结果、讨论开头及方法指定段落。 | C1 研究价值高，核年表出处和两个时段的不同样本数。启发高，跨站同时变化不保证每棵树都易对齐。年表取样可靠性高，未重做交叉定年和实验测量。 |
+| Shanfeng Huang 等 [Obligo](../../content/sources/paper-obligo.md) · [arxiv:2612.30793](https://arxiv.org/abs/2612.30793v1) | 12-18 13:53:08，初读第 3–8 页第 2.1、3.1–3.4、4.1、4.3–4.4 节指定段落和表 3，附录 A 命题 3、表 6、A.3，附录 D.3 表 17。 | B1 研究价值高，给出同负载内的准入和保护对照。启发高，物理回收与未来预算可以分离。表值可靠性高，系统外推中。未重放硬件或核任务结果。 |
+| Yi Pan 等 [Premix](../../content/sources/paper-premix.md) · [arxiv:2612.17776](https://arxiv.org/html/2612.17776v1) | 12-10 23:24:48，12-15 首读。复读第 3 节定义 2、定价、命题 2 和图 7，第 4.2–4.3 节式 (1)、算法 1–2 与调度提示，附录 C 的离线问题、约束、目标及解法段落。 | A2 研究价值高，固定极小对象集合独验下一次恢复的期望成本。启发高，更贵的回载会改变应保留的状态。条件推导可靠性高，未实测调度、预取和长期回报。 |
+| Sonja Wogrin、Luca Santosuosso [储能时间聚合](../../content/sources/paper-storage-exact-time-aggregation.md) · [arxiv:2612.07609](https://arxiv.org/html/2612.07609v1) | 12-04 15:01:57，12-08 首读。仅定位原有第 II-A 节式 (1a)–(1h) 及题录。 | A1 研究价值高，明确加入自放电后只存均值的误差下界。启发高，同样总供给和单向先后关系仍不足。AI 例及代数可靠性高，未核原时序、对偶解或真实电池。 |
+| Yinlu Wei、Zhihan Zhu、Yong Xia [投影梯度的同半径保证](../../content/sources/paper-projected-gradient-same-radius.md) · [arxiv:2612.29890](https://arxiv.org/abs/2612.29890v1) | 12-18 02:17:48，初读第 3–4 页定理 1、命题 1，第 6 页式 (2.7)–(2.10)，第 8–10 页第 3 节导言、第 3.1 节单步引理及投影处理。 | B2 研究价值高，在有限步后给出可行点的比较。启发高，用净位移确定比较区域。取等例及单步可靠性高，多步中，未独验第 3.2–3.5 节及附录。 |
+| Benqi Liu、Qiming Dai、Zaiwen Wen [双块 ADMM 乘子步长](../../content/sources/paper-admm-multiplier-step.md) · [arxiv:2611.09169](https://arxiv.org/html/2611.09169v1#A3.SS1) | 11-06 08:51:05，11-10 首读。回访附录 C.1、第 3 节式 (3.2)–(3.4)、(3.10)–(3.11)。 | 研究价值高，区分折扣初始化与原近端轨迹。启发中，静止解相对另一中心仍可不平方可和。局部推理可靠性中，整条解析证明未独验，不改端点或另列发现。 |
+| Zhixiang Zhou 等 [Caesura](https://arxiv.org/abs/2612.30744v1) · arxiv:2612.30744 | 11-04 20:37:18 首提，今日补见旧作。仅题录和摘要。 | 研究价值中，启发高。预测释放时间来决定暂停预填，待核队列与首词时限。题录可靠性高，效果证据低，暂缓。 |
+| Jaeyeong Park 等 [Padding-Aware Adaptive Speculative Decoding](https://arxiv.org/abs/2612.31105v1) · arxiv:2612.31105 | 12-18 16:31:53，仅读题录和摘要。 | 研究价值高，启发中。利用固定形状的空位验证草稿，未核逐行数值及外发条件。题录可靠性高，确定性保证证据低，暂缓。 |
+| Juan Paz 等 [Consensus via Generating Sets](https://arxiv.org/abs/2612.29749v1) · arxiv:2612.29749 | 12-17 22:31:00，仅读题录和摘要。 | 研究价值中，启发高。实值加权意见和首次重复后的离散采纳机制不同。未核跨时段影响下界。题录可靠性高，证明证据低，暂缓。 |

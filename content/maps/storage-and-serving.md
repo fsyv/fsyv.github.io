@@ -49,6 +49,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 了解缓存压力后，再读[全未命中下的更新过程](../notes/session-cache-pressure-and-metastability.md#all-miss-renewal)。先数总剩余工作，再看完成会话的构成，避免用陷阱吞吐替代排空阈值。
 
+回到混合模型的[等待期准入](../notes/session-cache-pressure-and-metastability.md#recovery-obligations)，区分回收物理页和缩短恢复计划。对照只追加与频繁改写时的两组消融，再按整个会话的时延目标比较动态准入和固定上限。
+
 [工具并发与批次收尾](../notes/storage-latency-and-slo.md#batch-completion-and-environment)与开放到达的缓存陷阱使用不同负载。先看固定任务集怎样在工具槽位受限时供给推理工作，再区分末任务终止、最后一段的长度以及会话成功。
 
 [服务配置与排队放大](../notes/storage-latency-and-slo.md#configuration-and-queueing)接续端到端目标：先核版本/分块 prefill，再核持续负载与吞吐不足，最后读时延分位数。它说明缓存结构之外的配置如何影响比较，不把残差全部归于单一架构。
@@ -171,3 +173,5 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 [动态位宽与对外提交](../notes/kv-cache-optimization.md#dynamic-precision-and-output-commit)接在物理容量回收与逐请求服务目标之后：整块归还、默认近似和验证后外发分别验收。延迟验证另占host与HBM资源，完整方案的达标提高不能全部归于降位。
 
 [混合恢复集合的条件价值](../notes/kv-cache-optimization.md#conditional-value-of-recovery-sets)接在前缀共享与分层加载之后：必要对象互补、完整恢复点可替代，淘汰费用随其余驻留和所在层级变化。AppendixB的资源增强竞争比与多rank系统实测属于不同证据范围，prefill吞吐不替代完整decode交付。
+
+接着读[只剩一个槽时保留哪个检查点](../notes/kv-cache-optimization.md#checkpoint-choice-before-arrival)，把已知请求的恢复费、对象的分段价格和未知请求的期望节省分开。回载变慢时，即使两个选择都变贵，较少命中的状态也可能更值得留。
