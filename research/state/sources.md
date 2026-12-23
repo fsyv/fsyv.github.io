@@ -1043,3 +1043,21 @@ B 的五项均补查 12 月 16 日公告。三项首次提交在本周窗口内�
 | Zhixiang Zhou 等 [Caesura](https://arxiv.org/abs/2612.30744v1) · arxiv:2612.30744 | 11-04 20:37:18 首提，今日补见旧作。仅题录和摘要。 | 研究价值中，启发高。预测释放时间来决定暂停预填，待核队列与首词时限。题录可靠性高，效果证据低，暂缓。 |
 | Jaeyeong Park 等 [Padding-Aware Adaptive Speculative Decoding](https://arxiv.org/abs/2612.31105v1) · arxiv:2612.31105 | 12-18 16:31:53，仅读题录和摘要。 | 研究价值高，启发中。利用固定形状的空位验证草稿，未核逐行数值及外发条件。题录可靠性高，确定性保证证据低，暂缓。 |
 | Juan Paz 等 [Consensus via Generating Sets](https://arxiv.org/abs/2612.29749v1) · arxiv:2612.29749 | 12-17 22:31:00，仅读题录和摘要。 | 研究价值中，启发高。实值加权意见和首次重复后的离散采纳机制不同。未核跨时段影响下界。题录可靠性高，证明证据低，暂缓。 |
+
+## 2026-12-23 · 两光子判别、六步循环、起声时间、稀疏索引与意见会面
+
+本次首次阅读或按新问题回访十一项。预印本提交时间按 UTC 列出。B 的五项均在 12 月 22 日公告，都是窗口内首提的 v1，未按期刊发表记录。C 的两项旧作共用一页书目，英语数据只计一次。独立复核和同一材料的不同入口不另计。实际投入见[运行回执](runs/2026-12-23.md)。
+
+| 研究与标识 | 版本和实际阅读 | 增量、取舍及可靠性 |
+| --- | --- | --- |
+| Xiao-Ming Lu 等[一源与两源判别](../../content/sources/lu-one-versus-two-2018.md#fixed-location) · doi:10.1038/s41534-018-0114-y，arxiv:1802.02300 | 2018-02-07 v1，2018-12-07 正刊，12-16 首读。复读期刊 Results 的单源设置、模式分选、式 (9)–(14) 附近的矩形孔径和弱光条件分布，核 Discussion 对轴限制。 | A1 研究高，改变主源假设。启发高，用联合分布检验读出丢了什么。条件代数可靠性高，未测实际光学系统。 |
+| Min Tao [乘子松弛的短周期](../../content/sources/paper-tao-short-admm-cycles.md#six-step-data) · arxiv:2612.20876 | 12-13 15:32:36 v1，12-15 12:57:34 v2，12-16 读 v1。补查两版第 3–4 节和附录 A、B 的六步数据，v1 另核迭代、十二步相关式与表。 | A2 研究高，给指定路线可行的步长范围。启发高，改用五维实例分开点列限制和一般限制。两版核对及精确代数可靠性高，未验证最小维数。 |
+| Arthur S. Abramson、Leigh Lisker [西语词首塞音](../../content/sources/abramson-lisker-voice-timing.md) · doi:10.1016/s0095-4470(19)31372-5 | 1973-01 正刊。读第 1–7 页正文、第 8 页相关引文，核图 2–4 与第 4 页表。 | C1 研究高，推进跨母语问题。启发高，辨别曲线横坐标还原为一对声音。表值和有条件推导可靠性高，步距归属中高，机制归因低。 |
+| Leigh Lisker、Arthur S. Abramson [The Voicing Dimension](https://web.archive.org/web/20240622120951id_/https://haskinslabs.org/sites/default/files/files/Reprints/HL0087.pdf) | 1967 年会议、1970 年会议录。萨尔大学本第 563–565 页，Haskins 存档补第 566–567 页图 2–3。 | C1 研究高，确认英语列来源。启发中，分类曲线与发音分布各有含义。人数与图示方向可靠性高，未核两实验录音是否完全相同。 |
+| Chunyang Zhao [FolioKV](../../content/sources/paper-foliokv.md) · arxiv:2612.34721 | 12-21 13:01:34。第 1、2.1–2.3、3.2、4、5.1–5.4、5.7–5.8 节相关段，表 2、3、6、7、12。 | B2 研究高，定位回访时重算的条件。启发高，缩短读取与保留必要状态可以分开验证。表值可靠性高，性能归因中，未核原日志。 |
+| Christos Charalambous [群体意见与沉默](../../content/sources/paper-spiral-of-silence.md) · arxiv:2612.33268 | 12-20 13:53:52。第 II.1–II.5、II.8、III.1–III.4 节相关段与附录 D 两步证明。 | B1 研究高，补齐人数条件。启发高，构成改变首次跨派更新。规则与算例可靠性高，长期证明中，未独立重证所引随机平均定理。 |
+| Yifei Wang 等 [SamePath](https://github.com/Afterglow231/SamePath/tree/f1f9143cef87c12ddc9bfb18794df90e685c90d6) · arxiv:2612.11575 | 回访默认分支，提交时间 12-08 22:41:42，完整目录仍只有许可证、说明和图。 | 研究高，启发增量低。目录事实可靠性高，未见核函数、验收脚本与参考归档，未重读论文。 |
+| Jie Dai 等 [SALT](https://github.com/Dreamer-HIT/SALT/tree/446328744ed569abe510812ddb2cdcb076b88d6d) · arxiv:2612.11196 | 回访默认分支，提交时间 12-07 04:20:17，完整目录仍只有说明。 | 研究高，启发增量低。目录事实可靠性高，未见实现和会话事件，不重复推荐。 |
+| Dongfang Zhao [CertK](https://arxiv.org/abs/2612.31652v1) · arxiv:2612.31652 | 12-18 21:11:46。仅题录和摘要。 | 研究高，启发中。需区分筛选后集合的精确选择和筛选前全集的保证。题录可靠性高，保证证据低，暂缓。 |
+| Chanyoung Moon、Jinwoo Jeong、Jeongseob Ahn [ZipBack](https://arxiv.org/abs/2612.34404v1) · arxiv:2612.34404 | 12-21 09:44:09。仅题录和摘要。 | 研究高，启发中。待分离副本、压缩与容量影响。题录可靠性高，效果证据低，暂缓。 |
+| Jerry Bao [Optimal LLM Scheduling](https://arxiv.org/abs/2612.35423v1) · arxiv:2612.35423 | 12-21 18:30:35。仅题录和摘要。 | 研究高，启发高。待核输出长度是否预知、到达过程及负载极限。题录可靠性高，证明证据低，暂缓。 |

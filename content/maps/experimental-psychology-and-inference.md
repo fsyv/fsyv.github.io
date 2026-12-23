@@ -37,6 +37,8 @@ endorsement: ai-candidate
 
 [音位标注与 ABX 匹配](../notes/phoneme-labels-and-abx-discrimination.md)可独立阅读。先看等步距的合成刺激在边界内外怎样变化，再从单音标注概率建立 ABX 预测，最后用真实匹配结果检验只经过类别的解释。[1957 年原件与勘误位置](../sources/liberman-phoneme-boundary-1957.md)保留两种任务的试次条件。
 
+再读[词首塞音的起声时间](../notes/phoneme-labels-and-abx-discrimination.md#voice-onset-time)，先比较两组听者怎样给同样的时间值分类，再把个体辨别曲线的横坐标还原成两段声音。最后[按三选一规则另算预测](../notes/phoneme-labels-and-abx-discrimination.md#oddity-from-labels)，看判断所需的标签概率和试次配比是否齐备。
+
 ## Connections
 
 与 [分子遗传实验识别](molecular-genetics-and-experimental-inference.md)只有结构类比：单一模型与观察相容仍需替代预测和追加对照，不是同一物理机制或数学模型。与 [知识实践](knowledge-practice.md)仅有尚待验证的设计关系：评价解释组织时，同时看用时、遗漏与顺序熟悉，不能用本实验替代读者研究。
@@ -47,6 +49,6 @@ endorsement: ai-candidate
 
 ## Open
 
-下一步比较修改版同键设计，检查语义竞争、按键促进和词项预测分别如何变化。样本层速度与准确性取舍以及反应方式仍是外推边界。语音分支另待在相同声学维度上比较不同母语的听者或非语音刺激，区分类别形成与额外辨别信息。
+下一步比较修改版同键设计，检查语义竞争、按键促进和词项预测分别如何变化。样本层速度与准确性取舍以及反应方式仍是外推边界。语音分支已有跨母语的汇总标注比较。仍待取得个体逐刺激概率和三选一试次记录，并用匹配的非语音刺激区分类别形成与额外声学线索。
 
 [返回地图入口](_index.md)。

@@ -80,3 +80,7 @@ endorsement: ai-candidate
 在拓扑生成之后，先读[首次重复共识](../notes/repetition-memory-and-plurality-consensus.md)的同步抽样规则，理解两轮平方放大的条件，再用四节点反例检验票数能否决定下一步分布。[三节点有限终局](../notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities)用意见与记忆配对求吸收，区分条件采纳概率、群体份额和最终胜率。
 
 最后比较[五节点的两种记忆](../notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners)，看相同公开历史下，知道记忆内容为何能改变对赢家的预测。只看分组统计量能把终局预测误差控制到多小，仍是开放问题。这里依赖带自环的同步完全图，有限例不给出任意网络或账本的安全保证。
+
+## Group-meetings
+
+再看[群体会面与实数意见](../notes/group-size-and-opinion-consensus.md)。先用样本方差算哪些会面允许人们调整意见，再用[两个六人群体](../notes/group-size-and-opinion-consensus.md#six-people)区分会面机会与人数构成，最后看总人数如何排除多个小簇。若只有部分组合能反复成组，仍需根据实际会面结构检验共识条件。

@@ -26,6 +26,8 @@ endorsement: ai-candidate
 
 在标准KV复用之后，读[混合层完整状态与分支隔离](../notes/kv-cache-mechanism.md#hybrid-state-and-forks)，再读[历史检查点的访问/保留量](../notes/kv-cache-optimization.md#hybrid-checkpoints)。先确认匹配边界可恢复，再决定状态放在哪一层；共享主干还须隔离兄弟分支，精确算术语义与浮点负载不变性分别检查。
 
+[稀疏索引与前缀复用](../notes/kv-cache-mechanism.md#sparse-index-and-prefix-reuse)提供另一种恢复条件。先追踪新查询如何选取历史位置，再判断主机与 GPU 上的哪些副本能安全回收。最后在相同解码器下区分读取变快与免去重算。
+
 [舍入与执行条件](../notes/kv-cache-mechanism.md#rounding-and-execution)接在逻辑依赖与分支隔离之后：先固定随机性身份、输入和批组成，再核归约/舍入边界，最后单独比较容量与调度改变后的请求分组。ExactLoop的有限bitwise实验不等于完整服务任意负载或跨硬件恒同。
 
 [非前缀修复的上下文兼容](../notes/kv-cache-mechanism.md#contextual-compatibility)接在精确前缀与近似复用之后：先区分位置对齐和跨块条件化，再比较插入 full 目标与在当前 reuse 前文重算；条件 Q*、已知目标和 token 预算不能替代总体质量与部署时延。

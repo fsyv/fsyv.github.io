@@ -25,3 +25,9 @@ Xiao-Ming Lu、Hari Krovi、Ranjith Nair、Saikat Guha、Jeffrey H. Shapiro，*Q
 ## Scope
 
 [孔径与两种二元读出](../notes/aperture-shaping-and-resolution-criteria.md#one-versus-two)结合 [Tsang 等的模式投影](tsang-superresolution-2016.md)，把同一判决任务放在两种矩形瞳面下比较。文中给出了测量和判决的依据，本库的两区数值积分、遮挡前后排序及按入射计的推导为 AI 算例。未完整核 Methods、表 2 及前期独立稿，未复现实验或证明一般量子最优性。
+
+## Fixed-location
+
+2026-12-23 复读期刊 Results 中 One source versus two sources、B-SPADE 与式 (9)–(10)，以及 Weak-source model 式 (11)–(14) 附近的条件单光子态与不同时间模式的乘积结构。矩形孔径的模式重叠取决于位置差。原文假设单源位于中点，Discussion 也提到实际对准的问题。
+
+[位置固定但未知的两点算例](../notes/aperture-shaping-and-resolution-criteria.md#fixed-unknown-source)由 AI 改设位置先验、重选匹配模式并推导序列误判率。布局给定时才用独立乘积，最后对整个观测共同的主源位置求平均。半轴积分与三种读出对照均为该算例的结果，未据此推断一般未知位置的仪器极限。

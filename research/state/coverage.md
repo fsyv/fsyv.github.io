@@ -971,3 +971,26 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 - [缓存学习的实现追问](../../content/questions/greedy-value-improvement.md)昨天已回访，暂无新增明确入口。保留 2026-12-28 复评，优先可归属的作者代码或正式全文。未重复解释原有策略排序。
 
 最近三次 C 为强透镜、建筑声学和考古年轮测年。保留 12 月 23–25 日既有排期，包括免疫、昼夜节律和电化学。28–31 日嗅觉、光合、膜融合与拍卖，2027 年 1 月 1 日古 DNA、4–8 日激光冷却、空间编码、海流、冰芯与强透镜，11 日建筑声学按原定回访。[反馈](../feedback/2026-12-22.md)未增加采纳或继续研究意见，未改变长期权重。
+
+## 2026-12-23 · 联合观测、循环轨迹、语音分类、稀疏状态与群体会面
+
+沿用 12 月 21 日的正式批次和基线 3d9817a。[今日晨报](../digests/2026-12-23.md)五项均为候选，[累计清单](../review.md)保留原十项。[反馈](../feedback/2026-12-23.md)没有新决定。
+
+| 方向 | 本次复评及限制 | 下次复评 |
+| --- | --- | --- |
+| [一源与两源](../../content/notes/aperture-shaping-and-resolution-criteria.md#fixed-unknown-source) | A1 将对轴单源改成固定未知两位置，比较相同光子数下三种读出。连续位置和非正交判决仍开放。 | 2026-12-30 固定间距与入射数，核非正交读出和偏轴代价。 |
+| [乘子步长](../../content/notes/two-block-admm-multiplier-step.md#six-step-geometry) | A2 核两版六步数据，推得指定点列界限和另一五维构造。没有证明维数下界。 | 2026-12-30 优先固定其他点列或可验证的更低维限制。12 月 29 日的解析桥梁仍单列。 |
+| [实验语音学](../../content/notes/phoneme-labels-and-abx-discrimination.md#voice-onset-time) | C1 回到 11 月 17 日的语音知觉问题，首次进入跨母语的词首起声时间研究。对照分类与找异，只能用个人原始概率及配对次数检验模型。 | 2026-12-30 复评独立标注与重复方向，2027-01-13 复评非语音刺激和语言经历。 |
+| [动态稀疏索引](../../content/notes/kv-cache-mechanism.md#sparse-index-and-prefix-reuse) | B2 固定解码器区分读取与回收。缺同解码器联合改动和逐请求配对日志。 | 2026-12-30 查齐四种预填配置及原历史，核有效副本和在途引用。 |
+| [群体会面](../../content/notes/group-size-and-opinion-consensus.md) | B1 六人例分开可达与必然，缺部分组别可开会时的长期条件。 | 2026-12-30 先固定一个缺组的会面分布，检查可持久分离的初态。 |
+
+### 到期但未列入晨报的方向
+
+- [跨厂商前向](../../content/notes/certified-summation-and-layout-invariance.md#logical-plan-and-cross-vendor-forward)和 SALT 的默认分支完整目录均未改变，仍缺核函数、验收归档以及准入、退出事件。2026-12-30 复查可归属工件，有可执行版本时提前。
+- [历史增量能耗](../../content/notes/kv-cache-mechanism.md#cached-context-energy)需要固定历史后只改变生成长度的计量。[近似状态与生成量](../../content/notes/approximate-kv-and-generated-work.md)另需同题质量与生成日志。FolioKV 的固定输出计时不能回答这两问。2026-12-30 复评原始事件和计量窗口。
+- [晶体反演](../../content/notes/bragg-diffraction-and-structural-inference.md#paired-data-and-weighted-fit)仍缺同一处理阶段的反射、筛选与联合权重。[遥测](../../content/notes/telemetry-response-and-control-sufficiency.md#hidden-score-and-testing-cost)缺独立阶跃及估计噪声。[输运采样](../../content/notes/transport-budget-and-conditional-entropy.md#multidimensional-sampling-and-budget)缺可检验的生成器与硬约束。[有限评分表](../../content/notes/finite-score-tables-and-sequential-verdicts.md#contract-and-generalization)缺评分身份和重执行约定。本轮 A 优先有具体算例的两个问题，以上只做库内复评，2026-12-30 按列出的证据要求回访。
+- [免疫识别](../../content/maps/immunology-and-recognition.md)只复评历史叙述的证据等级，未取得可独立支持全部概述的原始记录，机制归因保持开放。2026-12-30 复评史料的可追溯性。
+- [12 月 9 日和 16 日的资料](sources.md)中，StayPut、Retrobench 仍缺事件与实际工作负载对照，TierSim、Interlace、KVStripe 仍缺留出负载、复制完成事件及布局成本。本轮深读留给有直接对照或定理边界的新稿，未新查这五项正文。2026-12-30 将这组与 CertK、ZipBack、调度界限一起按工件和可核对条件择优复评。
+- [缓存学习的明确追问](../../content/questions/greedy-value-improvement.md)沿用 12 月 21 日的版本与公开入口核查，2026-12-28 继续按作者实现或正式全文回访。没有把其他缓存论文当成终止处理证据。
+
+最近三次 C 为建筑声学、考古年轮测年、跨母语起声时间。12 月 24 日至 2027 年 1 月 12 日的其余轮换与回访沿用昨日记录。未因无新评论或单次选题调整长期权重。

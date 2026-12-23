@@ -27,7 +27,7 @@ endorsement: ai-candidate
 4. [剪枝与修复的复合目标](../notes/depth-pruning-and-repair.md)：改变允许变换后重新定义目标、搜索空间和实现开销；精确枚举仅消除该空间的搜索遗漏，不保证独立任务质量。前置为[Transformer完整生成链](../notes/transformer-generation.md)中的层结构，以及校准/测试的区别。
 5. [可行性泵与连续投影](../notes/feasibility-pump-and-continuous-projection.md)：在LP证书之后理解连续松弛、舍入与整数外循环，分开单次凸投影收敛、首个整数可行解和原MILP最优性，再检查GPU表示与计时边界。
    熟悉凸性、梯度与欧氏投影后，另读[投影梯度的同半径降幅](../notes/projected-gradient-same-radius.md)。先分清净位移和路径长度，再用单步配方与二维取等例理解球内比较为何不依赖全局最小值。这里的投影作用于一次梯度更新，与可行性泵的绝对距离子问题有不同的假设。
-6. [双块 ADMM 的乘子步长](../notes/two-block-admm-multiplier-step.md)另开连续优化迭代分支。先分开罚参数、两块更新和乘子反馈，再读约束像中的能量证书与投影周期。用[十二周期的有限值反例](../notes/two-block-admm-multiplier-step.md#short-polyhedral-cycle)检验两个子步的次梯度，说明目标达到最优值仍需检查可行性。再读[独立上界见证](../notes/two-block-admm-multiplier-step.md#independent-upper-witness)，理解循环对称、投影法向条件和有理区间怎样验证一个反例，仍与一般收敛下界分开。这一精确算术反例可和第一步的机器误差比较。
+6. [双块 ADMM 的乘子步长](../notes/two-block-admm-multiplier-step.md)另开连续优化迭代分支。先分开罚参数、两块更新和乘子反馈，再读约束像中的能量证书与投影周期。用[十二周期的有限值反例](../notes/two-block-admm-multiplier-step.md#short-polyhedral-cycle)检验两个子步的次梯度，说明目标达到最优值仍需检查可行性。接着读[六步轨迹的条件](../notes/two-block-admm-multiplier-step.md#six-step-geometry)，比较保留函数、只保留点列和另选五维点列时的步长范围。再读[独立上界见证](../notes/two-block-admm-multiplier-step.md#independent-upper-witness)，理解循环对称、投影法向条件和有理区间怎样验证一个反例，仍与一般收敛下界分开。这一精确算术反例可和第一步的机器误差比较。
 7. 回到应用时分别列出“模型假设/可行性证书”和“实际误差/测量证据”，检查两层都有哪些缺口。这些分支尚未建立具体系统中的联合保证。
 
 [机器舍入与执行边界](../notes/kv-cache-mechanism.md#rounding-and-execution)为数值分支增加工程实例：固定批次下保留归约与舍入，和容量变化后的重新分组分别验证；不能用若干请求bit相同替代普遍稳定性证明。

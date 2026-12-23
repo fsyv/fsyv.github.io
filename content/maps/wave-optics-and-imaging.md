@@ -26,6 +26,7 @@ endorsement: ai-candidate
 3. 固定外宽和照度，比较中央遮挡后谷、中心光强、总光量和旁瓣的共同变化。
 4. 用[一源与两源的判决](../notes/aperture-shaping-and-resolution-criteria.md#one-versus-two)把像强度归一化为落点概率。先看两个位置区间的虚警和漏判，再用振幅内积理解匹配模式与正交模式的分选。
 5. 回到[入射光子预算](../notes/aperture-shaping-and-resolution-criteria.md#incident-budget)，将漏失概率纳入平均误判率，检查比较结果是否依赖读出和预算。
+6. 把[主源位置改成固定但未知的左右两点之一](../notes/aperture-shaping-and-resolution-criteria.md#fixed-unknown-source)，先辨认单个光子丢失的信息，再比较两个光子的对称读出、左右半轴与模式分选。
 
 [Rayleigh 原文来源](../sources/rayleigh-optics-resolution-1879.md)保留实际页码、扫描范围和历史判据，不把数字上线日期当原文首发。
 
@@ -35,6 +36,6 @@ endorsement: ai-candidate
 
 ## Open
 
-现有算例固定几何中点，位置两区和居中模式都丢失了左右明暗差。主源位置未知时，完整像素读出和存在对轴误差的模式分选如何识别弱伴星？另一个问题是间距估计的误差怎样随光子数变化，不能用源数判错率直接推断。
+现有两点算例依赖已知的候选位置和全开孔径下的模式正交。若主源可以在连续范围内移动，完整像素读出和存在对轴误差的模式分选如何识别弱伴星？另一个问题是间距估计的误差怎样随光子数变化，不能用源数判错率直接推断。
 
 [返回主题地图](_index.md)。
