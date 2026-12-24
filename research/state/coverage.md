@@ -994,3 +994,24 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 - [缓存学习的明确追问](../../content/questions/greedy-value-improvement.md)沿用 12 月 21 日的版本与公开入口核查，2026-12-28 继续按作者实现或正式全文回访。没有把其他缓存论文当成终止处理证据。
 
 最近三次 C 为建筑声学、考古年轮测年、跨母语起声时间。12 月 24 日至 2027 年 1 月 12 日的其余轮换与回访沿用昨日记录。未因无新评论或单次选题调整长期权重。
+
+## 2026-12-24 · 等待与准入、判决门槛、南极大气化学、版本状态和迟开额度
+
+[本日晨报](../digests/2026-12-24.md)在[批次清单](../review.md)中追加五项，累计二十项均待审。按 12 月 17 日记录和既有轮换复评，保留独立的[反馈](../feedback/2026-12-24.md)、[来源记录](sources.md)和[执行范围](runs/2026-12-24.md)。
+
+| 问题 | 本轮推进与证据缺口 | 下次复评 |
+| --- | --- | --- |
+| [网关等待](../../content/notes/storage-latency-and-slo.md#waiting-and-pool-energy) | B1 将六窗四组电量与双达标率配对。没有固定回退路径，未隔离派单的单次影响。 | 2026-12-31，核逐窗顺序、真实停止条件、服务达标可比的对照。 |
+| [同一轨迹两种问法](../../content/notes/trace-evidence-and-diagnostic-verdicts.md#repeated-verdicts) | A2 读到新对照，核三轮判决与十二份答卷。两条延迟证据的跨措辞差异仍有待解释。 | 2026-12-31，先核 1759 轨迹的两项最大值与窗口，另查固定测量只补判据的对照和留出机器。 |
+| [气团回推](../../content/maps/geophysics-and-inverse-evidence.md#air-mass-transport) | C1 首次进入大气化学。匹配终点不能定位沿途反应。错配算例把偏差和时间联系起来。 | 2027-01-14，按独立示踪物、收紧半径和改用不重叠窗复评。 |
+| [分片后的版本](../../content/notes/kv-cache-optimization.md#latest-value-information) | A1 给出不可回查的状态下界和保留日志的备选索引。固定类别与到达流，尚未测量实际模型上的错误和访问量。 | 2026-12-31，按作者修订、分片级更新真值或回查日志复评。 |
+| [资源占用与迟开](../../content/notes/timestamped-admission-and-prefix-budgets.md#reserving-for-future-arrivals) | B2 核算一次决策最多延迟一个宽作业的信用规则。未核多个释放时钟或按延迟时长收费。 | 2026-12-31，改到达间隔或资源释放条件，查单次决策影响次数。 |
+
+### 其余回访
+
+- [在线判冷](../../content/notes/hotness-fragmentation-and-net-reclaim.md#online-layout-and-control)的 OBASE 提交未变，未新增按实验版本的目标、缺页与净容量证据。Ju 的原表未重取。[单点校准](../../content/notes/storage-latency-and-slo.md#single-point-calibration)定位到作者给出的七行容量记录，尚需匹配关闭缓存时的批量和容量。[沙箱共享](../../content/notes/lineage-sharing-and-sandbox-placement.md)没有定位到可归属的异常恢复或自由搜索工件。2026-12-31 按上述条件回访，出现固定版本可提前。
+- [冷映射](../../content/notes/record-reordering-and-compression-granularity.md)、XM-Sparse、TraCT、Fast Paxos、低精度最小二乘、OS 压缩、成像 ADMM、Episod 和 Willow 复核上次阅读范围。缺首次加载与恢复、物理配置、可见性事件、算法证明、路由对照或写入成本。本轮优先逐题证据和可验证的状态下界，未重查这组正文。2026-12-31 连同 Sluice、意见图极限和 ReplayKV 按问题与原件可读性择优。
+- [生态预警](../../content/maps/ecology-and-dynamics.md)与[昼夜节律](../../content/maps/chronobiology-and-circadian-clocks.md)本轮只作库内复评。前者仍缺口径对应的时间序列和采样元数据，后者仍需区分行为记录与组织平均的证据范围，未据回顾材料添加机制判断。2026-12-31 复评公开观测记录的可追溯性。
+- [历史明确追问](../../content/questions/greedy-value-improvement.md)的数学解释已保留。TDC-Cache 终止、重置与终端价值仍待可归属实现或期刊正文，按 12 月 21 日安排于 2026-12-28 回访，和本日分片问题分别记录。
+
+最近三次 C 是考古年轮、跨母语起声时间和南极大气化学。12 月 25 日电化学，28 日嗅觉，29 日光合，30 日膜融合，31 日拍卖及此后至 1 月 13 日的既定轮换保留。没有根据未回复或单次选题改变长期偏好。

@@ -19,9 +19,15 @@
 | 2026-12-23/C1 | 跨母语的分类交叉点和个体辨别峰有不同含义。LQ 的图 3 要比较同一步距，三选一的标签预测还取决于逐音概率和重复方向。 | [起声时间与分类](../content/notes/phoneme-labels-and-abx-discrimination.md#voice-onset-time)和[找异模型](../content/notes/phoneme-labels-and-abx-discrimination.md#oddity-from-labels)。保留合成条件与样本限制，不据单人峰值裁决机制。 | 待审 |
 | 2026-12-23/B2 | FolioKV 表 6 的三组同解码器比较区分了减少读取开销和避免整段重算。只改回收时第二轮重算从 516,128 降至 4,128 个词元。 | [索引与主缓存的共同有效长度](../content/notes/kv-cache-mechanism.md#sparse-index-and-prefix-reuse)。限给定引擎与四会话单次对照，完整方案在另一长输出负载反慢。 | 待审 |
 | 2026-12-23/B1 | 在同一随机会面规则和方差门槛下，六人四对二不更新，五对一首次全会即统一。 | [六人反例](../content/notes/group-size-and-opinion-consensus.md#six-people)及[总人数条件](../content/notes/group-size-and-opinion-consensus.md#population-condition)。限两派内部各自一致，未确定任意最大会面规模下的最小充分人数。 | 待审 |
+| 2026-12-24/B1 | 四卡 Qwen 六窗对照中，立即启用空卡时 OSR 比 CAP16 多耗 40.45 Wh，两者都可等时少耗 42.14 Wh。 | [忙卡准入与等待](../content/notes/storage-latency-and-slo.md#waiting-and-pool-energy)。限名义负载 0.5、固定输出及全池计量，分开交互效应与已能等待时的实际差额。 | 待审 |
+| 2026-12-24/A2 | 核对作者补发的三轮表。252 组可评分配对里，14 组精确问法全对而日常问法全错，6 组反向。 | [答卷计数和门槛](../content/notes/trace-evidence-and-diagnostic-verdicts.md#repeated-verdicts)。可采纳冻结答卷的重计与两个例子，保留 1759 的最大等待分歧，未据此判断模型内部原因。 | 待审 |
+| 2026-12-24/C1 | 南极 PSC-17 气球首窗按终点分组，两条回归分别用 121、88 对观测。位温错配若随间隔改变，也能产生表观下降。 | [气团配对](../content/notes/antarctic-ozone-and-air-mass-matches.md#following-air)与[错配算例](../content/notes/antarctic-ozone-and-air-mass-matches.md#a-mismatch-example)可分开判断。沿途损失没有定位到终点，示例未估计实际偏差。 | 待审 |
+| 2026-12-24/A1 | 12 类中任选 6 类各写一位值，两槽后片摘要恒空。零差错判断重写和恢复最新值至少需要 10 位和 16 位。 | [独立定长状态的下界](../content/notes/kv-cache-optimization.md#latest-value-information)只约束不能回查的模型。[日志块索引](../content/notes/kv-cache-optimization.md#looking-up-the-log)另计日志与类标识开销。 | 待审 |
+| 2026-12-24/B2 | 五处理器模型中的七轮输入恰好用完前缀界多出的一次迟开。 | [迟开信用和七轮算例](../content/notes/timestamped-admission-and-prefix-budgets.md#reserving-for-future-arrivals)。限给定到达和并行策略，47 与 49 比较同一输入下的两种在线策略，未核完整竞争比证书。 | 待审 |
 
 ## 每日简报源文件
 
+- [2026-12-24](digests/2026-12-24.md)
 - [2026-12-23](digests/2026-12-23.md)
 - [2026-12-22](digests/2026-12-22.md)
 - [2026-12-21](digests/2026-12-21.md)
@@ -36,8 +42,10 @@
 
 [12 月 23 日反馈记录](feedback/2026-12-23.md)没有新增决定。A1 的非正交间距是继续研究建议，独立于当前两点算例的采纳。A2 的两条点列可分开审核。
 
+[12 月 24 日反馈记录](feedback/2026-12-24.md)没有新增决定。A2 建议继续核对同一测量下的措辞与判据。A1 的回查设计和 B1 的派单实验分别判断。以上均未变更历史追问或采纳状态。
+
 ## 验证
 
 [12 月 21 日运行回执](state/runs/2026-12-21.md)按实际进度记录本批候选提交的独立审核与构建。前十项的累计差异以[12 月 22 日运行回执](state/runs/2026-12-22.md)所列提交为准。
 
-本批十五项的审核与构建范围见[12 月 23 日运行回执](state/runs/2026-12-23.md)。
+前十五项的审核与构建范围见[12 月 23 日运行回执](state/runs/2026-12-23.md)。本批二十项的独立复核、构建和交付结果见[12 月 24 日运行回执](state/runs/2026-12-24.md)。

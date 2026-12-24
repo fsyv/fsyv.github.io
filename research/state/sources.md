@@ -1061,3 +1061,22 @@ B 的五项均补查 12 月 16 日公告。三项首次提交在本周窗口内�
 | Dongfang Zhao [CertK](https://arxiv.org/abs/2612.31652v1) · arxiv:2612.31652 | 12-18 21:11:46。仅题录和摘要。 | 研究高，启发中。需区分筛选后集合的精确选择和筛选前全集的保证。题录可靠性高，保证证据低，暂缓。 |
 | Chanyoung Moon、Jinwoo Jeong、Jeongseob Ahn [ZipBack](https://arxiv.org/abs/2612.34404v1) · arxiv:2612.34404 | 12-21 09:44:09。仅题录和摘要。 | 研究高，启发中。待分离副本、压缩与容量影响。题录可靠性高，效果证据低，暂缓。 |
 | Jerry Bao [Optimal LLM Scheduling](https://arxiv.org/abs/2612.35423v1) · arxiv:2612.35423 | 12-21 18:30:35。仅题录和摘要。 | 研究高，启发高。待核输出长度是否预知、到达过程及负载极限。题录可靠性高，证明证据低，暂缓。 |
+
+## 2026-12-24 · 网关等待、问句判决、气团配对、分片更新与宽作业迟开
+
+本日十二项去重对象。A 复读 TALLY，核 TraceAssist 新增对照与原答卷，另核三项已有研究的公开入口。B 五项均为 12 月 23 日公告、24 日发现的 arXiv 第一版，ReplayKV 首提早于监测窗口。C 两份旧文首次进入本库。五项按指定范围深读，另有一项读摘要作背景。版本时间按 UTC 登记。以下分别说明研究价值、启发价值和相应判断的可靠性，实作计数见[回执](runs/2026-12-24.md)。
+
+| 资料与版本 | 发表或变更时间及阅读范围 | 增量、局限与取舍 |
+| --- | --- | --- |
+| Hanbo Ma 等 [When Does Waiting Save Energy in Interactive LLM Serving?](../../content/sources/paper-waiting-and-pool-energy.md) · arxiv:2612.36686 | 12-22 09:59:50 首提。读第 2.1–2.3 节、第 3 节、4.1 开头、4.2 式 (10)、表 2、4、5 与图 5 对应文字、4.4 指定段。 | B1 研究高，交叉比较空卡规则和忙卡准入。启发高，新增观测能改变准入。表值可靠性高，机制归因中，未实测。 |
+| Sneh Patel 等 [TraceAssist](../../content/sources/paper-traceassist.md#paired-records) · arxiv:2612.12143 | 12-07 22:08:07 v1 未改。12-17 16:43:23 工具仓库新增 48 份逐症状对照。读说明、调度延迟表，核全部判决行、冻结表及两条轨迹的 Q40 成稿，未重读论文。 | A2 研究高，核两种问法时数字和判决的关系。启发高，重复错误与措辞变化可交叉检验。配对计数可靠性高，原因中，未核原始事件。 |
+| R. Schofield 等 [Concordiasi 气球观测](../../content/sources/antarctic-ozone-and-air-mass-matches.md#balloon-matches) · doi:10.5194/acp-15-2463-2015 | 2014-09-01 讨论版，2015-03-05 正刊。读第 2463–2470 页摘要、第 1–5 节、表 1–2、图 1–8。 | C1 研究中，引入沿程损失的配对估计。启发高，移动观测仍需验证气团身份。日率原文可靠性高，读图与归因中，日照小时读数和日期差异见来源。 |
+| J. G. Anderson、W. H. Brune、M. H. Proffitt [ER-2 剖面](../../content/sources/antarctic-ozone-and-air-mass-matches.md#aircraft-profile) · doi:10.1029/jd094id09p11465 | 1989-08-30 正刊。Wiley 摘要和 NASA 题录，未获正文。 | C1 背景。研究中，提供 1987 年边界对照。启发高，空间反向变化与沿途变化不同。摘要转述可靠性中，未独核归因。 |
+| Zhihao Peng 等 [TALLY](../../content/sources/paper-tally-retention.md#shard-evaluation) · arxiv:2612.23871 | 12-15 06:55:59 首提，12-17 首读，仍为 v1。复读假设 1、算法 1、3.1–3.2、3.4、第 4 节及附录 B 命题 1 和 6，补核 5.1、5.3–5.5 和表 2–4。 | A1 研究高，量化无回查所需信息。启发高，前片决定要问哪一类。限定下界和枚举可靠性高，真实索引成本未测。 |
+| Aleksandr E. Lyakh [多处理器调度与服务约束](../../content/sources/paper-scheduling-service-constraints.md) · arxiv:2612.36838 | 12-22 11:36:57 首提。读定理 1、第 3–4 节式 (2)–(9)、图 2、表 1、引理 3–5，5.3 引理 8 陈述与证书概述、5.4、6 和 7.1 相关段。 | B2 研究高，动作改变可用容量时重新定义迟开。启发高，按一次行动可能引发的迟开数预留。局部证明可靠性高，一般最优性未复证。 |
+| Achref Rebai、Marco Canini [Sluice](https://arxiv.org/abs/2612.36934v1) · arxiv:2612.36934 | 12-22 12:40:11 首提。仅读题录、摘要与版本。 | 研究高，主机内存布局影响回载。启发高，写回与回载会争用资源。题录可靠性高，效果证据低，未分离布局和排队。 |
+| Alina Dubovskaya、Mason A. Porter [Bounded-confidence opinion dynamics on graphons](https://arxiv.org/abs/2612.35091v1) · arxiv:2612.35091 | 12-21 16:04:24 首提。仅读题录、摘要与版本。 | 研究中，成对意见规则有别于六人会面。启发高，需核初态、度函数和稀疏极限。题录可靠性高，理论证据低。 |
+| Kareem Fareed [ReplayKV](https://arxiv.org/abs/2612.35550v1) · arxiv:2612.35550 | 06-10 20:25:38 首提，本周补见旧稿。仅读题录、摘要与版本。 | 研究中，按词元流建索引。启发中，需核索引总成本和任务范围。题录可靠性高，性能证据低，不能补齐 FolioKV 的前缀对照。 |
+| Qibin Gu [ForkTide](../../content/sources/paper-forktide.md) · arxiv:2612.01191 | 12-01 07:40:08 首提，仍为 v1。复核版本、题名及公开仓库名称、描述和说明的检索结果。 | 研究高，关注异常恢复和自由搜索的成功记录。启发增量低，版本可靠性高，仍未定位可归属实现。 |
+| Vinay Banakar 等 [OBASE](../../content/sources/paper-obase.md) · arxiv:2603.00378 | 02-27 v1，08-05 v2。核题录及[作者仓库](https://github.com/WiscADSL/obase/tree/2daa2ee1dcd3456ca5cb6d67defc7930cc84a867)默认分支和目录完整性，仍为 07-20 提交。 | 研究高，涉及逐窗阈值和净回收。启发增量低，版本可靠性高。无新提交，未重读旧实现。 |
+| Yasmin Moslem、John D. Kelleher [服务时延校准](../../content/sources/paper-llm-latency-extrapolation.md) · arxiv:2612.25078 | 12-15 18:38:29 首提，仍为 v1。核作者仓库 12-21 16:11:04 提交的目录及[第 5 批 radix 表](https://github.com/ymoslem/ServeRoofline/blob/eca31007137442fc1ad2a2077d73c97a350b1e54/data/results/evaluation/batch5/radix_runs.csv)的列与七行容量。 | 研究高，定位容量对照入口。启发中，单表七行均为 102,835，未隔离实际批量与缓存开关。文件内容可靠性高，未审生成流程或重拟合，暂不入选。 |
