@@ -23,7 +23,7 @@ endorsement: ai-candidate
 2. [为什么还要决定路由与迁移](../notes/storage-placement-and-migration.md)：在可行布局之间加入读写成本与到达过程，再读[在线重配置](../notes/storage-placement-and-migration.md#live-reconfiguration)中确认、路由与恢复的执行链；区分字节复制完成、全局完成和逐请求服务，再比较相同外生请求下的费用回本。
 3. [平均时延、尾概率与 SLO](../notes/storage-latency-and-slo.md)：最后明确优化对象、真实/预测类别和窗口聚合顺序，再区分解析近似、模拟与部署，防止不同论文的“更快”被直接合并。
 
-4. [陈旧记录下的概率准入与前缀保护](../notes/timestamped-admission-and-prefix-budgets.md)：在指标定义之后，分别理解外生状态的概率分配、校准数据覆盖和未解决标签占额；这些保证不自动适用于动作改变容量的真实集群。
+4. [陈旧记录下的概率准入与前缀保护](../notes/timestamped-admission-and-prefix-budgets.md)：在指标定义之后，分别理解外生状态的概率分配、校准数据覆盖和未解决标签占额；这些保证不自动适用于动作改变容量的真实集群。再看[宽作业迟开与信用预留](../notes/timestamped-admission-and-prefix-budgets.md#reserving-for-future-arrivals)。当两件窄作业占据处理器，先用到达间隔推算可能挡住几次请求，再问长期约束能否加强为每个前缀的界。
 
 LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-reuse)→[物理放置与计时](../notes/kv-cache-optimization.md#placement-and-timing)→[质量/时延联合成功](../notes/storage-latency-and-slo.md#joint-success)阅读：先检查复用改变了什么，再检查访问成本，最后判断请求是否成功。
 
@@ -42,6 +42,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 [固定实现与完成口径](../notes/storage-placement-and-migration.md#implementation-and-completion)把 Rocksteady 设计推进到历史代码的状态、重试与停表事件，区分后台重放结束、side log 提交和恢复证据。再看[同目标读值顺序](../notes/storage-placement-and-migration.md#client-visible-version-order)，把本地索引更新变为可以测试的客户端值与版本断言，并另行核查恢复摘要。
 
 [最终产出 token 与能量](../notes/storage-latency-and-slo.md#accepted-tokens-and-energy)在同批量对照中分开板卡能量与平均时延。[单次缓存命中](../notes/kv-cache-mechanism.md#cached-context-energy)再问已缓存历史还增加多少生成成本，对零历史与长历史调用都扣除闲置功耗贡献。[逐请求能量归属](../notes/storage-latency-and-slo.md#request-energy-attribution)转向包含忙时底功耗的口径，解释如何对共同执行步骤、共享前缀和改变调度的反事实分账。
+
+评估整个服务池时，转到[等待与忙卡准入](../notes/storage-latency-and-slo.md#waiting-and-pool-energy)。先看新收到的词元怎样改变派发判断，再比较固定到达与输出长度下四种组合的能量和时延达标率。此时空闲卡仍然通电，必须计入总量。
 
 [混合模型检查点分层](../notes/kv-cache-optimization.md#hybrid-checkpoints)接续跨调用驻留：先核完整状态能否在匹配前缀处恢复，再按访问量与保留量安排KV和循环检查点。全请求尾部、命中差筛选子集均值及不同存储预算的基线必须分别比较；这不证明各混合引擎已组合。
 
