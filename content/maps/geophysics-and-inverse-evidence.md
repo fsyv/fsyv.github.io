@@ -1,5 +1,5 @@
 ---
-title: "地球物理与反演证据：海底运动与冰芯年代"
+title: "地球物理与反演证据：海底运动、冰芯年代与气团输送"
 date: 2026-10-22
 draft: false
 tags: [geophysics, inference]
@@ -11,13 +11,15 @@ endorsement: ai-candidate
 
 ## Overview
 
-海底条带的位置和冰芯样品的深度都能保留历史的痕迹。要从今天的观测推断过去发生了什么，需要了解记录如何形成，再用独立年代约束时间。海底分支以 Vine 与 Matthews 1963 年原文为起点，古气候分支用南极两套年表讨论事件先后。地图和解释均为候选。
+海底条带的位置和冰芯样品的深度都能保留历史的痕迹。要从今天的观测推断过去发生了什么，需要了解记录如何形成，再用独立年代约束时间。海底分支以 Vine 与 Matthews 1963 年原文为起点，古气候分支用南极两套年表讨论事件先后。大气化学分支转向几天内的变化，研究流动空气中如何辨认沿途发生的反应。地图和解释均为候选。
 
 ## Core-questions
 
 磁场异常与岩石极性有什么区别？地壳形成、磁化记录和向外运动怎样连接时间与空间？何种独立年代与几何信息才能把可行机制变为定量检验？哪些不同磁化结构仍可能给出相似异常？
 
 同一深度的冰和气体各记录哪个年代？两条曲线若用同一事件对时，还能从中检验该事件的滞后吗？
+
+气球随风飘移时，怎么判断两次取样是否来自同一团空气？沿路径估出的臭氧损失能定位到哪里？
 
 ## Prerequisites
 
@@ -38,6 +40,14 @@ endorsement: ai-candidate
 2. [气龄混合与峰时](../notes/ice-core-age-and-smoothing.md#mixing-and-peak-time)用两站甲烷事件的振幅差理解平滑，分开年龄差、其估计误差和样品内部年龄的分散程度。
 3. [等谱宽算例](../notes/ice-core-age-and-smoothing.md#equal-width-example)保留均值和方差，只改变混合分布的朝向，检查表观先后是否稳定。
 
+## Air-mass-transport
+
+这条路径可以独立阅读。先区分空气中臭氧的比例与整根大气柱内的臭氧总量，再分三步判断损失发生在哪里。
+
+1. 读[哪里的一氧化氯多](../notes/antarctic-ozone-and-air-mass-matches.md#which-air)，看航空剖面能比较哪些空气。
+2. 读[气团回推和匹配](../notes/antarctic-ozone-and-air-mass-matches.md#following-air)，核对不同位置、不同时间的两次观测为何可以配成一对，再按路径比较下降速度。
+3. 用[位温错配算例](../notes/antarctic-ozone-and-air-mass-matches.md#a-mismatch-example)检验筛选后的残余偏差。和冰芯一样，观测坐标需要物理解释。这里检验的是气团身份，冰芯则要恢复样品包含的年代分布。
+
 ## Connections
 
 [天文学与观测推断](astronomy-and-observational-inference.md)提供结构类比：两者都需区分可观测信号、模型参数和独立标尺。简化比例都可出现尺度抵消，但磁化几何、年代误差与天文距离误差不同，不构成两领域反演模型等价。
@@ -45,6 +55,8 @@ endorsement: ai-candidate
 [晶体学的反射位置与强度](crystallography-and-structural-inference.md)提供观测识别的方法类比：相同周期位置尚可对应不同胞内排列，新增强度信息可以区分某些模型但仍不保证唯一性。它不与磁场或密度分布构成物理、数学等价。
 
 ## Questions
+
+若用长寿命示踪物核对气团身份，收紧允许的空间和位温偏差后，南极春季的区域损失差别还能保留多少？
 
 冰气信号的相对年代能否经独立锚点复核？在允许的气龄分布形状和采样间隔下，哪些事件的先后仍然稳定？
 
