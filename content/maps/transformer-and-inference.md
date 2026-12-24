@@ -40,7 +40,7 @@ endorsement: ai-candidate
 
 [四位 KV 的内核与完整请求成本](../notes/kv-cache-optimization.md#four-bit-kernels-and-request-cost)接在表示与访问成本之后：先核软件解码的指令预算和等待重叠，再比较整步解码、实际混合表示容量与完整请求。H200 对照中，容量与 decode TPOT 的改善仍可被 prefill 抵消；质量配置和任务输入输出比例须随结果一起读取。
 
-读完[有限槽的选择](../notes/kv-cache-optimization.md#attention-gates-and-eviction)，可用[分片摘要与最新值](../notes/kv-cache-optimization.md#merged-counts-and-latest-values)检验另一层要求。先从计数损失推出哪些类必在，再追踪同一类的最后一次更新是否随分片保留下来。
+读完[有限槽的选择](../notes/kv-cache-optimization.md#attention-gates-and-eviction)，可用[分片摘要与最新值](../notes/kv-cache-optimization.md#merged-counts-and-latest-values)检验另一层要求。先从计数损失推出哪些类必在，再追踪同一类的最后一次更新是否随分片保留下来。若更新已被抵消，接着比较[禁止回查时必须区分的后片](../notes/kv-cache-optimization.md#latest-value-information)与[保留日志时的读取代价](../notes/kv-cache-optimization.md#looking-up-the-log)。判断有没有重写与给出最新内容，对保存的信息有不同要求。
 
 ## Live-migration-route
 
