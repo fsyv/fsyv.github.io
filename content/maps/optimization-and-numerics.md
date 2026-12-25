@@ -20,7 +20,7 @@ endorsement: ai-candidate
 ## Reading
 
 1. [问题敏感和算法不稳定怎样区分](../notes/numerical-conditioning-and-stability.md)：先固定问题、输入域、范数与允许扰动，通过三个反例建立条件数、前向/后向误差与残差的区别。
-   接着看同页[固定注意力与输入表示](../notes/numerical-conditioning-and-stability.md#fixed-attention-and-input-rounding)：将原意图、已存输入与机器输出分开，理解移位避免溢出与恢复丢失键差的区别。
+   接着看同页[固定注意力与输入表示](../notes/numerical-conditioning-and-stability.md#fixed-attention-and-input-rounding)：将原意图、已存输入与机器输出分开，理解移位避免溢出与恢复丢失键差的区别。再用[量化键的误差方向](../notes/numerical-conditioning-and-stability.md#key-error-direction)把两键算例推广到一个注意力头，比较同一大小的误差沿不同方向如何改变权重，以及何时会传到生成答案。
 2. [右端同时变化时原基何时仍最优](../notes/lp-rhs-sensitivity-certificates.md)：再研究精确 LP 中固定矩阵/目标/基的证书，理解单项范围为何不能任意组合，以及充分区域之外为何仍可能可行。
    接着读[储能时间聚合](../notes/storage-time-aggregation-and-dual-values.md)。先看供给晚于负荷时平均为何失真，再看无自放电模型如何用块内两类恒定的最优对偶价值证明精确聚合，即使活跃约束不同也可能保住最优成本。最后用[自放电算例](../notes/storage-time-aggregation-and-dual-values.md#self-discharge)考察所有供给都早于负荷的情形，计算只保留平均供给时无法消除的成本估计误差。
 3. [总分配与存活峰值](../notes/tensor-liveness-and-peak-memory.md)：固定计算图后比较执行顺序，再检查模型内最优证书与实际 wrapper/allocator 的一致性；需额外掌握有向无环图、依赖与存活期。接着读[训练激活压缩与换出](../notes/tensor-liveness-and-peak-memory.md#compression-and-offload)，理解表示改变时为何必须重新建模准入、传输与重算；再读[按需求重放和保存集合](../notes/tensor-liveness-and-peak-memory.md#demand-driven-replay)，共享上游使保存收益不相加，有限候选前沿上的DP不证明全局Pareto最优。
