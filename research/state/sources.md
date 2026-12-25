@@ -1080,3 +1080,22 @@ B 的五项均补查 12 月 16 日公告。三项首次提交在本周窗口内�
 | Qibin Gu [ForkTide](../../content/sources/paper-forktide.md) · arxiv:2612.01191 | 12-01 07:40:08 首提，仍为 v1。复核版本、题名及公开仓库名称、描述和说明的检索结果。 | 研究高，关注异常恢复和自由搜索的成功记录。启发增量低，版本可靠性高，仍未定位可归属实现。 |
 | Vinay Banakar 等 [OBASE](../../content/sources/paper-obase.md) · arxiv:2603.00378 | 02-27 v1，08-05 v2。核题录及[作者仓库](https://github.com/WiscADSL/obase/tree/2daa2ee1dcd3456ca5cb6d67defc7930cc84a867)默认分支和目录完整性，仍为 07-20 提交。 | 研究高，涉及逐窗阈值和净回收。启发增量低，版本可靠性高。无新提交，未重读旧实现。 |
 | Yasmin Moslem、John D. Kelleher [服务时延校准](../../content/sources/paper-llm-latency-extrapolation.md) · arxiv:2612.25078 | 12-15 18:38:29 首提，仍为 v1。核作者仓库 12-21 16:11:04 提交的目录及[第 5 批 radix 表](https://github.com/ymoslem/ServeRoofline/blob/eca31007137442fc1ad2a2077d73c97a350b1e54/data/results/evaluation/batch5/radix_runs.csv)的列与七行容量。 | 研究高，定位容量对照入口。启发中，单表七行均为 102,835，未隔离实际批量与缓存开关。文件内容可靠性高，未审生成流程或重拟合，暂不入选。 |
+
+## 2026-12-25 · 分页读数、首块交付、键误差、面积换算与设置检验
+
+本日按研究对象去重十二项，其中六次限定深读。A 的配套程序、数据、预印本和期刊版本按所核研究合计，同一证据的交叉核对不另增计。时间为 UTC，公告和发现日另列。执行和计算范围见[回执](runs/2026-12-25.md)。
+
+| 资料及身份 | 版本、位置与实际范围 | 取舍和可靠性 |
+| --- | --- | --- |
+| Andreas Andreakis，[无日志复制](../../content/sources/paper-log-free-replication.md#read-budget)，arxiv:2612.25885 | 12-16 04:45:49 v1，12-17 公告，12-18 首读。复核第 6 节第 17–19 页和第 61 页有限检查段。 | A1 研究高，给出三写条件下的精确读数。启发高，两张边界页保留样本后仍要裁决。原文充分条件和 AI 特例证明可靠性高，实际时限未测。 |
+| Georgii Kliukovkin，[Which vLLM?](../../content/sources/paper-vllm-baseline-identity.md#length-records)，arxiv:2612.25800 | 12-16 03:04:06 v1，12-17 公告，12-18 首读。复核第 4.1、8 节，补 12-18 17:01:59 的 d044fa6 作者仓库所载长度实验及其锁定的客户端，详见来源页。 | A2 研究高，补出原先缺失的逐请求交集。启发高，分母、收块、输出内容各自可检验。记录一致性高，真实完整性证据低。 |
+| Wei Song 等，[量化键的误差方向](../../content/sources/paper-quantized-key-errors.md)，arxiv:2612.38796 | 12-23 10:36:34 首提 v1，24 日公告，25 日发现。第 2.2、2.4、3.2、4.1、4.3–4.4、5.1–5.4 节指定段，图 5、表 1、3、9、10、12 和评分说明。 | B1 研究高，从两键算例推进到模型干预。启发高，比较同范数的不同方向。表值与投影代数可靠性高，跨模型外推有限，未跑硬件。 |
+| Maria G. Trachioti 等，[石墨印刷电极](../../content/sources/trachioti-graphite-electrode-area-2023.md)，doi:10.1007/s00604-023-05832-w | 2023-06-07 发表，今日首次读到。面积理论式 (1)–(9)、实验与结果指定段、表 1–2 和注、图 1、3–6 图题及结论。 | C1 研究中，给出测量方法与定量差异。启发高，无独立参考时仍能检验倍率。表值与均值比可靠性高，原因未分离。 |
+| B. Hensen 等，[第二次 Bell 实验和补充分析](../../content/sources/hensen-settings-choices-2016.md)，arxiv:1603.05705，doi:10.1038/srep30289 | 2016-03-17 v1，04-01 v2，08-11 正式发表。今日新读旧资料。读 v2 第 4–6 页就绪窗、设置分析及表 1，核期刊相应段与表。 | A3 研究高，分清按既定阈值触发与按实测最小值校准。启发高，边际数随表重算。指定规则下枚举可靠性高，不推定作者模拟采用同一排序。 |
+| Guillaume Adenier、Andrei Yu. Khrennikov，[对首轮 CHSH 实验的再分析](https://arxiv.org/pdf/1606.00784v3#page=10)，arxiv:1606.00784，doi:10.1002/prop.201600096 | 2016-06-02 v1，2017-04-14 v3。今日查题录和第 10–11 页涉及 245 次与选择口径的短段。 | A 初筛。研究中，涉及停止条件。启发中，须区分质疑与事前记录。未给出能确定停止经过的独立记录，未核全文的其他主张，未作结论依据。 |
+| Tiasa Singha Roy、Manya Wadhwa、Greg Durrett，[SmoothScore](../../content/sources/paper-claim-smoothing.md)，arxiv:2610.35793 | 10-26 17:29:48 v1。复核版本及[作者仓库](https://github.com/tiasa2/SmoothScore/tree/c77a61e75577ca095187cad9f0ac8dd1cf72c103)默认分支和完整目录，仍为 10-26 单份说明。 | A 研究高，原标注是确认一致性的关键。启发增量低，目录事实可靠性高。未获取 73 条原始标注和计算程序。 |
+| Nurmukhammed Kalmamatov、Munara Tolubaeva，[Short Prompts, Still Trapped](https://arxiv.org/abs/2612.37815v1)，arxiv:2612.37815 | 12-22 19:05:03 v1，24 日公告，25 日发现。读第 3.1–3.6、4.1–4.3、5.1–5.2、7 节相关段，表 3–7、11、20，附录 C.2 条件表及 C.4。 | B 深读，研究高，启发高。固定五组计划，同一会话等上轮结束的两种规则均五次陷入低复用，高度重叠的按时发出组五次恢复。表值可靠性高，重叠与积压贡献未分离。五项中优先保留可逐条配对的原件与可重算的证明，列下次复评。 |
+| Euijun Chung 等，[Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving](https://arxiv.org/abs/2612.38927v1)，arxiv:2612.38927 | 12-23 11:53:49 v1，24 日公告，25 日发现。仅题录、版本及摘要。 | B 研究高，启发中。需核开放会话需求、未准入调用和达标分母。题录可靠性高，效果证据低。 |
+| Huanjian Zhou、Chengchang Liu、Taiji Suzuki，[Gradient Descent is Optimal for Nonconvex Optimization when d ≥ 7](https://arxiv.org/abs/2612.39689v1)，arxiv:2612.39689 | 12-23 18:30:30 v1，24 日公告，25 日发现。仅题录、版本及摘要。 | B 研究中，启发高。近驻点与同半径凸函数降幅的目标不同。题录可靠性高，维度条件与随机查询下界待核。 |
+| Maxim Divilkovskiy，[Adaptive Gradient Descent Breaks the Silver Rate](https://arxiv.org/abs/2612.38130v1)，arxiv:2612.38130 | 12-23 01:20:59 v1，24 日公告，25 日发现。仅题录、版本及摘要。 | B 研究高，启发高。需分开自适应确定性保证和预采样期望。题录可靠性高，递归常数与形式化尚未复核。 |
+| Alejandro García-Miranda Ferrari 等，[Determination of the Electrochemical Area of Screen-Printed Electrochemical Sensing Platforms](https://www.mdpi.com/2079-6374/8/2/53)，doi:10.3390/bios8020053 | 2018-06-08，今天初筛的旧文。读题录、第 3.1 节相关段、计时库仑法表题及两表六氨合钌行。 | C 研究中，启发中。两表对同探针所取扩散系数也有差别，不能把差异全归于测法。表值可靠性高，未与 2023 年不同电极混算。 |

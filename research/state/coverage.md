@@ -1015,3 +1015,26 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 - [历史明确追问](../../content/questions/greedy-value-improvement.md)的数学解释已保留。TDC-Cache 终止、重置与终端价值仍待可归属实现或期刊正文，按 12 月 21 日安排于 2026-12-28 回访，和本日分片问题分别记录。
 
 最近三次 C 是考古年轮、跨母语起声时间和南极大气化学。12 月 25 日电化学，28 日嗅觉，29 日光合，30 日膜融合，31 日拍卖及此后至 1 月 13 日的既定轮换保留。没有根据未回复或单次选题改变长期偏好。
+
+## 2026-12-25 · 分页的读数与写数、逐请求交付、舍入方向、电分析和多项检查
+
+[当天晨报](../digests/2026-12-25.md)为[当前批次](../review.md)增加五项，累计二十五项均待审。结合[原件与版本](sources.md)、[反馈](../feedback/2026-12-25.md)及[运行记录](runs/2026-12-25.md)，按 12 月 18 日的计划复评。
+
+| 问题 | 本日增量与缺口 | 下次复评 |
+| --- | --- | --- |
+| [分页复制](../../content/notes/storage-placement-and-migration.md#twenty-reads) | A1 在三写约束下给出精确读数。任取游标和同次结束标志不可省。 | 2027-01-01，改成只能向前的游标，或要求确认删除，分开检查可行性。 |
+| [服务端首块](../../content/notes/storage-latency-and-slo.md#first-chunk-and-length) | A2 逐条对齐字符数与首块时延，仍缺首段有效内容和实际词元。 | 2027-01-01，优先核逐请求文本、停止原因和实际生成长度。 |
+| [键误差](../../content/notes/numerical-conditioning-and-stability.md#key-error-direction) | B1 从两键推导到同范数方向对照和单层精度分配。跨模型存在反向结果。 | 2027-01-01，按相同历史下的逐头误差、真实吞吐与留出任务复评。 |
+| [电极面积](../../content/maps/electrochemistry-and-energy-storage.md#electrode-measurement) | C1 首次进入电分析化学。四个均值与单一倍率不符，缺逐支配对。原储能分支仍缺同一电芯组成和固定倍率、温度与截止电压的循环原记录。 | 2027-01-15，找控制 pH 和介质其一的配对曲线，另按同电芯条件回访储能。 |
+| [设置检查](../../content/notes/bell-local-models-and-event-ready-tests.md#setting-checks) | A3 精确枚举一行四项的最小值，未找到能验明 245 次目标何时确定的事前记录。 | 2027-01-01，若有事前方案、独立随机源校准或实际停止记录则核实。 |
+
+### 其余到期项
+
+- [明确追问](../../content/questions/greedy-value-improvement.md)仍待 TDC-Cache 可归属作者的实现、正式全文或实质新版本。2026-12-28 复评终止、重置和终端价值。未用今天的服务客户端代替缓存学习实现。
+- [论断范围](../../content/notes/claim-scope-and-evidence-synthesis.md)的 SmoothScore 仍未见原始标注。[CLOCK](../../content/notes/clock-ttl-approximation-and-capacity.md)在库内仍缺相位型参数及轨迹对应，未新查版本。2027-01-01 仅按明确修订、实现或原始记录复评。
+- [基础模型与负载](../../content/questions/foundations-validation.md)中的数值对照仍缺预先确定的集合级成功规则与独立留出检验。[交通时延](../../content/notes/transport-delay-propagation-and-thresholds.md)缺参数、降雨输入和制图数据。[笔记拆分](../../content/questions/evaluate-note-splitting.md)缺目标读者的成对论证复述。2027-01-01 按原输入、样本与评价口径复评。
+- [评分保证](../../content/questions/evidence-to-guarantees.md)和 [SCW](../../content/notes/scw-execution-coverage-and-safety.md)缺合约与完整执行模型的对应。[协同净成本](../../content/questions/web3-caching-evaluation.md)缺同轨迹通信与更新开销。2027-01-01 优先复评可对照的规格与运行记录。
+- [公共投机步骤](../../content/notes/speculation-externality-and-request-budgets.md)、[CPU 准入](../../content/notes/cpu-kv-commit-return-and-admission.md)、跨权重恢复与阶段池化仍缺同批次步骤、释放事件和恢复质量对照。ANN、BDRS、专家分层、排程与记忆审计仍需原证明或工作负载记录。本轮限于库内回看，本日预算优先可复算的数据与读取界。2027-01-01 按原件可用性复评。
+- [会话缓存压力](../../content/notes/session-cache-pressure-and-metastability.md)的三种回放已读到同计划比较。开放式请求会在上轮结束前出现，不能由此直接提出恢复方法。2027-01-01 将其与 RampMeter 一起复评到达定义、重叠和入场分母。同日按实际证明对象复评两篇梯度下降预印本。
+
+最近三次 C 为跨母语起声时间、南极大气化学、电分析化学。2026-12-28 嗅觉、29 日光合、30 日膜融合、31 日拍卖及其后至 2027-01-14 的轮换保留。未据沉默或一次筛选改变长期偏好。

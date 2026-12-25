@@ -24,9 +24,15 @@
 | 2026-12-24/C1 | 南极 PSC-17 气球首窗按终点分组，两条回归分别用 121、88 对观测。位温错配若随间隔改变，也能产生表观下降。 | [气团配对](../content/notes/antarctic-ozone-and-air-mass-matches.md#following-air)与[错配算例](../content/notes/antarctic-ozone-and-air-mass-matches.md#a-mismatch-example)可分开判断。沿途损失没有定位到终点，示例未估计实际偏差。 | 待审 |
 | 2026-12-24/A1 | 12 类中任选 6 类各写一位值，两槽后片摘要恒空。零差错判断重写和恢复最新值至少需要 10 位和 16 位。 | [独立定长状态的下界](../content/notes/kv-cache-optimization.md#latest-value-information)只约束不能回查的模型。[日志块索引](../content/notes/kv-cache-optimization.md#looking-up-the-log)另计日志与类标识开销。 | 待审 |
 | 2026-12-24/B2 | 五处理器模型中的七轮输入恰好用完前缀界多出的一次迟开。 | [迟开信用和七轮算例](../content/notes/timestamped-admission-and-prefix-budgets.md#reserving-for-future-arrivals)。限给定到达和并行策略，47 与 49 比较同一输入下的两种在线策略，未核完整竞争比证书。 | 待审 |
+| 2026-12-25/A1 | 百万键、至多三行、每页两行、相邻最多新增两键。保留样本时每端写三键最坏恰需读 20 次。 | [两界证明](../content/notes/storage-placement-and-migration.md#twenty-reads)限任取游标、同次结束标志、首次交付可留多余行，另计写入与可见时间。 | 待审 |
+| 2026-12-25/A2 | 3000 次请求中 824 次首块早于 6 秒，280 次还过了长度筛查。 | [逐条复核](../content/notes/storage-latency-and-slo.md#first-chunk-and-length)限该轮 0.2.5 双进程，修订完整性措辞。 | 待审 |
+| 2026-12-25/B1 | Qwen2.5-7B 首层定向修正答对 89 题，等范数随机组平均 5.3 题。 | [误差投影及选层](../content/notes/numerical-conditioning-and-stability.md#key-error-direction)分开判断百题干预与另 200 题的等字节选层。 | 待审 |
+| 2026-12-25/C1 | 两介质中铁氰化物的伏安与库仑面积比约 0.630 和 0.223。 | [固定倍率检验](../content/notes/electroactive-area-and-calibration.md#fixed-factor-test)只比较报告均值，未单独改变 pH。 | 待审 |
+| 2026-12-25/A3 | 245 次设置的四项检查，最小值约 0.02884，按实测门槛校准得 0.06674。 | [四项枚举](../content/notes/bell-local-models-and-event-ready-tests.md#minimum-across-tests)限独立均匀模型和指定排序，保留原胜数检验。 | 待审 |
 
 ## 每日简报源文件
 
+- [2026-12-25](digests/2026-12-25.md)
 - [2026-12-24](digests/2026-12-24.md)
 - [2026-12-23](digests/2026-12-23.md)
 - [2026-12-22](digests/2026-12-22.md)
@@ -44,8 +50,12 @@
 
 [12 月 24 日反馈记录](feedback/2026-12-24.md)没有新增决定。A2 建议继续核对同一测量下的措辞与判据。A1 的回查设计和 B1 的派单实验分别判断。以上均未变更历史追问或采纳状态。
 
+[12 月 25 日反馈](feedback/2026-12-25.md)无新决定。继续核查 A2 的内容记录与采纳本轮计数分开处理。
+
 ## 验证
 
 [12 月 21 日运行回执](state/runs/2026-12-21.md)按实际进度记录本批候选提交的独立审核与构建。前十项的累计差异以[12 月 22 日运行回执](state/runs/2026-12-22.md)所列提交为准。
 
 前十五项的审核与构建范围见[12 月 23 日运行回执](state/runs/2026-12-23.md)。本批二十项的独立复核、构建和交付结果见[12 月 24 日运行回执](state/runs/2026-12-24.md)。
+
+本批二十五项的进度见[12 月 25 日回执](state/runs/2026-12-25.md)。
