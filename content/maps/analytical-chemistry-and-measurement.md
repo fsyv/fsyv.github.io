@@ -22,6 +22,7 @@ endorsement: ai-candidate
 1. 读[混合比守恒](../notes/isotope-dilution-and-solution-mass.md#ratio-balance)，从两种同位素分别加总推回相对钆量。
 2. 沿[从大样标定到小样估计](../notes/isotope-dilution-and-solution-mass.md#calibration)理解校准替代哪项难测量。
 3. 用[损失与目标](../notes/isotope-dilution-and-solution-mass.md#loss-and-target)的算例区分混合前后。最后读[毫克级实验](../sources/paper-isotope-dilution-solution-mass.md#evidence)，比较带入混合物的钆对应质量与沉积质量。
+4. 另看[电活性面积的换算](../notes/electroactive-area-and-calibration.md#fixed-factor-test)。先辨认两种电化学测量各自的信号，再检验能否把一种介质中确定的倍率移到另一种介质。这里比值能消除哪些未知量取决于测量模型。
 
 ## Connections
 
