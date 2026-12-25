@@ -26,8 +26,9 @@ endorsement: ai-candidate
 3. 将有效准备作为事件就绪条件，再读 Hensen 等的自旋实验、全部输出分配和时空安排。
 4. 从[分组相关与胜数](../notes/bell-local-models-and-event-ready-tests.md#counting-wins)重算 245 次有效试验。分开按设置等权的相关量与按试次计的胜数。
 5. 读[允许记忆的尾概率界](../notes/bell-local-models-and-event-ready-tests.md#fixed-trial-count)，先用局域性限制单次胜率，再用条件概率递推。最后用[两次查看的反例](../notes/bell-local-models-and-event-ready-tests.md#stopping-rule)区分等待就绪和按输赢决定停止。
+6. 回到同一批记录，先看[设置频数的四种问法](../notes/bell-local-models-and-event-ready-tests.md#setting-checks)，再算[四项中取最小值的机会](../notes/bell-local-models-and-event-ready-tests.md#minimum-across-tests)。这里检查设置分布，前一步检查胜数，两者都要先说明哪些比较是看过数据才选的。
 
-[Bell 来源](../sources/bell-locality-1964.md)和[Hensen 实验来源](../sources/hensen-event-ready-bell-test-2015.md)分别保留实际阅读范围；两者都是近期发现的旧资料。
+[Bell 来源](../sources/bell-locality-1964.md)和[Hensen 实验来源](../sources/hensen-event-ready-bell-test-2015.md)分别记录模型和首轮实验的阅读范围。[第二篇实验报告](../sources/hensen-settings-choices-2016.md)另给首轮设置检验及其多重比较口径。
 
 ## Connections
 
