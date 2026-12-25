@@ -34,3 +34,13 @@ JS按item_id连接258条真值，逐3612行由truth与verdict重归TP/FN/FP/TN�
 ## Support-and-limits
 
 支持[轨迹证据与故障判决](../notes/trace-evidence-and-diagnostic-verdicts.md)的机制、比较分母及文字解释边界。单机/单内核/30秒/单故障、无跨CPU唤醒测试、锁owner不可见与loopback截断限制外推。未下载原trace、未公开机器个人路径，未重跑模型、工业部署或因果处置。研究价值高、启发价值高，整体效果可靠性中；可取冻结表和复算不等于独立复现实验。
+
+## Paired-records
+
+2026-12-24 复核。Patel 等的预印本仍为 v1。作者的[工具仓库新提交](https://github.com/sneh2001patel/traceassist-icpe2027/commit/04ce6381fd96b90327cd4e2f1b11f32c1ace44db)于 2026-12-17 16:43:23 UTC 补入 48 份症状表。[目录说明](https://github.com/sneh2001patel/traceassist-icpe2027/blob/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/README.md)和[调度延迟表](https://github.com/sneh2001patel/traceassist-icpe2027/blob/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/blueprint_results/21_scheduling_delay.md)说明表中是原三轮旧答卷，列出了路由与作者的事后解释。没有据此认定新的诊断规则已经运行。
+
+- 实读上述说明及调度延迟表。程序读取 48 份表的逐题判决行，按题号、轨迹、措辞、轮次核对上文冻结的两份 CSV。516 条措辞记录的真值与 1,548 次三轮判决均相符。没有逐篇审核全部事后归因。
+- 定点读 [run1](https://github.com/sneh2001patel/traceassist-icpe2027/tree/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/results/traceassist/run1)、[run2](https://github.com/sneh2001patel/traceassist-icpe2027/tree/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/results/traceassist/run2)、[run3](https://github.com/sneh2001patel/traceassist-icpe2027/tree/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/results/traceassist/run3) 中两条轨迹的 Q40a、Q40b 共十二份 JSON。核问题、回答、首行、分析路由和目标线程，并比对记录中的构建与知识库标识。未从二进制重建标识。
+- 例证为第三轮单次长等待的[精确问法](https://github.com/sneh2001patel/traceassist-icpe2027/blob/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/results/traceassist/run3/Q40a__ticker-5f2b.json)及[日常问法](https://github.com/sneh2001patel/traceassist-icpe2027/blob/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/results/traceassist/run3/Q40b__ticker-5f2b.json)，以及高频等待的[精确问法](https://github.com/sneh2001patel/traceassist-icpe2027/blob/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/results/traceassist/run3/Q40a__ticker-1759.json)及[日常问法](https://github.com/sneh2001patel/traceassist-icpe2027/blob/04ce6381fd96b90327cd4e2f1b11f32c1ace44db/bench/results/traceassist/run3/Q40b__ticker-1759.json)。两题同属 Q40，在调度延迟表的错误说明中均被作者归为按时间占比判断。
+
+[三轮错误分布与配对](../notes/trace-evidence-and-diagnostic-verdicts.md#repeated-verdicts)由 AI 重计。对每个可评分的措辞记录，真值为有且未报有，或真值为无却报有，均计一次错误。再按题号、轨迹配对比较错误次数。JSON 记有分析所得条数，未凭此当成完整测量清单。答卷写到的数字可以重判，原轨迹真值、每项测量和模型内部理由仍未核实。

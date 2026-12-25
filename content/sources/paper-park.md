@@ -19,6 +19,8 @@ Sentao Miao、Tianjiao Nie、Yuan Zhou、Song Yuan、Yuanwei Lu、Yibo Zhu，*Ro
 
 ## Evidence
 
+本节数据及策略描述均对应 v1。
+
 - §4.2 比较 continuation value 与即时资源价格，允许当前 warm 归属与未来路由分开。§4.3 式 (4.12) 的有效保留时长用期望持有时长除期限内返回概率，再在有限整数期限 $1\le u\le N=H-t-1$ 内取最小值；若可选期限的返回概率都为零则定义为无穷，不是直接平均回访时间。
 - §5.3 用每字节、每有效 epoch 的预期节约价值形成 index；回报封顶、线性存储和二次重建成本可导致保护中间长度。共享块累加会话量化 index 后按 bucket 回收 unpinned blocks。
 - Theorem 5.2 的 buffer-reserve 策略每期精确解 LP，固定 horizon、状态和端点，容量/到达同比 $n$ 扩张、条件次高斯和初始缓冲 LP 可行等假设下，以约 $\sqrt{n\log n}$ 缓冲获得相对 fluid completed-turn 基准同阶缺口。实际 PARK 是秒级价格、一轮 lookahead 和局部 index，没有直接获得该定理保证。
@@ -31,4 +33,14 @@ Sentao Miao、Tianjiao Nie、Yuan Zhou、Song Yuan、Yuanwei Lu、Yibo Zhu，*Ro
 
 ## Version-boundary
 
-2026-12-18 补记 [v2](https://arxiv.org/abs/2611.34584v2)，该版于 2026-12-10 15:48:29 UTC 提交。仅比较两版题录和摘要。v1 的一步迁移前瞻与五条基线，在 v2 摘要中改述为多轮折扣出价与七条基线。16 张 H200 上相对最强基线的吞吐增幅，SWE 从 24.2% 改报 22.3%，Terminal-Bench 从 40.0% 改报 36.9%。参照集合已变，尚未核对 v2 正文、具体基线与日志，增幅变化本身不足以判定方法退步。[联合路由与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)中的结果仍对应 v1。
+2026-12-18 补记 [v2](https://arxiv.org/abs/2611.34584v2)，该版于 2026-12-10 15:48:29 UTC 提交。仅比较两版题录和摘要。v1 的一步迁移前瞻与五条基线，在 v2 摘要中改述为多轮折扣出价与七条基线。16 张 H200 上相对最强基线的吞吐增幅，SWE 从 24.2% 改报 22.3%，Terminal-Bench 从 40.0% 改报 36.9%。当时尚未核对 v2 正文、具体基线与日志，增幅变化本身不足以判定方法退步。[联合路由与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)中的结果仍对应 v1。
+
+## Routing-and-baselines
+
+2026-12-21 对读 [v1 正文](https://arxiv.org/html/2611.34584v1)和 [v2 正文](https://arxiv.org/html/2611.34584v2)的第 5.3、6.1–6.3、10.1–10.2 节指定段落及 v1 表 2–7、v2 表 2–8 的相关项目。此次补充的是既有版本的方法与对照条件。
+
+第 5.3 节和附录第 10.2 节给出路由差异。v1 迁移时以 0.25 乘下一轮成本差，并考虑持续负载差、报价改善门槛与距上次绑定的时间。v2 式 (5.5) 给当轮及未来三轮按 0.7 逐轮折扣打分，对未来假设同副本命中。第 10.2.4–10.2.7 节与表 8 明确等待加分每 60 秒增加一分，上限两分。等满 1,500 秒则优先按到达顺序处理，可跳过报价非负要求。所有分配均须满足计算和显存约束，只为当轮扣减资源。v2 未再明列 v1 该组迁移参数。两版参数表中的保留价值上限从 v1 表 7 的 131,072 调为 v2 表 8 的 80,000，应与工作预算分开。
+
+两版表 4 中，SWE 最强基线为 SGLang 路由移植，Terminal-Bench 为最短队列。新增 LBGR+RLT 和 Sticky 均未超过相应基线。v2 第 6.3 节报告 SWE 的 PARK 在 154,628 次回访中无一跨副本。Sticky 使用相同保留策略，但首次分配、即时准入及后续绑定的规则不同。[未换端时的吞吐比较](../notes/kv-cache-optimization.md#routing-without-switching)据此检验对换端的解释。约 2.80 倍是表中两组输出速率之比，不能归给打分公式中的某一项。
+
+未取得逐轮日志或运行 GPU 复现。版本间相同的基线数值只能核对书面比较对象，不能由此认定作者固定或复用了同一运行轨迹。

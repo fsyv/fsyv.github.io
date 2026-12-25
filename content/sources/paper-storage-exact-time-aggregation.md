@@ -13,9 +13,11 @@ math: true
 
 ## Identity-and-reading
 
-Sonja Wogrin、Luca Santosuosso，*Necessary and Sufficient Conditions for Exact Time Series Aggregation with Storage Constraints*，[arXiv:2612.07609v1](https://arxiv.org/abs/2612.07609v1)。首提 2026-12-04T15:01:57Z，12-07 公告；今日首次深读，不是新版本或上次监测终点后首提。
+Sonja Wogrin、Luca Santosuosso，*Necessary and Sufficient Conditions for Exact Time Series Aggregation with Storage Constraints*，[arXiv:2612.07609v1](https://arxiv.org/abs/2612.07609v1)。首提 2026-12-04T15:01:57Z，12-07 公告。
 
 2026-12-08 实际读 [HTML](https://arxiv.org/html/2612.07609v1) §§I–V，含模型 (1)、KKT (2–3)、聚合 (4–5)、Theorem 1 的双向证明 (6–12)、Corollary 1 和案例设置及图注。未读 PDF、视觉核图、原数据或作者代码，未运行作者 LP。
+
+2026-12-22 回访题录仍为 v1，复读 [§II-A](https://arxiv.org/html/2612.07609v1) 式 (1a)–(1c)，并核对式 (1d)–(1h) 的变量界。式 (1c) 将期初电量全额结转，效率仅作用于充放电量，储存期间没有自放电。
 
 ## Evidence
 
@@ -29,4 +31,4 @@ Theorem 1 与 Corollary 1：首尾调度时段各单独保留的连续分块精�
 
 支持[时序反例与双价值证明解释](../notes/storage-time-aggregation-and-dual-values.md)。四时段成本 100/1/1 为 AI 教学例，主控独立以 Fraction 原始/对偶可行性、站立、非负及互补条件精确核验；未使用求解器，不是作者新实验。
 
-直接判据一般依赖全模型最优对偶值，不构成先验低成本聚类法。时变成本、自放电、整数启停、爬坡或固定末态等扩展没有由本轮定理覆盖。研究价值高、启发价值高；限定证明可靠性中高，作者测量独立复核中；2026-12-15 以公开时序和对偶原解或明确扩展对象触发。
+直接判据一般依赖全模型最优对偶值，不构成先验低成本聚类法。时变成本、自放电、整数启停、爬坡或固定末态等扩展超出定理范围。[自放电与平均供给的误差界](../notes/storage-time-aggregation-and-dual-values.md#self-discharge)沿用式 (1a) 的缺供罚价结构和式 (1b) 的供需平衡，另行改变式 (1c) 的期初电量系数。该模型、成本区间与均匀分配算例均属 AI 候选推导。

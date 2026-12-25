@@ -37,3 +37,7 @@ read_status: partial
 2026-12-14 回访仍为 v1，无新版本。实际指定范围深读两次：§3 Configurations、uniform PULL、DéjàVu（HTML 行 403–412）核同步旧状态、自环、独立观察、空记忆与同标签重置；§2.1–2.2 及 §4.2 Definition 8/Lemma 9（行 267–333、531–552）核以完整公开意见和重置历史为条件的记忆律。未完整阅读大规模证明、其他附录、作者代码或真实网络实验。
 
 [三节点有限吸收](../notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities)是按原规则新做的 AI 数学计算，不是论文已有测量。意见—记忆配对的 80 暂态商链经有理消元和独立节点索引枚举得到相同胜率与期望时间；原文条件记忆律用于解释状态，不把它误写成无条件独立或仅票数闭合。最终胜率约 0.77725 只属于三节点 AAB 初态，不能据此改写作者的渐近条件定理。
+
+## Conditional-winners
+
+2026-12-21 回访同一 v1 的题录和第 3 节，定位核对同步独立均匀抽样、允许抽到自己、空集合初始化及首次重复即采纳并清空的规则。[五节点条件胜率的翻转](../notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners)由 AI 根据这些规则枚举得到。该例区分已知公开历史与另知具体记忆两种预测条件。关于 Lemma 9 的解释沿用上次对第 4.2 节的阅读，此次未另审大规模收敛证明。

@@ -26,6 +26,8 @@ endorsement: ai-candidate
 
 在标准KV复用之后，读[混合层完整状态与分支隔离](../notes/kv-cache-mechanism.md#hybrid-state-and-forks)，再读[历史检查点的访问/保留量](../notes/kv-cache-optimization.md#hybrid-checkpoints)。先确认匹配边界可恢复，再决定状态放在哪一层；共享主干还须隔离兄弟分支，精确算术语义与浮点负载不变性分别检查。
 
+[稀疏索引与前缀复用](../notes/kv-cache-mechanism.md#sparse-index-and-prefix-reuse)提供另一种恢复条件。先追踪新查询如何选取历史位置，再判断主机与 GPU 上的哪些副本能安全回收。最后在相同解码器下区分读取变快与免去重算。
+
 [舍入与执行条件](../notes/kv-cache-mechanism.md#rounding-and-execution)接在逻辑依赖与分支隔离之后：先固定随机性身份、输入和批组成，再核归约/舍入边界，最后单独比较容量与调度改变后的请求分组。ExactLoop的有限bitwise实验不等于完整服务任意负载或跨硬件恒同。
 
 [非前缀修复的上下文兼容](../notes/kv-cache-mechanism.md#contextual-compatibility)接在精确前缀与近似复用之后：先区分位置对齐和跨块条件化，再比较插入 full 目标与在当前 reuse 前文重算；条件 Q*、已知目标和 token 预算不能替代总体质量与部署时延。
@@ -36,9 +38,11 @@ endorsement: ai-candidate
 
 读完混合状态的分叉与恢复，再看[Flide 验证门槛](../notes/kv-cache-mechanism.md#verification-gates)，先理解执行依赖、head 数值比较和首选容忍条件，再读[固定量化配置的对照](../notes/kv-cache-mechanism.md#quantization-and-validation)，区别同精度执行路径的验收和切换精度的误差。
 
+若要判断如何分配精度，先从[键误差对注意力权重比的影响](../notes/numerical-conditioning-and-stability.md#key-error-direction)理解查询看到了哪些误差，再读[只够保护一层键的预算](../notes/numerical-conditioning-and-stability.md#one-layer-budget)。在相同额外字节下，按键的重构误差选层和按答案损失选层可能给出不同结果。
+
 [四位 KV 的内核与完整请求成本](../notes/kv-cache-optimization.md#four-bit-kernels-and-request-cost)接在表示与访问成本之后：先核软件解码的指令预算和等待重叠，再比较整步解码、实际混合表示容量与完整请求。H200 对照中，容量与 decode TPOT 的改善仍可被 prefill 抵消；质量配置和任务输入输出比例须随结果一起读取。
 
-读完[有限槽的选择](../notes/kv-cache-optimization.md#attention-gates-and-eviction)，可用[分片摘要与最新值](../notes/kv-cache-optimization.md#merged-counts-and-latest-values)检验另一层要求。先从计数损失推出哪些类必在，再追踪同一类的最后一次更新是否随分片保留下来。
+读完[有限槽的选择](../notes/kv-cache-optimization.md#attention-gates-and-eviction)，可用[分片摘要与最新值](../notes/kv-cache-optimization.md#merged-counts-and-latest-values)检验另一层要求。先从计数损失推出哪些类必在，再追踪同一类的最后一次更新是否随分片保留下来。若更新已被抵消，接着比较[禁止回查时必须区分的后片](../notes/kv-cache-optimization.md#latest-value-information)与[保留日志时的读取代价](../notes/kv-cache-optimization.md#looking-up-the-log)。判断有没有重写与给出最新内容，对保存的信息有不同要求。
 
 ## Live-migration-route
 
@@ -65,13 +69,13 @@ endorsement: ai-candidate
 
 [WorldPager相似性与画质](../notes/kv-cache-optimization.md#revisit-similarity-and-quality)补充预测预取分支：归一LPIPS保留率超100%仍可伴随画质下降，须保留指标、分母、开发/测试和位宽条件。
 
-[归一化门控与 KV 淘汰](../notes/kv-cache-optimization.md#attention-gates-and-eviction)接在容量优化之后。先检查连续训练能否保留原样的稠密注意力，再区分头内排序、推理槽数与头间分配。分数对照仅覆盖来源中的模型和负载。
+[归一化门控与 KV 淘汰](../notes/kv-cache-optimization.md#attention-gates-and-eviction)接在容量优化之后。先检查连续训练能否保留原样的稠密注意力，再区分头内排序、推理槽数与头间分配。接着看[追加词元后的输出](../notes/kv-cache-optimization.md#attention-after-append)，检验整行同乘可以约掉的条件为何随新词元加入而改变，再区分固定查询下的代数反例和多步预测分布的实测。
 
 [掩码扩散的批量校验](../notes/masked-diffusion-speculative-simulation.md)是独立解码分支。先理解条件抽样，再区分预抽时钟与按序提交。相对于选定 CTMC 保持轨迹分布之后，再分别核目标串行调用数、单批成本和墙钟。
 
 读完驻留和[会话缓存压力反馈](../notes/session-cache-pressure-and-metastability.md)后，可以沿两条证据路径比较会话边界。[缓存生命周期与共享](../notes/kv-cache-optimization.md#session-lifecycle-and-sharing)先用块的读者身份辨认潜在寿命，再用轨迹判断回收信号。[客户端控制与完整会话验收](../notes/session-cache-pressure-and-metastability.md#client-gate-and-session-completion)再把等待队列清空、完成所有轮次和用户等待分别记账。
 
-**模型变更、路由与上下文编辑分支：**先读[跨权重移植](../notes/kv-cache-mechanism.md#cross-checkpoint-reuse)，区分缓存格式、任务得分、行为一致和同版本恢复。再读[用目标权重提前预填](../notes/kv-cache-optimization.md#routing-and-native-prefill)，比较目标原生状态的提前计算、缓存存续及对正在解码的普通流量的影响。随后读[失效 KV 提案与精确验证](../notes/kv-cache-optimization.md#invalidated-kv-and-verification)，理解第三种路径怎样将旧状态限制在草稿，并用同传输消融衡量解码余量的收益。
+**模型变更、路由与上下文编辑分支：**先读[跨权重移植](../notes/kv-cache-mechanism.md#cross-checkpoint-reuse)，区分缓存格式、任务得分、行为一致和同版本恢复。再读[用目标权重提前预填](../notes/kv-cache-optimization.md#routing-and-native-prefill)，比较目标原生状态的提前计算、缓存存续及对正在解码的普通流量的影响。随后读[失效 KV 提案与精确验证](../notes/kv-cache-optimization.md#invalidated-kv-and-verification)，理解第三种路径怎样将旧状态限制在草稿，并用同传输消融衡量解码余量的收益。若改写时机可选，再算[保留旧词元与重读后缀的费用](../notes/kv-cache-optimization.md#when-to-edit-cached-history)，对照容量不足时的实际命中和运行时间。
 
 [工具调度与批次收尾](../notes/storage-latency-and-slo.md#batch-completion-and-environment)把工具期从会话容量问题推进到固定任务集。读法是先分开在场样本与同时运行的工具，再用批总时长、末段区间与终止语义判断调度效果。
 
@@ -95,7 +99,7 @@ endorsement: ai-candidate
 
 ## Joint-control-route
 
-在会话寿命与路由可访问性之后，读[联合路由、准入与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)：先用每字节和有效占用时间理解控制取舍，再读单副本保留消融与双副本整组比较。精确 LP 策略的渐近保证与实际 PARK 的启发控制分开，吞吐不替代会话成功与恢复。
+在会话寿命与路由可访问性之后，读[联合路由、准入与保留](../notes/kv-cache-optimization.md#joint-routing-and-retention)：先用每字节和有效占用时间理解控制取舍，再读单副本保留消融与双副本整组比较。将精确 LP 策略的渐近保证与实际 PARK 的启发式控制分开。随后读[v2 的回访与换端对照](../notes/kv-cache-optimization.md#routing-without-switching)，区分可以换副本、实际换过副本与吞吐来源。会话成功与恢复仍需另验。
 
 ## Prefill-and-network-scheduling
 
@@ -121,3 +125,7 @@ endorsement: ai-candidate
 在[静态四位内核](../notes/kv-cache-optimization.md#four-bit-kernels-and-request-cost)之后，读[运行时降位与验证后提交](../notes/kv-cache-optimization.md#dynamic-precision-and-output-commit)：先问位平面是否真正归还整块，再问临时token何时成为对外输出，最后核联合请求SLO与质量。指定INT8路径的逐位参照不替代BF16或跨厂商保证。
 
 在[混合检查点](../notes/kv-cache-optimization.md#hybrid-checkpoints)之后，读[恢复集合的条件价值](../notes/kv-cache-optimization.md#conditional-value-of-recovery-sets)：先确定哪些对象共同构成有效恢复点，再按当前保留集合和所在层级计算边际费用；最长前缀、单块热度和最便宜恢复路径不必相同。
+
+再看[下一轮到达前的检查点选择](../notes/kv-cache-optimization.md#checkpoint-choice-before-arrival)。当续写和改写能匹配的边界不同，先判断每个状态能恢复哪些请求，再用回载成本计算各自能省下多少重算。
+
+当许多会话共享内存池时，转到[恢复需求与会话准入](../notes/session-cache-pressure-and-metastability.md#recovery-obligations)。先按共享的 KV 前缀和逐点保存的循环状态计算所需页数，再看提前缩短保护范围如何改变并发量。

@@ -29,7 +29,9 @@ endorsement: ai-candidate
 
 ## Dating-and-independent-calibration
 
-[放射性碳校准与年龄反演](../notes/radiocarbon-calibration-and-age-identifiability.md)可在指数衰减之后独立阅读；另需理解测量误差、概率分布和先验。先看初始碳-14为何需要独立定年档案，再区分绝对树轮与浮动序列，最后用非单调曲线理解多峰。其[来源范围](../sources/reimer-intcal20-2020.md)只覆盖 IntCal20 指定部分，未运行校准软件。
+[放射性碳校准与年龄反演](../notes/radiocarbon-calibration-and-age-identifiability.md)可在指数衰减之后独立阅读，另需理解测量误差、概率分布和先验。先看初始碳-14 为何需要独立定年档案，再区分绝对树轮与浮动序列，用 [IntCal20 的局部起伏](../sources/reimer-intcal20-2020.md)理解单点反演为何可能多峰。
+
+接着读[993 年突升与遗址木材的末圈](../notes/radiocarbon-calibration-and-age-identifiability.md#annual-event-and-timber)，看已知年距与逐年参考值怎样共同定位序列。先找三件木材各自拟合最佳的年份，再看邻年能否排除，最后判断从树木末圈推到加工时间还需哪些证据。
 
 ## Connections
 
@@ -37,6 +39,8 @@ endorsement: ai-candidate
 
 ## Open
 
-历史二次活性与残余成因如何由独立实验区分？固定几何/背景校准后，哪些数据足以分别估计供给与损失？现代 ThX 身份和父源长期衰变尚未补读，不能由本页有效模型直接推出。2026-11-18 已推进定年校准的独立问题，未解决历史残余机制；2026-12-09 先比较固定曲线下单样本、已知年距序列和地层先验的同模型结果。
+历史二次活性与残余成因如何由独立实验区分？固定几何与背景校准后，哪些数据足以分别估计供给与损失？现代 ThX 身份和父源长期衰变尚未补读，不能由本页有效模型直接推出。
+
+定年分支仍待比较固定曲线下单样本、已知年距序列和地层先验的同模型结果。遗址案例还更换了参考序列，因此要单独核查[图 2 工作簿的复算差异](../sources/paper-kuitems-norse-timber-1021.md#source-data)，尤其是 1022 年假设下用的逐圈输入和误差。
 
 [返回主题地图](_index.md)。
