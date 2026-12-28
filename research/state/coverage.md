@@ -1046,7 +1046,7 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 | 方向 | 本次推进和缺口 | 下一次复评 |
 | --- | --- | --- |
 | [缓存学习](../../content/questions/greedy-value-improvement.md) | 复查出版、作者与公开实现入口，确认仍只读到 v1。终止、重置、终端价值执行核查为 partial，保持 researching。 | 2027-01-04，仅在可取得正式全文、新版本或作者明确给出的实现时增读。有实质新入口可提前。 |
-| [首次重复](../../content/notes/repetition-memory-and-plurality-consensus.md#odd-cycles) | A2 分开固定分组何时够用和哪些图必达一致。奇环证明仅含二元意见，未判断原多数能否取胜。 | 2027-01-04，考察三种意见时同票边能否通过有限步产生，保留同步与邻居抽样。 |
+| [首次重复](../../content/notes/repetition-memory-and-plurality-consensus.md#odd-cycles) | A2 区分固定分组何时够用，以及在哪些图上几乎必然达成一致。奇环证明仅含二元意见，未判断原多数能否取胜。 | 2027-01-04，考察三种意见时同票边能否通过有限步产生，保留同步与邻居抽样。 |
 | [前缀抖动](../../content/notes/session-cache-pressure-and-metastability.md#fleet-deadlines) | A1 已核多副本干预。按时限和未完成者计数，缺同会话的等待与换端日志。 | 2027-01-04，优先查原始准入时间、换端和重算量，核每对会话的得失。 |
 | [植物物候](../../content/maps/ecology-and-dynamics.md#phenology) | C1 首次覆盖。两个起点和两种速率可以给出相同天数。图 1 数据无法直接确定各组转暖后的速率。 | 2027-01-18，找同品种、同萌芽判据的连续耐寒测量。 |
 | [循环写入](../../content/notes/kv-cache-mechanism.md#loop-writes) | B1 在已有缓存有效性条件上增加产生写入时的读取历史。整页计数不能直接换算提速。 | 2027-01-04，核分段切换、批组成与相同缓存预算下的端到端代价。 |
