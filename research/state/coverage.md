@@ -1064,3 +1064,28 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 - [迁移](../../content/questions/storage-migration-evaluation.md)、[来源缺口](../../content/questions/storage-source-evidence.md)、[跨层实验](../../content/questions/web3-evaluation-evidence.md)仍分别需固定实现的写入与回放时序、多源正文和冷热计费澄清、相同口径的端到端结果。
 - 直存、剪枝、投机与服务能耗仍缺完成字节与延迟错误、修复工件和部署代价、同请求的预填窗口和背景功率。收尾与取消需跟踪资源释放。传输、部署、任务成本与扩容仍需固定请求集、生成依赖和逐项得失。PicoVMs、NOAH、EdgeEnergyBench 仍待运行、证明或题录澄清。
 - 地球物理、形态发生和电生理仍缺独立年代与跨脊剖面、稳定图样对应的物质测量、同速率下的曲线。非线性预测还需要固定误差范数下的高精度步长比较。未以今天的物候学回归替代独立动力学证据。
+
+## 2026-12-29 · 分阶段判决、分组交付、昆虫定向、年轮和储能
+
+[晨报](../digests/2026-12-29.md)与[待审清单](../review.md)新增五项。历史反馈按[两条原始评论](../feedback/2026-12-29.md)去重。研究对象和版本见[当日来源](sources.md#evidence-2026-12-29)。下面的复评日期均用上海时间。
+
+| 方向 | 本次变化与缺口 | 下次复评 |
+| --- | --- | --- |
+| [主题页的证据](../../content/notes/document-cues-and-semantic-preservation.md#stage-verdicts) | A1 已算出汇总表允许的交叉计数范围。逐事实判决须申请，未取得。 | 2027-01-05 优先公开的同一事实跨阶段标签和原段落。保留 01-01 的[读者复述](../../content/questions/evaluate-note-splitting.md)问题。 |
+| [检索服务](../../content/notes/storage-latency-and-slo.md#cohort-delivery) | B1 区分最坏计数分配和实际延迟组。窗口抽查补出最大间距条件。 | 2027-01-05 核逐条时刻、参考组及组内未服务数，加入前十段不可覆盖的约束。 |
+| [昆虫定向](../../content/maps/sensory-neuroscience-and-coding.md#insect-orientation) | C1 首次进入动物行为学的夜间定向。缺少逐对转角正负，不能独立重建等亮组方向。 | 2027-01-19 找亮点方位与整体梯度分开的干预及逐对转向。 |
+| [木材末年](../../content/notes/radiocarbon-calibration-and-age-identifiability.md#missing-reference-years) | A3 补早年值与半单位木样舍入均不足以消除分歧。图 1c 的程序不回答图 2 的实际输入。 | 2027-01-05 仅凭逐年匹配程序、不同参照列或明确勘误推进。保留 01-12 缺轮和使用时点回访。 |
+| [容量与中间需求](../../content/notes/storage-time-aggregation-and-dual-values.md#capacity-and-overflow) | A2 已给容量损失公式和中途有负荷时下界可达条件。 | 2027-01-05 优先中途库存越界后的最低成本，或同一时序的原始解与对偶量。 |
+
+### 其余到期项
+
+[多步投影梯度](../../content/notes/projected-gradient-same-radius.md)补查完整步长的严格改进系数，未核 §3.2–3.5 全部权重和剩余项。[乘子步长](../../content/notes/two-block-admm-multiplier-step.md)仍缺折扣参数上一致的估计及去折扣的完整推导。2027-01-05 按原引理复评，保留 12-30 的六步点列问题。B 的跨话题传播和随机梯度步长同在 01-05 按假设复评。
+
+[跨轮恢复](../../content/notes/session-cache-pressure-and-metastability.md#recovery-obligations)与[单槽选择](../../content/notes/kv-cache-optimization.md#checkpoint-choice-before-arrival)重查版本和代码链接，仍缺同一批会话的逐页回收、失效、等待、重算及交付。SluiceKV 的早停和准入对照只到负载分组，未解决这些缺口。2027-01-05 先核留出段选择对单段的依赖和原始事件表。
+
+以下项目是库内复评。当天外查优先核有原始计数、工作簿或可直接推导的问题。缺口只描述现有资料范围，均于 2027-01-05 按所列条件再评。
+
+- Caesura、填充投机、时变意见、BRACE、MTP 迁移、KVCC 仍待排队及外发事件、跨时段影响条件、配对运行或实现参照。分支验证、动态位宽和归约数值一致仍需固定版本、同请求概率和完整输出。编辑、联合长度与回放身份分别缺普通流量门槛、固定边际的配对输入、原矩阵对应的引擎事件。
+- [滚动预测](../../content/notes/epidemic-forecast-interval-validation.md)需要逐起报日可见的选种记录。[副本失效](../../content/notes/storage-replica-reliability.md)缺退役与短修时序。[频率稳定度](../../content/maps/metrology-and-frequency-stability.md)缺已知参考贡献与间隙的序列。[进化与选择](../../content/maps/evolution-and-selection.md)还要匹配亲本性状、完整繁殖终点和后代记录。
+
+[光合碳代谢](../../content/maps/biochemistry-and-enzyme-kinetics.md)在本轮三周轮换点复核讲演证据。讲演图的计数与相对储量口径不同，仍缺可归属的逐时计数及重复记录，2027-01-19 再评。最近三次 C 是电分析化学、植物物候、昆虫定向。12-30 膜融合、12-31 拍卖及至 01-18 的既定回访保留。2026-10-28/A1 仍按 01-04 的作者实现条件推进，未重复导入或改变选题权重。

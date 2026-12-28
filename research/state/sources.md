@@ -1118,3 +1118,72 @@ B 的五项均补查 12 月 16 日公告。三项首次提交在本周窗口内�
 | Rivujit Das、Srirupa Datta，[Does Sparse Attention Fail the Heads That Copy?](https://arxiv.org/abs/2612.40731v1) · arxiv:2612.40731 | 新预印本 v1，12-24 10:29:06 首提，25 日公告。题录和摘要。 | 研究与启发均高。共享索引和逐头读取的总预算未核，效果证据低。 |
 | Michael G. North、Al P. Kovaleski，[Time to budbreak is not enough](../../content/sources/north-kovaleski-budbreak.md) · doi:10.1093/aob/mcad182 | 新见旧作。预印本 doi:10.1101/2022.09.15.508138 于 2022-09-16 首提，期刊 2023-11-16 在线。读引言、图 1 题注与邻段、Box 1、相关方法及作者表和程序指定段。 | C1 研究价值中，增加物候学独立分支。启发价值高，起点和速率可抵消。原表重计可靠性高，机制归因中。卷期与样本年标差异见来源页。 |
 | Frederik Baumgarten、Constantin M. Zohner、Arthur Gessler、Yann Vitasse，[Chilled to be forced](https://pubmed.ncbi.nlm.nih.gov/33577087/) · doi:10.1111/nph.17270 | 新见旧作。2021-03-19 在线，5 月卷期。题录、摘要与方法片段。 | 研究与启发均中。比较木本植物的低温经历，初筛未取得匹配耐寒测量，跨研究对照证据低。 |
+
+## 2026-12-21 至 28 日的延伸阅读
+
+各日的知识页、来源和延伸推导按原编号列在下方。阅读顺序、正文、待审范围和当日回执仍见各日晨报。
+
+### Links-2026-12-21
+
+- B1 的[追加后输出推导](../../content/notes/kv-cache-optimization.md#attention-after-append)及[精度分配与评测出处](../../content/sources/paper-append-observational-distortion.md)。
+- B2 的[改写费用分解](../../content/notes/kv-cache-optimization.md#when-to-edit-cached-history)及[计价与回放条件](../../content/sources/paper-lazysweep.md)。
+- C1 的[房间声学地图](../../content/maps/room-acoustics.md)、[吸声位置与分频推导](../../content/notes/absorber-placement-and-room-decay.md)、[小听音室表格](../../content/sources/chojnacki-absorber-placement-2026.md)和[模拟教室曲线](../../content/sources/cucharero-absorber-placement-2019.md)。
+- A1 的[路由与回访比较](../../content/notes/kv-cache-optimization.md#routing-without-switching)及[PARK 两版原文位置](../../content/sources/paper-park.md#routing-and-baselines)。
+- A2 的[完整胜率界与持票人配对比较](../../content/notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners)及[规则来源](../../content/sources/paper-dejavu-plurality.md#conditional-winners)。
+
+### Links-2026-12-22
+
+- C1 的[年轮定年与归因](../../content/notes/radiocarbon-calibration-and-age-identifiability.md#annual-event-and-timber)保留[遗址计算用列](../../content/sources/paper-kuitems-norse-timber-1021.md)和[参考年表的取样范围](../../content/sources/paper-buentgen-radiocarbon-events.md)。
+- B1 的[恢复需求与准入](../../content/notes/session-cache-pressure-and-metastability.md#recovery-obligations)及[实验范围](../../content/sources/paper-obligo.md)补充保护条件。A2 的[单槽选择](../../content/notes/kv-cache-optimization.md#checkpoint-choice-before-arrival)及[算法对照](../../content/sources/paper-premix.md)讨论冷启动和队列提示。
+- A1 的[任意时长推导](../../content/notes/storage-time-aggregation-and-dual-values.md#self-discharge)保留[原调度假设](../../content/sources/paper-storage-exact-time-aggregation.md)。B2 的[单步证明与取等条件](../../content/notes/projected-gradient-same-radius.md)附[原文位置](../../content/sources/paper-projected-gradient-same-radius.md)。
+
+### Links-2026-12-23
+
+- A1 的[固定未知位置与双光子读出](../../content/notes/aperture-shaping-and-resolution-criteria.md#fixed-unknown-source)和[原研究的假设](../../content/sources/lu-one-versus-two-2018.md#fixed-location)。
+- A2 的[六步循环推导](../../content/notes/two-block-admm-multiplier-step.md#six-step-geometry)和[两版矩阵及精确内积](../../content/sources/paper-tao-short-admm-cycles.md#six-step-data)。
+- C1 的[个人分类与找异](../../content/notes/phoneme-labels-and-abx-discrimination.md#voice-onset-time)和[图表、样本与阅读范围](../../content/sources/abramson-lisker-voice-timing.md)。
+- B2 的[稀疏索引与可复用前缀](../../content/notes/kv-cache-mechanism.md#sparse-index-and-prefix-reuse)和[同一解码器的对照](../../content/sources/paper-foliokv.md#same-decoder)。
+- B1 的[六人算例与人数条件](../../content/notes/group-size-and-opinion-consensus.md#six-people)和[正文命题及附录依据](../../content/sources/paper-spiral-of-silence.md)。
+
+### Links-2026-12-24
+
+- B1 的[等待和全池能量](../../content/notes/storage-latency-and-slo.md#waiting-and-pool-energy)及[四组对照和测量口径](../../content/sources/paper-waiting-and-pool-energy.md)。
+- A2 的[三轮错误和两种问法](../../content/notes/trace-evidence-and-diagnostic-verdicts.md#repeated-verdicts)及[症状表与冻结答卷](../../content/sources/paper-traceassist.md#paired-records)。
+- C1 的[气团配对与位温错配](../../content/notes/antarctic-ozone-and-air-mass-matches.md)及[气球研究和飞机摘要](../../content/sources/antarctic-ozone-and-air-mass-matches.md)。
+- A1 的[分片信息下界](../../content/notes/kv-cache-optimization.md#latest-value-information)、[日志回查](../../content/notes/kv-cache-optimization.md#looking-up-the-log)及[原文分片评测](../../content/sources/paper-tally-retention.md#shard-evaluation)。
+- B2 的[迟开信用与七轮构造](../../content/notes/timestamped-admission-and-prefix-budgets.md#reserving-for-future-arrivals)及[模型、约束与证明范围](../../content/sources/paper-scheduling-service-constraints.md)。
+
+### Links-2026-12-25
+
+- A1 的[上下界证明](../../content/notes/storage-placement-and-migration.md#twenty-reads)和[原模型](../../content/sources/paper-log-free-replication.md#read-budget)。
+- A2 的[长度交集](../../content/notes/storage-latency-and-slo.md#first-chunk-and-length)和[客户端及逐请求记录](../../content/sources/paper-vllm-baseline-identity.md#length-records)。
+- B1 的[方向与选层](../../content/notes/numerical-conditioning-and-stability.md#key-error-direction)和[模型实验](../../content/sources/paper-quantized-key-errors.md)。
+- C1 的[换算检验](../../content/notes/electroactive-area-and-calibration.md)和[原始测量表](../../content/sources/trachioti-graphite-electrode-area-2023.md)。
+- A3 的[精确枚举](../../content/notes/bell-local-models-and-event-ready-tests.md#setting-checks)和[论文的模拟口径](../../content/sources/hensen-settings-choices-2016.md)。
+
+### Links-2026-12-28
+
+- A2 的[分组与奇环证明](../../content/notes/repetition-memory-and-plurality-consensus.md#sampling-without-self)及[原规则](../../content/sources/paper-dejavu-plurality.md#topology-scope)。
+- A1 的[按时完成数](../../content/notes/session-cache-pressure-and-metastability.md#fleet-deadlines)及[版本和分组表](../../content/sources/paper-cache-trap-renewal.md#fleet-evidence)。
+- C1 的[起点和速率](../../content/notes/budbreak-and-cold-hardiness.md)及[葡萄芽原表](../../content/sources/north-kovaleski-budbreak.md)。
+- B1 的[逐层推理](../../content/notes/kv-cache-mechanism.md#loop-writes)和[实测条件](../../content/sources/paper-loop-writes.md)。
+- A3 的[配对比较](../../content/notes/kv-cache-optimization.md#paired-online-errors)及[逐题数据](../../content/sources/paper-append-observational-distortion.md#paired-artifact)。
+
+## Evidence-2026-12-29
+
+2026-12-29 按研究对象去重，A 六项、B 四项、C 两项。限定深读 A1、A2、A3、B1、SluiceKV 和 C1。论文的同版补件、数据表和复算归到同一项。下表 12 月的 arXiv 时间均指 2026 年首次提交的 UTC 时间，九项题录本次均仅列 v1。B 四项为窗口内新预印本，均于今天首次识别。A 复查原有研究，C 为新见旧作。
+
+| 研究与身份 | 本次范围和版本 | 增量、取舍和可信度 |
+| --- | --- | --- |
+| Callin M. Switzer、Juan Pablo De la Cruz Weinstein，[RAG over Compiled LLM-Wikis vs. Raw Documents](../../content/sources/paper-compiled-wikis.md) · arxiv:2612.35420 | 12-21 18:29:26，12-28 首读。回查实验 B 第 2、3、4、5、7 节相关段落，表 4、6 和附录 D、E。 | A1 研究和启发价值高。首次未通过与最终支持需按同一条事实交叉记录。表值与计数界可靠性高，逐条判决未取得。 |
+| Sonja Wogrin、Luca Santosuosso，[Necessary and Sufficient Conditions for Exact Time Series Aggregation with Storage Constraints](../../content/sources/paper-storage-exact-time-aggregation.md) · arxiv:2612.07609 | 12-04 15:01:57，12-08 首读。复核 II-A 和 II-C 的变量界和聚合方式。 | A2 研究价值高，推进 12-22 的容量限制问题。启发高，库存差额要比较而非逐次累加。模型内 AI 推导可靠性高，未核现实负荷。 |
+| Margot Kuitems 等，[Evidence for European presence in the Americas in AD 1021](../../content/sources/paper-kuitems-norse-timber-1021.md#partial-sums) · doi:10.1038/s41586-021-03972-8 | 2021-10-20 在线，2022 年卷期，12-22 首读。复查方法、图 2 工作簿，增读补充说明 5 指定页、报告表第 1 页、审稿往返第 7 和 12 页及 E2-2 的图 1c 输入。 | A3 研究和启发价值高。利用非负性审查不完整的逐年参照。指定列下界可靠性高，原程序的列和解释未定。 |
+| Yinlu Wei、Zhihan Zhu、Yong Xia，[投影梯度与同半径降幅](../../content/sources/paper-projected-gradient-same-radius.md) · arxiv:2612.29890 | 12-18 02:17:48，12-22 首读。题录、[§3.5 推论 1 及式 (3.20) 后的系数](https://arxiv.org/html/2612.29890v1)，未核完整证明。 | 研究价值高，完整的第二步与可任意缩短的末步条件不同。启发中。代数复核可靠性高，缺多步引理和附录连接，不作独立证明推荐。 |
+| Shanfeng Huang、Zhou Fang、Song Xiao、Hai Du，[Obligo](../../content/sources/paper-obligo.md) · arxiv:2612.30793 | 12-18 13:53:08，12-22 首读。核[题录](https://arxiv.org/abs/2612.30793)及[正文的 GitHub 指针](https://arxiv.org/html/2612.30793v1)。 | 研究价值高，启发增量低。版本可核，相关项目引用未提供可归属的逐页恢复和完成事件。 |
+| Yi Pan 等，[Premix](../../content/sources/paper-premix.md) · arxiv:2612.17776 | 12-10 23:24:48，12-15 首读。核[题录](https://arxiv.org/abs/2612.17776)及[正文的 GitHub 指针](https://arxiv.org/html/2612.17776v1)。 | 研究价值高，启发增量低。版本可核，未见足以比对同请求排队、回载和重算的原始记录。 |
+| Lin Huang、Yujuan Tan、Weisheng Li、Lixiang Zeng、Kun Yang、Suihan Xiao，[Rank-Preserving Pruning and the Limits of Aggregate SLOs in Deadline-Constrained Multi-Evidence Retrieval](../../content/sources/paper-multi-evidence-deadlines.md) · arxiv:2612.36494 | 12-22 07:55:45，23 日公告。图 1、式 (1)–(4)、定理 2–3、VI.A–C、表 IV、图 5、式 (18) 与讨论。 | B1 研究和启发价值高，给出组内保证和漏检原因。整数界可靠性高，回放结论中，未取得逐次记录。 |
+| Zhuofan Zhao、Yang Xu、Hongli Xu、Yonghai Gong，[SluiceKV](https://arxiv.org/html/2612.39579v1) · arxiv:2612.39579 | 12-23 17:32:51，24 日公告。§2.2、§3.2 图 3a 与表 1、§4.3、§5.1–5.3 表 2 有关行、§5.7。 | 研究和启发价值高。8B、4 GB、固定预取顺序两组中，只停慢读相对只优先准入就绪请求的达标速率差分别为 +0.0913、−0.0642 请求/秒。表值可靠性高，迁移中低。前缀长度、到达率及读放大同时改变，八段留出比较去掉唯一获益段后选择收益反向。优先保留有计数保证的 B1。 |
+| Isabela Tellechea Coluccio、Mircea Petrache、Andrés Abeliuk，[Opinion Dynamics Across Coupled Topics](https://arxiv.org/abs/2612.37380v1) · arxiv:2612.37380 | 12-22 16:15:11，23 日公告。题录及摘要。 | 研究中、启发高，跨话题共性和差异的传播有别。未核耦合条件，向离散门槛模型外推的可靠性低。 |
+| Luwei Bai、Baoyu Zhou，[A Near Optimal Stepsize Schedule for Stochastic Gradient Method in Smooth Convex Optimization](https://arxiv.org/abs/2612.38556v1) · arxiv:2612.38556 | 12-23 08:22:11，24 日公告。题录及摘要。 | 研究和启发均高。末次误差需分清跨维度的阶和固定维度、特定噪声区间的最优性。证明未读，保证待核。 |
+| James J. Foster 等，[Stellar performance](../../content/sources/foster-stellar-orientation.md) · doi:10.1098/rstb.2016.0079 | 2017-04-05 卷期，数据 doi:10.6084/m9.figshare.4509365.v1 于 2017-01-03 发布。第 2–4 节指定段、图 3、5、6 题注、表 1–2 及数据表。 | C1 研究中、启发高。轴向均值在缺少逐对转向时仍能计算。九档复算可靠性高，方向量只部分可核。亮点与整体亮度作用未分离。 |
+| Marie Dacke、Emily Baird、Marcus Byrne、Clarke H. Scholtz、Eric J. Warrant，[Dung Beetles Use the Milky Way for Orientation](https://pubmed.ncbi.nlm.nih.gov/23352694/) · doi:10.1016/j.cub.2012.12.034 | 2013-01-24 在线。题录、摘要、天文馆实验片段和[更正记录](https://pubmed.ncbi.nlm.nih.gov/40651468/)的题录及检索片段，更正 doi:10.1016/j.cub.2025.07.022，2025-07-11 在线。 | 研究和启发中。离场用时无法单独判别相对方向，未核完整更正，不采用速度值。对本次方向判断的可靠性低。 |
