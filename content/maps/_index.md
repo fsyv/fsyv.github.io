@@ -47,7 +47,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [昼夜节律与生物时钟](chronobiology-and-circadian-clocks.md) | 自由运行、分子转录和局部干预怎样区分内部振荡与行为输出？ |
 | [电化学与储能](electrochemistry-and-energy-storage.md) | 可逆宿主、电极配对与界面怎样共同支持器件，材料理论能量为何不同于电芯能量？ |
 
-[感觉神经科学与编码](sensory-neuroscience-and-coding.md)从受体组合、浓度与轴突投射进入，说明细胞身份怎样保留刺激差异，并把感知读出的证据单独留下。
+[感觉神经科学与编码](sensory-neuroscience-and-coding.md)从受体组合、浓度与轴突投射进入，说明细胞身份怎样保留刺激差异，并把感知读出的证据单独留下。另从[夜行昆虫的出口方向](sensory-neuroscience-and-coding.md#insect-orientation)看头顶光带的两端能否区分。
 
 [细胞生物学与膜运输](cell-biology-and-membrane-transport.md)从区室运输读出、最小膜融合重构与 ATP 回收进入，区分整体依赖、组分充分性和持续循环条件。
 

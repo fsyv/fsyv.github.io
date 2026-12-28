@@ -27,6 +27,8 @@ endorsement: ai-candidate
 
 LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-reuse)→[物理放置与计时](../notes/kv-cache-optimization.md#placement-and-timing)→[质量/时延联合成功](../notes/storage-latency-and-slo.md#joint-success)阅读：先检查复用改变了什么，再检查访问成本，最后判断请求是否成功。
 
+若服务可以拒绝请求，接着读[总体达标与分组交付](../notes/storage-latency-and-slo.md#cohort-delivery)。先把拒绝的可答请求放回分母，计算最多有多少损失可以集中在一组，再用[窗口起点的间距](../notes/storage-latency-and-slo.md#monitoring-offsets)判断固定切窗会漏掉多长的连续违规。
+
 [跨调用 KV 驻留](../notes/kv-cache-optimization.md#residency-and-accessibility)扩展容量问题：回收时限、对象表示和路由可访问性分别改变哪项成本？生产遥测的替身估计与 pooled 回放不能直接回答真实副本预算和请求耗时。
 
 在迁移分支先问源端能提供什么信息。[仅靠分页的首次复制](../notes/storage-placement-and-migration.md#paginated-replication)用相同回复下的不同历史推导写入量，说明为什么仅知道表的最大行数还不足以估计迁移开销。再看[结束标志与读预算](../notes/storage-placement-and-migration.md#twenty-reads)，比较两种可排除的区间，理解为什么已经取得全部必要样本，有时还需再问一页才能少写一行。

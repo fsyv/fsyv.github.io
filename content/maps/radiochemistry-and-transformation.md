@@ -33,6 +33,8 @@ endorsement: ai-candidate
 
 接着读[993 年突升与遗址木材的末圈](../notes/radiocarbon-calibration-and-age-identifiability.md#annual-event-and-timber)，看已知年距与逐年参考值怎样共同定位序列。先找三件木材各自拟合最佳的年份，再看邻年能否排除，最后判断从树木末圈推到加工时间还需哪些证据。
 
+再用[缺失参考年份与偏差下界](../notes/radiocarbon-calibration-and-age-identifiability.md#missing-reference-years)检验同一案例。先判断已知项能否单独越过整组门槛，再区分缺少的早年数据和已覆盖年份的计算差异。
+
 ## Connections
 
 与[分子遗传实验识别](molecular-genetics-and-experimental-inference.md)是结构类比：分离或追加处理能够制造单个平均量没有的可观察差异。没有把生物复制与核转变等同，也没有从相同指数形式推定同一微观机制。
