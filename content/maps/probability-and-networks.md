@@ -79,7 +79,9 @@ endorsement: ai-candidate
 
 在拓扑生成之后，先读[首次重复共识](../notes/repetition-memory-and-plurality-consensus.md)的同步抽样规则，理解两轮平方放大的条件，再用四节点反例检验票数能否决定下一步分布。[三节点有限终局](../notes/repetition-memory-and-plurality-consensus.md#finite-absorption-and-three-probabilities)用意见与记忆配对求吸收，区分条件采纳概率、群体份额和最终胜率。
 
-最后比较[五节点的两种记忆](../notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners)，看相同公开历史下，知道记忆内容为何能改变对赢家的预测。只看分组统计量能把终局预测误差控制到多小，仍是开放问题。这里依赖带自环的同步完全图，有限例不给出任意网络或账本的安全保证。
+接着比较[五节点的两种记忆](../notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners)，看相同公开历史下，知道记忆内容为何能改变对赢家的预测。只看分组统计量能把终局预测误差控制到多小，仍是开放问题。这里依赖带自环的同步完全图，有限例不给出任意网络或账本的安全保证。
+
+改成只能抽邻居后，先读[固定分组与下一轮分布](../notes/repetition-memory-and-plurality-consensus.md#sampling-without-self)，用边和缺边检验哪些点可以合并计数。再读[奇环与最终一致](../notes/repetition-memory-and-plurality-consensus.md#odd-cycles)，用四环的两种初态区分精确预测、最终一致和多数取胜。后两节是对同步邻居抽样的候选推导。
 
 ## Group-meetings
 

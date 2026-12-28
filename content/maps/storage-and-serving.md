@@ -53,6 +53,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 回到混合模型的[等待期准入](../notes/session-cache-pressure-and-metastability.md#recovery-obligations)，区分回收物理页和缩短恢复计划。对照只追加与频繁改写时的两组消融，再按整个会话的时延目标比较动态准入和固定上限。
 
+再看[四副本的路由与完成时限](../notes/session-cache-pressure-and-metastability.md#fleet-deadlines)。先按计划到达划定同一批会话，纳入准入等待和未完成者，再逐档比较按时完成数，解释为何中位耗时和尾部耗时都较短的策略仍会在中间两档落后。
+
 [工具并发与批次收尾](../notes/storage-latency-and-slo.md#batch-completion-and-environment)与开放到达的缓存陷阱使用不同负载。先看固定任务集怎样在工具槽位受限时供给推理工作，再区分末任务终止、最后一段的长度以及会话成功。
 
 [服务配置与排队放大](../notes/storage-latency-and-slo.md#configuration-and-queueing)接续端到端目标：先核版本/分块 prefill，再核持续负载与吞吐不足，最后读时延分位数。它说明缓存结构之外的配置如何影响比较，不把残差全部归于单一架构。

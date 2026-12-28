@@ -28,6 +28,8 @@ endorsement: ai-candidate
 
 [稀疏索引与前缀复用](../notes/kv-cache-mechanism.md#sparse-index-and-prefix-reuse)提供另一种恢复条件。先追踪新查询如何选取历史位置，再判断主机与 GPU 上的哪些副本能安全回收。最后在相同解码器下区分读取变快与免去重算。
 
+[循环层的读写与前缀共享](../notes/kv-cache-mechanism.md#loop-writes)再问同一槽位里装的数值是否相同。先找两种策略第一次读取不同历史的位置，再看它能否影响下一层要保存的键和值。若前缀中途换过策略，还要核对各段边界。
+
 [舍入与执行条件](../notes/kv-cache-mechanism.md#rounding-and-execution)接在逻辑依赖与分支隔离之后：先固定随机性身份、输入和批组成，再核归约/舍入边界，最后单独比较容量与调度改变后的请求分组。ExactLoop的有限bitwise实验不等于完整服务任意负载或跨硬件恒同。
 
 [非前缀修复的上下文兼容](../notes/kv-cache-mechanism.md#contextual-compatibility)接在精确前缀与近似复用之后：先区分位置对齐和跨块条件化，再比较插入 full 目标与在当前 reuse 前文重算；条件 Q*、已知目标和 token 预算不能替代总体质量与部署时延。
@@ -69,7 +71,7 @@ endorsement: ai-candidate
 
 [WorldPager相似性与画质](../notes/kv-cache-optimization.md#revisit-similarity-and-quality)补充预测预取分支：归一LPIPS保留率超100%仍可伴随画质下降，须保留指标、分母、开发/测试和位宽条件。
 
-[归一化门控与 KV 淘汰](../notes/kv-cache-optimization.md#attention-gates-and-eviction)接在容量优化之后。先检查连续训练能否保留原样的稠密注意力，再区分头内排序、推理槽数与头间分配。接着看[追加词元后的输出](../notes/kv-cache-optimization.md#attention-after-append)，检验整行同乘可以约掉的条件为何随新词元加入而改变，再区分固定查询下的代数反例和多步预测分布的实测。
+[归一化门控与 KV 淘汰](../notes/kv-cache-optimization.md#attention-gates-and-eviction)接在容量优化之后。先检查连续训练能否保留原样的稠密注意力，再区分头内排序、推理槽数与头间分配。接着看[追加词元后的输出](../notes/kv-cache-optimization.md#attention-after-append)，检验整行同乘可以约掉的条件为何随新词元加入而改变，再区分固定查询下的代数反例和多步预测分布的实测。最后比较[逐提示的在线误差差异](../notes/kv-cache-optimization.md#paired-online-errors)，分清完整样本的均值差、事后删去极端配对的敏感性和新提示上的泛化效果。
 
 [掩码扩散的批量校验](../notes/masked-diffusion-speculative-simulation.md)是独立解码分支。先理解条件抽样，再区分预抽时钟与按序提交。相对于选定 CTMC 保持轨迹分布之后，再分别核目标串行调用数、单批成本和墙钟。
 

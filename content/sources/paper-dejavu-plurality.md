@@ -41,3 +41,9 @@ read_status: partial
 ## Conditional-winners
 
 2026-12-21 回访同一 v1 的题录和第 3 节，定位核对同步独立均匀抽样、允许抽到自己、空集合初始化及首次重复即采纳并清空的规则。[五节点条件胜率的翻转](../notes/repetition-memory-and-plurality-consensus.md#memory-and-conditional-winners)由 AI 根据这些规则枚举得到。该例区分已知公开历史与另知具体记忆两种预测条件。关于 Lemma 9 的解释沿用上次对第 4.2 节的阅读，此次未另审大规模收敛证明。
+
+## Topology-scope
+
+2026-12-28 回访同一 v1。[第 3 节](https://arxiv.org/html/2611.34534v1#S3)的模型允许抽到自己，要求同步、独立、均匀地读取上一轮意见。各点起初记忆为空，出现重复就采纳并清空，采纳自己的原意见也清空。[第 8 节](https://arxiv.org/html/2611.34534v1#S8)结尾的第三个问题把其他图和异步模型留作开放方向。
+
+[固定分组何时足够](../notes/repetition-memory-and-plurality-consensus.md#sampling-without-self)和[奇环与最终一致](../notes/repetition-memory-and-plurality-consensus.md#odd-cycles)是把抽样范围改为不含自身的邻居后所作的 AI 推导。前者只判定分组配对计数能否精确给出下一轮分布。后者限定有限连通简单无向图和二元意见。四环上的数值用独立邻居选择枚举，未用原文的多数胜率定理。这些结果没有解决原文针对更广模型的记忆分布分析，也未给出一般图上的初始多数胜率。

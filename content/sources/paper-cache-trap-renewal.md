@@ -39,3 +39,19 @@ Akshat Valse、Ali Jannesari，*Inside the Trap: A Renewal Law for Prefix-Cache 
 - [派生 costs.csv](https://github.com/AkshatValse/surviving-llm-stampede/blob/7bb94b768dc209ff43894f5f602716024dc9f7c6/results/nova/rescue_1716896x_pulled_20261031-070502/results/rescue_paper_data/20261031-071938/costs.csv) 第 2、6、10、14、18、22、26、30、34 行为九个 RESCUE 运行。计划数等于开始数，试验所计失败均为零，期末准入和暂停队列均空，仍有 5–36 会话未完成。seed 0 的额外客户端等待合计 53.11 会话·小时，由首次准入 36.84 与暂停 16.27 组成，排除引擎请求时间。
 
 这一增读支持[客户端恢复与固定窗验收](../notes/session-cache-pressure-and-metastability.md#client-gate-and-session-completion)。源码和限定数据可核，运行级检查涵盖一对原件与九次派生表。未重跑 GPU、独立核对九次所有原请求或核实预注册的独立时间戳。研究价值高在厘清实施与评价口径，启发价值高在同时检查两条队列、会话结果和等待代价，外部部署可靠性中。
+
+## Fleet-evidence
+
+Akshat Valse、Mahdi Samani、Ali Jannesari，*Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving*，[arXiv:2612.29390](https://arxiv.org/abs/2612.29390)，是对上文 2611.08902 的另编号扩展。新编号 v1 于 2026-12-17 18:50:32 UTC 首提，12 月 21 日仅查题录、摘要和作者说明。v2 于 12 月 21 日 05:24:54 UTC 提交。12 月 28 日增读 [v2 第 5.3 节、图 5a 图注和表 5](https://arxiv.org/html/2612.29390v2#S5.SS3)，以及[附录 B.5](https://arxiv.org/html/2612.29390v2#A2.SS5)的设计、路由、命中口径、表 24–25、版本变化及未完成会话处理。
+
+四个 SGLang 0.5.22 副本各用一张 A100 运行 Qwen2.5-7B-Instruct。名义输入为每副本参考到达率的 1.35 倍。聊天、模拟编程和单轮会话占 50%、35%、15%，会话间不共享前缀。运行共 8,700 秒。这里选取从第 1,200 秒起的一分钟内向单个副本追加 400 个编程会话的三种策略。转派先以未完成词元量除以全未命中时的词元吞吐估计等待。原副本估计值超过可选最小值的两倍、且相差至少 30 秒时才转派。EC4 还要检查接收方空位和排队状态。
+
+附录 B.5 的版本说明称，v1 的 13.7 倍只比较首个成功请求在指定窗口内就绪且最终完成的会话，漏掉此前的准入等待，两种策略选出的会话也不同。v2 用同一批运行改按计划到达选样，计入等待并保留未完成者，E4 与 EC4 的未舍入中位耗时之比为 6.35。该修订同时改变选样和计时，不能把比值变化全部归因于一项。这里依据 v2 的回顾，未另读 v1 表 21。
+
+作者仓库固定在 [8c5f5c7](https://github.com/AkshatValse/prefix-cache-thrashing/tree/8c5f5c7fbfcc2dc28caab9967c435c966eed1704)。支持[按整会话时限比较路由](../notes/session-cache-pressure-and-metastability.md#fleet-deadlines)的证据分三层。
+
+- [计划校验表](https://github.com/AkshatValse/prefix-cache-thrashing/blob/8c5f5c7fbfcc2dc28caab9967c435c966eed1704/configs/fleet/plan_checksums.json)中，同一种子的 S4、E4 和 EC4 报告相同的计划校验值和会话总数。[提取代码第 31–102 行](https://github.com/AkshatValse/prefix-cache-thrashing/blob/8c5f5c7fbfcc2dc28caab9967c435c966eed1704/reproduce/analysis/fleet_cost/extract_fleet_cost.py#L31-L102)按编号、到达时间、轮数和类别匹配常规会话。此处核对报告值和判据，未重建逐条计划。
+- [逐次耗时摘要](https://github.com/AkshatValse/prefix-cache-thrashing/blob/8c5f5c7fbfcc2dc28caab9967c435c966eed1704/reproduce/analysis/fleet_cost/fleet_session_cost.json)的各策略分种子记录给出完整群体和仅完成者的中位数，以及准入等待统计。到达窗内，E4、EC4 和 S4 各有 773、0 和 480 个会话未完成。EC4 在整个实验另有 199 个窗外会话被取消。仅完成者与全体中位数在种子 821 下的排序变化是本次 AI 对照。
+- [逐次完成比例](https://github.com/AkshatValse/prefix-cache-thrashing/blob/8c5f5c7fbfcc2dc28caab9967c435c966eed1704/reproduce/analysis/fleet_cost/cohorts.csv)与[作者统计检查](https://github.com/AkshatValse/prefix-cache-thrashing/blob/8c5f5c7fbfcc2dc28caab9967c435c966eed1704/reproduce/analysis/fleet_cost/verify_service.py)对应表 5 的 300、600 和 1,200 秒。表中每列分别取三个种子的中位数。S4 和 EC4 的第 95 百分位耗时分别为 1,923–2,201 秒和 1,133 秒，前者保留未完成时长上下界。本次 AI 另用数据文件里的 60 和 1,500 秒两列，按各自分母还原整数并比较五档累计数，未从论文里舍入到一位小数的百分比倒推。
+
+这些作者汇总允许核算分组总数和排序。未读取完整证明、取得逐请求原始日志或重跑硬件，无法仅由这三组计划估计新负载下的策略胜率。
