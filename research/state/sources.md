@@ -1175,7 +1175,7 @@ B 的五项均补查 12 月 16 日公告。三项首次提交在本周窗口内�
 
 | 研究与身份 | 本次范围和版本 | 增量、取舍和可信度 |
 | --- | --- | --- |
-| Callin M. Switzer、Juan Pablo De la Cruz Weinstein，[RAG over Compiled LLM-Wikis vs. Raw Documents](../../content/sources/paper-compiled-wikis.md) · arxiv:2612.35420 | 12-21 18:29:26，12-28 首读。回查实验 B 第 2、3、4、5、7 节相关段落，表 4、6 和附录 D、E。 | A1 研究和启发价值高。首次未通过与最终支持需按同一条事实交叉记录。表值与计数界可靠性高，逐条判决未取得。 |
+| Callin M. Switzer、Juan Pablo De la Cruz Weinstein，[RAG over Compiled LLM-Wikis vs. Raw Documents](../../content/sources/paper-compiled-wikis.md) · arxiv:2612.35420 | 12-21 18:29:26，12-28 首读。回查实验 B 第 2、3、4、5、7 节相关段落，表 4、6 和附录 D、E。补读 PDF 第 6、17 页图 2B、图 6、图 3 题注和图 6 矢量文件。 | A1 研究和启发价值高。首次未通过与最终支持需按同一条事实交叉记录。图 2B 按一位小数就近舍入，未覆盖数为 49 或 50，条件计数可靠性高。图 6 反推 49 依赖线性绘图，可靠性中。逐条判决未取得。 |
 | Sonja Wogrin、Luca Santosuosso，[Necessary and Sufficient Conditions for Exact Time Series Aggregation with Storage Constraints](../../content/sources/paper-storage-exact-time-aggregation.md) · arxiv:2612.07609 | 12-04 15:01:57，12-08 首读。复核 II-A 和 II-C 的变量界和聚合方式。 | A2 研究价值高，推进 12-22 的容量限制问题。启发高，库存差额要比较而非逐次累加。模型内 AI 推导可靠性高，未核现实负荷。 |
 | Margot Kuitems 等，[Evidence for European presence in the Americas in AD 1021](../../content/sources/paper-kuitems-norse-timber-1021.md#partial-sums) · doi:10.1038/s41586-021-03972-8 | 2021-10-20 在线，2022 年卷期，12-22 首读。复查方法、图 2 工作簿，增读补充说明 5 指定页、报告表第 1 页、审稿往返第 7 和 12 页及 E2-2 的图 1c 输入。 | A3 研究和启发价值高。利用非负性审查不完整的逐年参照。指定列下界可靠性高，原程序的列和解释未定。 |
 | Yinlu Wei、Zhihan Zhu、Yong Xia，[投影梯度与同半径降幅](../../content/sources/paper-projected-gradient-same-radius.md) · arxiv:2612.29890 | 12-18 02:17:48，12-22 首读。题录、[§3.5 推论 1 及式 (3.20) 后的系数](https://arxiv.org/html/2612.29890v1)，未核完整证明。 | 研究价值高，完整的第二步与可任意缩短的末步条件不同。启发中。代数复核可靠性高，缺多步引理和附录连接，不作独立证明推荐。 |

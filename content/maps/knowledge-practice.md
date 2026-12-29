@@ -21,7 +21,7 @@ description: "从笔记粒度出发，演示来源、理解和问题的学习顺
 ## Reading
 
 1. **先了解约束。** 阅读[系统建设需求](../sources/knowledge-system-requirements.md)，理解为什么优先保存完整因果链，而不机械追求原子化。
-2. **再核对输入表示。** [文档转换与语义线索](../notes/document-cues-and-semantic-preservation.md)区分文字保留、标记保留和任务表现；它是比较编辑组织前的测量前提，不证明拆分有效。接着看[分阶段判决与答案覆盖](../notes/document-cues-and-semantic-preservation.md#stage-verdicts)，理解为什么最终答出一条事实，仍需回查主题页和取回的文字是否为它提供了依据。
+2. **再核对输入表示。** [文档转换与语义线索](../notes/document-cues-and-semantic-preservation.md)区分文字保留、标记保留和任务表现；它是比较编辑组织前的测量前提，不证明拆分有效。接着看[分阶段判决与答案覆盖](../notes/document-cues-and-semantic-preservation.md#stage-verdicts)，对照图中比例和表中总数，算出多少事实在主题页和答案里都没通过检查，再看为什么改写的收益仍需另测。
 3. **再审综合范围。** [结论与整组证据](../notes/claim-scope-and-evidence-synthesis.md)检查同方面的支持、限制和冲突；有真实引用也不保证结论范围相称，模型评分不能代替用户判断。再读[语义修订与原句逻辑力度](../notes/claim-scope-and-evidence-synthesis.md#semantic-repair-and-logical-strength)：补条件与改中心量词不同，五档参照尚不构成唯一自动评分算法。
    结合[轨迹证据与诊断判决](../notes/trace-evidence-and-diagnostic-verdicts.md)的具体工程例：先分真实测量、故障门槛和完整解释，再回看结论范围。接着读[同一条轨迹的两种问法](../notes/trace-evidence-and-diagnostic-verdicts.md#thresholds-in-the-question)，检查评分所用的条件是否已告诉回答者。这里的问答差异不证明本库笔记组织改善读者理解。
 4. **再审视候选方法。** 阅读[何时应把一篇知识笔记拆成多篇？](../notes/when-to-split-a-note.md)，查看建议条件及目标读者边界。

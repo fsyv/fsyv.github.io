@@ -1071,7 +1071,7 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 
 | 方向 | 本次变化与缺口 | 下次复评 |
 | --- | --- | --- |
-| [主题页的证据](../../content/notes/document-cues-and-semantic-preservation.md#stage-verdicts) | A1 已算出汇总表允许的交叉计数范围。逐事实判决须申请，未取得。 | 2027-01-05 优先公开的同一事实跨阶段标签和原段落。保留 01-01 的[读者复述](../../content/questions/evaluate-note-splitting.md)问题。 |
+| [主题页的证据](../../content/notes/document-cues-and-semantic-preservation.md#stage-verdicts) | A1 由图 2B 和表 6 把编写首次未过且最终未覆盖的数量限至 49 或 50。图 6 柱高支持 49。逐事实判决须申请，未取得。 | 2027-01-05 优先公开的同一事实跨阶段标签和原段落。保留 01-01 的[读者复述](../../content/questions/evaluate-note-splitting.md)问题。 |
 | [检索服务](../../content/notes/storage-latency-and-slo.md#cohort-delivery) | B1 区分最坏计数分配和实际延迟组。窗口抽查补出最大间距条件。 | 2027-01-05 核逐条时刻、参考组及组内未服务数，加入前十段不可覆盖的约束。 |
 | [昆虫定向](../../content/maps/sensory-neuroscience-and-coding.md#insect-orientation) | C1 首次进入动物行为学的夜间定向。缺少逐对转角正负，不能独立重建等亮组方向。 | 2027-01-19 找亮点方位与整体梯度分开的干预及逐对转向。 |
 | [木材末年](../../content/notes/radiocarbon-calibration-and-age-identifiability.md#missing-reference-years) | A3 补早年值与半单位木样舍入均不足以消除分歧。图 1c 的程序不回答图 2 的实际输入。 | 2027-01-05 仅凭逐年匹配程序、不同参照列或明确勘误推进。保留 01-12 缺轮和使用时点回访。 |
