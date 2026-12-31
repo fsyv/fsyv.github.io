@@ -1089,3 +1089,26 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 - [滚动预测](../../content/notes/epidemic-forecast-interval-validation.md)需要逐起报日可见的选种记录。[副本失效](../../content/notes/storage-replica-reliability.md)缺退役与短修时序。[频率稳定度](../../content/maps/metrology-and-frequency-stability.md)缺已知参考贡献与间隙的序列。[进化与选择](../../content/maps/evolution-and-selection.md)还要匹配亲本性状、完整繁殖终点和后代记录。
 
 [光合碳代谢](../../content/maps/biochemistry-and-enzyme-kinetics.md)在本轮三周轮换点复核讲演证据。讲演图的计数与相对储量口径不同，仍缺可归属的逐时计数及重复记录，2027-01-19 再评。最近三次 C 是电分析化学、植物物候、昆虫定向。12-30 膜融合、12-31 拍卖及至 01-18 的既定回访保留。2026-10-28/A1 仍按 01-04 的作者实现条件推进，未重复导入或改变选题权重。
+
+## 2026-12-31 · 两类等待、降水订正、推理准入、入射光量和台站所有权
+
+[本日晨报](../digests/2026-12-31.md)与[累计决定](../review.md)新增五项。12 月 30 日在本批没有独立日报，今天复评两日到期问题，不补写当天运行。按[来源和阅读范围](sources.md#evidence-2026-12-31)区分外查与库内复评。[两条旧意见](../feedback/2026-12-31.md)不重复计入新决定。
+
+| 问题 | 新证据或仍缺的条件 | 下次复评 |
+| --- | --- | --- |
+| [判决与等待](../../content/notes/trace-evidence-and-diagnostic-verdicts.md#two-wait-maxima) | A1 复核轨迹 1759 的两个起点、局部窗口和整段最大值。没有逐条生成输入。 | 2027-01-07 优先固定同一份测量只加判据的配对，另核留出机器。 |
+| [降水观测](../../content/notes/snowfall-adjustment-and-time-scale.md) | C1 首次进入气象仪器的固态降水比较。高风速组的非零值全在第二冬。 | 2027-01-21 独立站点配对风速和雪强，分开漏测与时段错配。 |
+| [准入与汇总](../../content/notes/session-cache-pressure-and-metastability.md#final-call-and-task) | B1 复核同一任务内的三项时限，另查不同容量的负载点。缺逐任务记录。 | 2027-01-07 按任务匹配到达、准入、抢占和汇总，核同一计分分母。 |
+| [非正交模式](../../content/notes/aperture-shaping-and-resolution-criteria.md#nonorthogonal-modes) | A2 解除两光场正交限制，给出两种光量口径的错率及固定分选器偏移例。 | 2027-01-07 固定两次入射，核位置连续不确定时的读出损失。 |
+| [下降时钟](../../content/notes/descending-clock-auctions-and-feasibility.md#common-ownership) | A3 取得原刊，补弱群体保证与多站反例。频道求解器、超时记录和实际竞价影响未核。 | 2027-01-07 只用可归属的实际约束和按步可行性记录推进。 |
+
+### 到期复评
+
+[群体会面](../../content/notes/group-size-and-opinion-consensus.md)核原式与反复会面前提。缺组分布下的限制未由原命题给出。2027-01-06 先固定九人、八对一初态、全体两人组可选，比较少数派可否参加六人会。此次未列为新发现。[乘子步长](../../content/notes/two-block-admm-multiplier-step.md#six-step-geometry)回看两组点列，未取得固定低维的排除证据，保留 01-05 的解析条件复评，01-06 再查低维构造。以下均只按库内已知范围复评。外查优先有原始时间戳、可闭合推导和可核对原刊的项目。
+
+- 01-06 核[起声时间](../../content/notes/phoneme-labels-and-abx-discrimination.md#voice-onset-time)的个人分类和重复方向，保留 01-13 的非语音对照。膜运输仍缺独立于历史讲演的直接证据，免疫识别仍缺对应史料，两者 01-06 复评资料出处。生态预警与昼夜节律 01-07 再核采样时序和组织平均的区分。
+- 01-06 复评稀疏索引四种预填组合、历史增量能耗、近似状态与生成量、跨厂商前向和 SALT。分别缺在途引用和有效副本、计量窗口、同题输出质量、验收归档及进出队记录。StayPut、Retrobench、TierSim、Interlace、KVStripe、CertK、ZipBack 和调度界限仍需留出负载、布局与完成事件。晶体反演、遥测、输运采样与有限评分表分别缺联合权重、独立扰动、硬约束下的实际生成器及重执行约定，同日按原件可读性选择。
+- 01-07 核网关六窗电量的真实停止条件、分片更新真值和回查量、多个释放时钟的迟开代价。Cardea 未提供这些实验。在线判冷、单点校准与沙箱共享还缺运行配置、关闭缓存的批量记录和异常恢复证据。冷映射、XM-Sparse、TraCT、Fast Paxos、低精度最小二乘、OS 压缩、成像 ADMM、Episod、Willow、Sluice、意见图极限和 ReplayKV 仍待原始加载、故障时序、证明前提或可见成本，未重读正文，同日复评。
+- 01-07 按原始输出和步间事件复评 Same Text, Different Cache，另核前缀闭包的离散约束和 DocLayout-MM-RAG 的逐项标签。后者不替代 01-01 的读者复述和 01-05 的主题页逐事实判决。
+
+最近三次 C 为植物物候、昆虫定向和降水观测。既有 01-01 至 01-19 的其他排期保留。2026-10-28/A1 的作者实现仍按 01-04 回访，未用新论文替代。正式问题中的迁移、基础验证、学习和应用评价继续开放。
