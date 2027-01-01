@@ -11,7 +11,7 @@ endorsement: ai-candidate
 
 ## Overview
 
-感觉系统怎样用有限种细胞和连接保留外部刺激的差别？本路径从嗅觉自身的问题开始，把受体响应、分子身份、轴突投射与感知读出分别处理。当前嗅觉分支覆盖Buck与Axel2004两讲演的指定历史证据；空间分支新增Moser等2015综述的周期输入、发育与模块重映射。两支均限指定范围与AI教学例，不是神经编码全景综述；组织和判断均为候选。
+感觉系统怎样用有限种细胞和连接保留外部刺激的差别？本路径从嗅觉自身的问题开始，把受体响应、分子身份、轴突投射与感知读出分别处理。当前嗅觉分支覆盖Buck与Axel2004两讲演的指定历史证据；空间分支新增Moser等2015综述的周期输入、发育与模块重映射。昆虫行为分支从可见线索和出口方向检验动物辨认了什么。各分支测量的层次不同，组织和判断均为 AI 候选。
 
 ## Questions-and-branches
 
@@ -33,6 +33,10 @@ endorsement: ai-candidate
 空间分支另从“周期响应为何不唯一标出位置”进入，不把嗅觉作为其前提。先读[周期与位置](../notes/grid-modules-and-spatial-remapping.md#periodicity-and-position)，理解位置场和网格周期的区别；再读[发育与必要性](../notes/grid-modules-and-spatial-remapping.md#development-and-necessity)，用出现先后限制唯一输入说；最后看[模块与重映射](../notes/grid-modules-and-spatial-remapping.md#modules-and-remapping)，分开同模块协调观察、模块间对齐假说与独立组合计数。需要周期、空间平移和多路输入的基本概念，不要求先接受特定网络读出模型。
 
 嗅觉受体组合与网格模块组合只共享“联合模式可能区分单路响应无法区分的对象”的结构类比；分子身份、空间相位和行为任务不同，没有建立共同机制或数学等价。开放问题是独立操控模块关系是否会引起可预测的位置细胞切换，2027-01-05以该类原实验为回访入口，原件提前可得则提前推进；原嗅觉回访继续。
+
+## Insect-orientation
+
+昆虫行为学分支可单独阅读。先看[蜣螂自己选择的方向](../notes/axial-and-directional-orientation.md#choosing-a-heading)，再用圆周上的[方向与轴](../notes/axial-and-directional-orientation.md#direction-and-axis)解释为何有些量在缺少转动方向时仍能核算。最后比较[灯带亮度与定向](../notes/axial-and-directional-orientation.md#behavioural-evidence)，区分行为能用的线索和神经系统如何提取线索。若最亮点与整体较亮的一侧相反，蜣螂会跟随哪一个？
 
 ## Connections
 

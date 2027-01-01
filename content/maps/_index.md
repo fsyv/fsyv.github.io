@@ -22,7 +22,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [存储与推理服务](storage-and-serving.md) | 数据放在哪里、从哪里读取、何时值得搬动？ |
 | [优化与数值分析](optimization-and-numerics.md) | 参数变化后的模型保证与实际计算误差怎样分别核验？ |
 | [天文学与观测推断](astronomy-and-observational-inference.md) | 距离标尺、方向修正与独立检验怎样分开？ |
-| [地球物理与反演证据](geophysics-and-inverse-evidence.md) | 海底条带怎样记录运动，冰芯里的冰和空气为何需要两套年龄？ |
+| [地球物理与反演证据](geophysics-and-inverse-evidence.md) | 海底条带怎样记录运动，冰芯为何有两套年龄，气球怎样追踪同一团空气，测雪怎样区分总量和时间误差？ |
 | [生态与动力学](ecology-and-dynamics.md) | 局部恢复、有限扰动与临界转变预警怎样区分？ |
 | [信息、激励与集体选择](information-and-incentives.md) | 私人报告如何限制交易，个人一致偏好又为何不保证集体一致？ |
 | [遗传与实验识别](molecular-genetics-and-experimental-inference.md) | 密度分布与独立培养对照怎样区分分子复制、谱系历史及尚未识别的机制？ |
@@ -38,6 +38,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [电生理与动力学模型](electrophysiology-and-dynamic-models.md) | 固定电压识别的离子动力学怎样预测自由膜兴奋，预测为何不等于分子识别？ |
 | [晶体学与结构推断](crystallography-and-structural-inference.md) | 衍射位置怎样约束周期，强度又能区分哪些胞内排列？ |
 | [生化与酶动力学](biochemistry-and-enzyme-kinetics.md) | 饱和速率怎样由持续通量产生，相同曲线为何不唯一识别结合与解离？ |
+| [房间声学](room-acoustics.md) | 同量吸声材料换位置，频带、声源和扩散条件怎样改变对混响的判断？ |
 | [波动光学与成像](wave-optics-and-imaging.md) | 有限孔径怎样形成像，谷、旁瓣与光量怎样限定分辨判据？ |
 | [量子相关与实验检验](quantum-correlations-and-tests.md) | 局域模型怎样约束共同试次，缺测筛选与事件就绪怎样改变检验？ |
 | [非线性动力学与可预报性](nonlinear-dynamics-and-predictability.md) | 确定性和耗散为何仍可容纳初值分离，精度怎样约束条件预测期限？ |
@@ -46,7 +47,7 @@ description: "按照问题、前置依赖和学习顺序组织知识。"
 | [昼夜节律与生物时钟](chronobiology-and-circadian-clocks.md) | 自由运行、分子转录和局部干预怎样区分内部振荡与行为输出？ |
 | [电化学与储能](electrochemistry-and-energy-storage.md) | 可逆宿主、电极配对与界面怎样共同支持器件，材料理论能量为何不同于电芯能量？ |
 
-[感觉神经科学与编码](sensory-neuroscience-and-coding.md)从受体组合、浓度与轴突投射进入，说明细胞身份怎样保留刺激差异，并把感知读出的证据单独留下。
+[感觉神经科学与编码](sensory-neuroscience-and-coding.md)从受体组合、浓度与轴突投射进入，说明细胞身份怎样保留刺激差异，并把感知读出的证据单独留下。另从[夜行昆虫的出口方向](sensory-neuroscience-and-coding.md#insect-orientation)看头顶光带的两端能否区分。
 
 [细胞生物学与膜运输](cell-biology-and-membrane-transport.md)从区室运输读出、最小膜融合重构与 ATP 回收进入，区分整体依赖、组分充分性和持续循环条件。
 
