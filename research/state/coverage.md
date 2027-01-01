@@ -1112,3 +1112,28 @@ C 最近三次为古气候、强引力透镜时延宇宙学和建筑声学。12 
 - 01-07 按原始输出和步间事件复评 Same Text, Different Cache，另核前缀闭包的离散约束和 DocLayout-MM-RAG 的逐项标签。后者不替代 01-01 的读者复述和 01-05 的主题页逐事实判决。
 
 最近三次 C 为植物物候、昆虫定向和降水观测。既有 01-01 至 01-19 的其他排期保留。2026-10-28/A1 的作者实现仍按 01-04 回访，未用新论文替代。正式问题中的迁移、基础验证、学习和应用评价继续开放。
+
+## 2027-01-01 · 输出上界、时移背景、续页权限和混长分段
+
+[晨报](../digests/2027-01-01.md)新增四项，[累计清单](../review.md)共四十四项。按[本日证据](sources.md#evidence-2027-01-01)区分重新核查、窗口内首次识别和旧文新读。未把轮换计划当作[用户反馈](../feedback/2027-01-01.md)。
+
+| 问题 | 进展和边界 | 下次复评 |
+| --- | --- | --- |
+| [首块和词元](../../content/notes/storage-latency-and-slo.md#capacity-and-output-length) | A2 从字符交集推进到容量上界。未取得逐条生成序列，版本与端口绑定有条件。 | 2027-01-08 查带请求编号的原文、分词版本和结束标志，分开及时、足量及允许自然结束的目标。 |
+| [双台符合](../../content/notes/time-slides-and-coincidence-background.md) | C1 首次进入引力波搜索，复算图 5 的可见频数，区分计数差方差与整段均值误差。 | 2027-01-22 找同版作图输入和归一分母，比较多个门槛下独立时段的尾部。 |
+| [分页复制](../../content/notes/storage-placement-and-migration.md#cursor-contracts) | A1 补齐不退游标与页末令牌的最坏读写界。首次允许多余行，未解决删除确认。 | 2027-01-08 将上一页已读任意键和允许重开结合，另分开按键确认缺席与整表快照的要求。 |
+| [混长分段](../../content/notes/kv-cache-optimization.md#wavefit-splits) | B1 核逐批调参和整步反转。各模型注意力占比不同，不能从单层直接判用户耗时。 | 2027-01-08 优先同批分段、合并和逐单日志，另核边缘设备驻留量与峰值的计量时刻。 |
+| [学习实现](../../content/questions/greedy-value-improvement.md) | 复核 TDC-Cache 版本、期刊摘要和公开代码入口，未取得能核对重置与末步处理的作者程序。 | 保留 2027-01-04 的回访，仅在可归属实现或新版本能提供增量时推进。 |
+
+### 到期项
+
+[原标注](../../content/notes/claim-scope-and-evidence-synthesis.md#semantic-repair-and-logical-strength)和 [CLOCK](../../content/notes/clock-ttl-approximation-and-capacity.md)均回到外部入口。前者仓库仍只有说明，后者未定位相位型参数与轨迹配对。01-08 只查明确修订和可用工件。下列项目限于正式问题、候选笔记和既有账本的复评。今日优先可独立重算的程序记录、游标证明、双台图示和近期推理对照。
+
+- 01-08 复评[键量化](../../content/notes/numerical-conditioning-and-stability.md#key-error-direction)的同一历史逐头误差、留出任务及吞吐。WaveFit 的速度表没有固定这些误差。[设置分布](../../content/notes/bell-local-models-and-event-ready-tests.md#setting-checks)仍缺 245 次目标的事前记录、独立校准和实际停止记录。检验多个门槛与时移重复使用同一批触发是不同问题。
+- 01-08 按[基础验证](../../content/questions/foundations-validation.md)的集合级成功标准、[交通](../../content/notes/transport-delay-propagation-and-thresholds.md)的原始降雨和运行图、[笔记拆分](../../content/questions/evaluate-note-splitting.md)的读者配对复述再评。12-29 的主题页事实得分未测读者，01-05 的跨阶段判决另查。
+- 01-08 复评[评价保证](../../content/questions/evidence-to-guarantees.md)、[执行覆盖](../../content/notes/scw-execution-coverage-and-safety.md)的规格与完整执行对应，以及[缓存净成本](../../content/questions/web3-caching-evaluation.md)的同轨迹通信和更新开销。具体协议、计费与部署收益均未关闭。
+- 01-08 对[投机](../../content/notes/speculation-externality-and-request-budgets.md)、[CPU 准入](../../content/notes/cpu-kv-commit-return-and-admission.md)、跨权重恢复与阶段池化，先找同批步骤、页释放和恢复质量对照。ANN、BDRS、专家分层、排程、记忆审计仍待可检验的证明或工作负载原件，同日按原件可读性选择。
+- [会话压力](../../content/notes/session-cache-pressure-and-metastability.md)的回放允许上轮未完就发下轮。RampMeter 仍缺准入前的完整到达分母。今天 Ling 的价值保留模拟按各自容量点比较，不能控制重叠。01-08 优先同到达率的远读、等待与实机对照。优化方面，12-25 两份预印本分别涉及非凸近驻点和自适应步长。今天随机步长末次期望与异步步长独立性均只读摘要。01-08 按证明对象区分维度、查询预算、随机性与工作者分派。
+- [古谱系](../../content/maps/molecular-genetics-and-experimental-inference.md#ancient-lineage-branch)的历史来源仍缺对应补充表和可比的后续史料。01-22 复评文献出处及结论范围，未引入新的谱系判断。
+
+最近三次 C 为昆虫定向、固态降水观测和引力波背景。其余 01-04 至 01-21 已定回访保留。所有新理解均待用户审核。

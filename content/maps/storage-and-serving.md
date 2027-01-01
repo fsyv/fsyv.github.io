@@ -33,6 +33,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 在迁移分支先问源端能提供什么信息。[仅靠分页的首次复制](../notes/storage-placement-and-migration.md#paginated-replication)用相同回复下的不同历史推导写入量，说明为什么仅知道表的最大行数还不足以估计迁移开销。再看[结束标志与读预算](../notes/storage-placement-and-migration.md#twenty-reads)，比较两种可排除的区间，理解为什么已经取得全部必要样本，有时还需再问一页才能少写一行。
 
+然后固定同一个结束标志，比较[任意定位、只能前进和页末令牌](../notes/storage-placement-and-migration.md#cursor-contracts)。先检查能否从一页的第一键之后续读，再看重开扫描为何仍然无法替代这项权限。把这些预算用于具体数据库前，还要查令牌是否绑定同一快照。
+
 [早转归属与恢复依赖](../notes/storage-placement-and-migration.md#early-ownership-and-recovery)在Squall之后比较另一种迁移协议：先交归属会把新写和旧数据分置两侧日志，须单列恢复依赖；作者未完成的恢复扩展不能当实现保证。LLM分支再读[直存控制与完成顺序](../notes/kv-cache-optimization.md#direct-storage-and-ordering)，区分payload直达GPU、CPU控制及同流依赖，比较性能前先核raw块设备与文件语义。
 
 [结果新鲜度与实际控制路径](../notes/storage-latency-and-slo.md#freshness-and-actuation)接续SLO分支：先分清观测年龄和前景deadline，再比较Hold后的排空/恢复与后台吞吐；微秒决策不等于资源已让出，实测profile不等于最坏时限证明。
@@ -105,6 +107,8 @@ LLM 分支沿[精确与近似复用](../notes/kv-cache-mechanism.md#approximate-
 
 [四位 KV 的内核与完整请求成本](../notes/kv-cache-optimization.md#four-bit-kernels-and-request-cost)接在表示与访问成本之后：先核软件解码的指令预算和等待重叠，再比较整步解码、实际混合表示容量与完整请求。H200 对照中，容量与 decode TPOT 的改善仍可被 prefill 抵消；质量配置和任务输入输出比例须随结果一起读取。
 
+读[混长批次的分段对照](../notes/kv-cache-optimization.md#wavefit-splits)时，先按相同输入比较完整解码一步，再看固定缓存容量、分别放入最大批量的吞吐。前者能检验单步等待，后者还包含多装几条序列的收益。
+
 ## Inference-migration
 
 [同模型活迁移](../notes/kv-cache-optimization.md#live-migration-and-log-backlog)是读取传输成本之后的专门分支：源继续服务也继续产生日志，最终积压可使增量迁移比快照更慢。其用户停顿与源释放分项提供测量类比，但不替代持久副本迁移的一致性和故障恢复证据。
@@ -149,6 +153,8 @@ GPU 内预取、跨 PCIe 卸载和跨中心搬运都涉及数据移动，属于�
 ## Evaluation-and-decision
 
 在[逐请求服务目标](../notes/storage-latency-and-slo.md)之后，用[首块与完整交付](../notes/storage-latency-and-slo.md#response-chunks-and-completion)检查接口与客户端是否测到同一事件。再看[同一批 vLLM 请求的首块与长度](../notes/storage-latency-and-slo.md#first-chunk-and-length)，先核对哪些请求进入计时分母，再区分文本长度能筛出的异常和必须查看实际内容才能判断的完整性。
+
+接着用[缓存容量给出的输出长度上界](../notes/storage-latency-and-slo.md#capacity-and-output-length)复核同一轮中首块及时且通过字符门槛的请求。按指定的分词和非滑窗配置，先看三块缓存能容纳多少提示和已生成词元，再判断哪些返回即使字符够长也不可能生成足量词元。
 
 再读[基准保真与部署选择](../notes/benchmark-fidelity-and-deployment-choice.md)，先保留真实调用依赖，再看并列集合允许哪些配置和损失。分数误差与实际选择错误分别评价。
 

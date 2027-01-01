@@ -37,6 +37,12 @@ $$
 
 [20 次读的上下界](../notes/storage-placement-and-migration.md#twenty-reads)是 AI 沿用上述接口、每步至多新增两键而另行给出的推导。论文第 19 页证明的是该顺序策略足够，未在该段主张读次数最少。论文中普通分页的发现下界不适用于多了这一位信息的接口。
 
+## Cursor-choice
+
+2027-01-01 复核[第一版第 17–19 页](https://arxiv.org/pdf/2612.25885v1#page=17)。第 17 页 Setting 允许根据历次回复把游标放在任意边界。紧接的 What a page observes 解释了满页能排除哪些空隙。第 18 页 §6.2 要求每次逐键写入都有已读样本，交付允许额外条目。第 19 页 A row count or an end marker 的策略先从键 1 之后读。若首读已经到尾，就回到开头核对键 1。若还有行，就从该页第一键之后继续读。
+
+这两处分支分别用到了回退和从页内边界起读的权限。[只能前进和只能用页末令牌时的读写界](../notes/storage-placement-and-migration.md#cursor-contracts)是改变接口后的 AI 推导。原文的 999,998 次充分预算仍适用于它规定的接口。本次没有核查具体数据库的续页实现。
+
 ## Support
 
 [迁移中只靠分页要写多少行](../notes/storage-placement-and-migration.md#paginated-replication)用第 18–19 页的特例解释两种上限为何相差悬殊。四键任意游标的三元组简证为 AI 推导。没有在数据库上测量设备写入或吞吐，也没有把首次交付保证延伸到删除、持续同步或一致快照。
