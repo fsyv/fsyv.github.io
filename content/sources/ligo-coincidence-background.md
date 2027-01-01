@@ -34,6 +34,6 @@ B. P. Abbott 等，LIGO Scientific Collaboration 与 Virgo Collaboration，*GW15
 
 ## Model
 
-Michal Was、Marie-Anne Bizouard、Violette Brisson、Fabien Cavalier、Michel Davier、Patrice Hello、Nicolas Leroy、Florent Robinet、Vavoulidis Miltiadis，*On the background estimation by time slides in a network of gravitational wave detectors*。[arXiv:0906.2120](https://arxiv.org/abs/0906.2120) 于 2009-06-11 首投，11-25 第二版。[Classical and Quantum Gravity 27, 015005](https://doi.org/10.1088/0264-9381/27/1/015005) 于 2009-12-15 在线，2010 年第 1 期。
+Michał Wąs（arXiv 题录作 Michal Was）、Marie-Anne Bizouard、Violette Brisson、Fabien Cavalier、Michel Davier、Patrice Hello、Nicolas Leroy、Florent Robinet、Miltiadis Vavoulidis，*On the background estimation by time slides in a network of gravitational wave detectors*。[arXiv:0906.2120](https://arxiv.org/abs/0906.2120) 于 2009-06-11 首投，11-25 第二版。[Classical and Quantum Gravity 27, 015005](https://doi.org/10.1088/0264-9381/27/1/015005) 于 2009-12-15 在线，2010 年第 1 期。
 
-2027-01-01 读[第二版](https://arxiv.org/pdf/0906.2120v2)第 2–6 页引言相关段落、第 2 节、第 3.1–3.3 节及 3.4 开头，含式（1）–（10）与图 1。式（4）说明循环错位的平均符合数无偏，式（6）给出方差，式（7）为小触发概率和多次错位下的近似。第 3.3 节解释单台速率估计的误差如何传给各次错位。[共用触发的算例](../notes/time-slides-and-coincidence-background.md#shared-triggers)用等概率特例重推精确式，数值由 AI 另选。未重跑模拟、通读附录或检验三台情形。
+2027-01-01 核[第二版](https://arxiv.org/pdf/0906.2120v2)首页署名，读第 2–6 页引言相关段落、第 2 节、第 3.1–3.3 节及 3.4 开头，含式（1）–（10）与图 1。式（4）说明循环错位的平均符合数无偏，式（6）给出方差，式（7）为小触发概率和多次错位下的近似。第 3.3 节解释单台速率估计的误差如何传给各次错位。[共用触发的算例](../notes/time-slides-and-coincidence-background.md#shared-triggers)用等概率特例重推精确式，数值由 AI 另选。未重跑模拟、通读附录或检验三台情形。
